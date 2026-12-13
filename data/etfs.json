@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T19:21:54.557008+08:00",
+  "updatedAt": "2026-12-13T19:36:58.421938+08:00",
   "count": 100,
   "sortBy": "aumBillion",
-  "source": "TWSE MIS all_etf.txt (AUM) + TWSE STOCK_DAY_ALL + TPEx Daily Quotes + BWIBBU + PCF Diff",
+  "source": "TWSE MIS all_etf.txt (AUM) + TWSE/TPEx + BWIBBU + FinMind Active ETF + PCF/MoneyDJ Holdings",
   "etfs": [
     {
       "id": "0050",
@@ -29,21 +29,20 @@
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "依市值前 50 名動態",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "世芯-KY (3661)",
           "彰銀 (2801)",
-          "台化 (1326)",
-          "和泰車 (2207)"
+          "台化 (1326)"
         ],
         "predictedRemove": [
-          "市值落出緩衝區個股"
+          "市值排名落後末段成分股（依審核基準日收盤市值排序）"
         ],
-        "impactNote": "依據富時臺灣 50 指數官方候補順位自動追蹤",
-        "ruleBasis": "官方候補名單 + 總市值排序"
+        "impactNote": "依據臺灣 50 官方候補名單與自由流通市值排序自動追蹤"
       },
       "added": [],
       "removed": [],
@@ -57,12 +56,18 @@
       ],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+109,000 張"
+          "weight": "+109,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -96,21 +101,22 @@
       "reviewSchedule": "每年 6、12 月半年度定審（3、9 月權重檢視）",
       "transitionDays": "5 個交易日過渡期",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "自動演算 Top 4 候選",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "緯穎 (6669) 11.7%",
-          "中租-KY (5871) 6.5%",
-          "長榮 (2603) 6.4%",
-          "臺企銀 (2834) 6.3%"
+          "致伸 (4915) 11.0%",
+          "興富發 (2542) 10.3%",
+          "材料*-KY (4763) 9.9%"
         ],
         "predictedRemove": [
-          "殖利率跌出緩衝區個股"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動從高流動性母體依 0056 規則模型篩選最新高分候選股",
-        "ruleBasis": "預測未來 1 年現金股利殖利率最高 50 檔，採殖利率加權"
+        "impactNote": "依 0056 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -118,12 +124,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+48,000 張"
+          "weight": "+48,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -157,21 +169,22 @@
       "reviewSchedule": "每年 5、11 月半年度定審",
       "transitionDays": "月底生效",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2027/05 定期審核",
-        "estChangeCount": "自動演算 Top 4 候選",
+        "nextReview": "2027/05 定審",
         "predictedAdd": [
           "緯穎 (6669) 11.7%",
-          "中租-KY (5871) 6.5%",
-          "長榮 (2603) 6.4%",
-          "臺企銀 (2834) 6.3%"
+          "致伸 (4915) 11.0%",
+          "興富發 (2542) 10.3%",
+          "材料*-KY (4763) 9.9%"
         ],
         "predictedRemove": [
-          "殖利率跌出緩衝區個股"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動從高流動性母體依 00878 規則模型篩選最新高分候選股",
-        "ruleBasis": "MSCI ESG 評級 BB 以上，篩選高股息分數前 30 檔"
+        "impactNote": "依 00878 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -179,12 +192,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+12,500 張"
+          "weight": "+12,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -218,22 +237,22 @@
       "reviewSchedule": "每年 5、12 月定審",
       "transitionDays": "依公告生效日執行",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "自動演算 Top 5 候選",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "緯穎 (6669) 11.7%",
           "致伸 (4915) 11.0%",
           "興富發 (2542) 10.3%",
-          "材料*-KY (4763) 9.9%",
-          "長榮鋼 (2211) 9.0%"
+          "材料*-KY (4763) 9.9%"
         ],
         "predictedRemove": [
-          "殖利率落後緩衝區個股"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動篩選日成交額逾 8,000 萬且獲利為正之高殖利率標的",
-        "ruleBasis": "TWSE BWIBBU 殖利率 × 日成交額 > 8,000 萬 × PE > 0"
+        "impactNote": "依 00919 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -241,12 +260,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+47,000 張"
+          "weight": "+47,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -282,21 +307,20 @@
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "依市值前 50 名動態",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "世芯-KY (3661)",
           "彰銀 (2801)",
-          "台化 (1326)",
-          "和泰車 (2207)"
+          "台化 (1326)"
         ],
         "predictedRemove": [
-          "市值落出緩衝區個股"
+          "市值排名落後末段成分股（依審核基準日收盤市值排序）"
         ],
-        "impactNote": "依據富時臺灣 50 指數官方候補順位自動追蹤",
-        "ruleBasis": "官方候補名單 + 總市值排序"
+        "impactNote": "依據臺灣 50 官方候補名單與自由流通市值排序自動追蹤"
       },
       "added": [],
       "removed": [],
@@ -310,12 +334,18 @@
       ],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -349,6 +379,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -357,12 +389,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+307,500 張"
+          "weight": "+307,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -405,51 +443,106 @@
       ],
       "reviewSchedule": "無固定審核週期，經理人每日靈活調整持股",
       "transitionDays": "每日盤後揭露最新持股張數（PCF）",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 1 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 0 / 賣 1",
       "predictedNext": {
-        "nextReview": "每日盤後動態調整",
-        "estChangeCount": "主動式每日進出追蹤",
+        "nextReview": "每日動態調整（無固定定審日）",
         "predictedAdd": [
-          "市值前 300 大創新成長股"
+          "每日盤後自動偵測 FinMind / PCF 買超前段個股"
         ],
         "predictedRemove": [
-          "依每日 PCF 張數比對偵測"
+          "每日盤後自動偵測 FinMind / PCF 賣超前段個股"
         ],
-        "impactNote": "主動式 ETF 每日盤後自動比對 T 日與 T-1 日持股張數異動",
-        "ruleBasis": "主動選股（大型＋創新＋成長）× 每日 PCF 比對"
+        "impactNote": "主動式 ETF 每日盤後自動比對 T 日與 T-1 日持股張數異動"
       },
       "added": [],
-      "removed": [],
+      "removed": [
+        "聯發科 (2454)"
+      ],
       "dailyMoves": [
         {
+          "code": "2454",
           "stock": "聯發科 (2454)",
           "action": "賣出／減碼",
           "diffLots": -339,
-          "weightChange": null
+          "weightChange": -0.47,
+          "currentLots": 5673,
+          "currentWeight": 8.24
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "16.94%｜20,216 張"
+          "weight": "16.94%｜20,216 張",
+          "weightPct": 16.94,
+          "sharesLots": 20216
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "8.24%｜5,673 張"
+          "weight": "8.24%｜5,673 張",
+          "weightPct": 8.24,
+          "sharesLots": 5673
         },
         {
+          "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "8.13%｜5,432 張"
+          "weight": "8.13%｜5,432 張",
+          "weightPct": 8.13,
+          "sharesLots": 5432
         },
         {
+          "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "7.36%｜7,732 張"
+          "weight": "7.36%｜7,732 張",
+          "weightPct": 7.36,
+          "sharesLots": 7732
         },
         {
+          "code": "3711",
           "name": "日月光投控 (3711)",
-          "weight": "5.60%｜27,417 張"
+          "weight": "5.60%｜27,417 張",
+          "weightPct": 5.6,
+          "sharesLots": 27417
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "5.35%｜8,363 張",
+          "weightPct": 5.35,
+          "sharesLots": 8363
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "5.25%｜20,843 張",
+          "weightPct": 5.25,
+          "sharesLots": 20843
+        },
+        {
+          "code": "3653",
+          "name": "健策 (3653)",
+          "weight": "5.19%｜2,639 張",
+          "weightPct": 5.19,
+          "sharesLots": 2639
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "4.67%｜2,813 張",
+          "weightPct": 4.67,
+          "sharesLots": 2813
+        },
+        {
+          "code": "TX",
+          "name": "台指期貨 (TX)",
+          "weight": "4.67%｜2 張",
+          "weightPct": 4.67,
+          "sharesLots": 2
         }
       ],
       "logic": {
@@ -493,6 +586,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -501,12 +596,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-6,000 張"
+          "weight": "-6,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -540,6 +641,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
       "added": [],
@@ -548,12 +651,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+50,500 張"
+          "weight": "+50,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -596,76 +705,156 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 7 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 5 / 賣 2",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "金像電子 (2368)",
+        "鴻勁 (7769)",
+        "台灣積體電路製造 (2330)",
+        "上品綜合工業股份有限公司 (4770)",
+        "臺指選擇權第二週週五到期契約 (TXV)"
+      ],
+      "removed": [
+        "臺指選擇權第三週週五到期契約 (TXX)",
+        "臺指選擇權 (TXO)"
+      ],
       "dailyMoves": [
         {
+          "code": "2368",
           "stock": "金像電子 (2368)",
           "action": "買進／加碼",
           "diffLots": 170,
-          "weightChange": null
+          "weightChange": -0.03,
+          "currentLots": 5183,
+          "currentWeight": 1.94
         },
         {
+          "code": "7769",
           "stock": "鴻勁 (7769)",
           "action": "買進／加碼",
           "diffLots": 150,
-          "weightChange": null
+          "weightChange": 0.22,
+          "currentLots": 374,
+          "currentWeight": 0.59
         },
         {
+          "code": "2330",
           "stock": "台灣積體電路製造 (2330)",
           "action": "買進／加碼",
           "diffLots": 130,
-          "weightChange": null
+          "weightChange": 0.24,
+          "currentLots": 8022,
+          "currentWeight": 9.35
         },
         {
+          "code": "4770",
           "stock": "上品綜合工業股份有限公司 (4770)",
           "action": "買進／加碼",
           "diffLots": 100,
-          "weightChange": null
+          "weightChange": 0.01,
+          "currentLots": 370,
+          "currentWeight": 0.05
         },
         {
+          "code": "TXV",
           "stock": "臺指選擇權第二週週五到期契約 (TXV)",
           "action": "買進／加碼",
           "diffLots": 22,
           "weightChange": null
         },
         {
+          "code": "TXX",
           "stock": "臺指選擇權第三週週五到期契約 (TXX)",
           "action": "賣出／減碼",
           "diffLots": -10,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": -10,
+          "currentWeight": -5.41
         },
         {
+          "code": "TXO",
           "stock": "臺指選擇權 (TXO)",
           "action": "賣出／減碼",
           "diffLots": -8,
-          "weightChange": null
+          "weightChange": -1.67,
+          "currentLots": -16,
+          "currentWeight": -7.28
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
-          "name": "現金 (現金)",
-          "weight": "14.17%｜0 張"
+          "code": "現金",
+          "name": "現金",
+          "weight": "14.17%",
+          "weightPct": 14.17,
+          "sharesLots": null
         },
         {
-          "name": "保證金 (保證金)",
-          "weight": "10.28%｜0 張"
+          "code": "保證金",
+          "name": "保證金",
+          "weight": "10.28%",
+          "weightPct": 10.28,
+          "sharesLots": null
         },
         {
+          "code": "2330",
           "name": "台灣積體電路製造 (2330)",
-          "weight": "9.35%｜8,022 張"
+          "weight": "9.35%｜8,022 張",
+          "weightPct": 9.35,
+          "sharesLots": 8022
         },
         {
+          "code": "2454",
           "name": "聯發科技 (2454)",
-          "weight": "6.79%｜3,368 張"
+          "weight": "6.79%｜3,368 張",
+          "weightPct": 6.79,
+          "sharesLots": 3368
         },
         {
+          "code": "2383",
           "name": "台光電子材料 (2383)",
-          "weight": "6.71%｜3,230 張"
+          "weight": "6.71%｜3,230 張",
+          "weightPct": 6.71,
+          "sharesLots": 3230
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐科技 (3017)",
+          "weight": "5.61%｜4,242 張",
+          "weightPct": 5.61,
+          "sharesLots": 4242
+        },
+        {
+          "code": "3653",
+          "name": "健策精密工業 (3653)",
+          "weight": "4.25%｜1,557 張",
+          "weightPct": 4.25,
+          "sharesLots": 1557
+        },
+        {
+          "code": "3711",
+          "name": "日月光投資控股 (3711)",
+          "weight": "3.87%｜13,670 張",
+          "weightPct": 3.87,
+          "sharesLots": 13670
+        },
+        {
+          "code": "6223",
+          "name": "旺矽科技 (6223)",
+          "weight": "3.75%｜1,630 張",
+          "weightPct": 3.75,
+          "sharesLots": 1630
+        },
+        {
+          "code": "3443",
+          "name": "創意電子 (3443)",
+          "weight": "3.39%｜991 張",
+          "weightPct": 3.39,
+          "sharesLots": 991
         }
       ],
       "logic": {
@@ -709,6 +898,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -717,12 +908,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-2,500 張"
+          "weight": "-2,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -766,6 +963,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -774,12 +973,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-3,500 張"
+          "weight": "-3,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -813,6 +1018,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -821,12 +1028,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+13,000 張"
+          "weight": "+13,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -862,21 +1075,22 @@
       "reviewSchedule": "每年 6 月定審成分股；3、9、12 月權重定審",
       "transitionDays": "依公告生效日執行",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "自動演算 Top 4 候選",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "緯穎 (6669) 11.7%",
-          "廣達 (2382) 6.0%",
-          "聯強 (2347) 6.0%",
-          "華碩 (2357) 5.6%"
+          "致伸 (4915) 11.0%",
+          "興富發 (2542) 10.3%",
+          "材料*-KY (4763) 9.9%"
         ],
         "predictedRemove": [
-          "殖利率跌出緩衝區個股"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動從高流動性母體依 00929 規則模型篩選最新高分候選股",
-        "ruleBasis": "依股息殖利率遞減排序取前 40 名"
+        "impactNote": "依 00929 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -884,12 +1098,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+34,500 張"
+          "weight": "+34,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -923,6 +1143,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -931,12 +1153,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -980,6 +1208,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -988,12 +1218,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-5,500 張"
+          "weight": "-5,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1037,6 +1273,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1045,12 +1283,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,000 張"
+          "weight": "-1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1084,6 +1328,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -1092,12 +1338,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1131,6 +1383,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -1139,12 +1393,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1188,6 +1448,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1196,12 +1458,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,000 張"
+          "weight": "-1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1244,64 +1512,138 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 5 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 1 / 賣 4",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "健策 (3653)"
+      ],
+      "removed": [
+        "貿聯-KY (3665)",
+        "南電 (8046)",
+        "金像電 (2368)",
+        "川湖 (2059)"
+      ],
       "dailyMoves": [
         {
+          "code": "3665",
           "stock": "貿聯-KY (3665)",
           "action": "賣出／減碼",
           "diffLots": -419,
-          "weightChange": null
+          "weightChange": -0.52,
+          "currentLots": 1,
+          "currentWeight": 0.0
         },
         {
+          "code": "8046",
           "stock": "南電 (8046)",
           "action": "賣出／減碼",
           "diffLots": -210,
-          "weightChange": null
+          "weightChange": -0.15,
+          "currentLots": 2800,
+          "currentWeight": 1.44
         },
         {
+          "code": "2368",
           "stock": "金像電 (2368)",
           "action": "賣出／減碼",
           "diffLots": -76,
-          "weightChange": null
+          "weightChange": -0.06,
+          "currentLots": 1174,
+          "currentWeight": 0.71
         },
         {
+          "code": "2059",
           "stock": "川湖 (2059)",
           "action": "賣出／減碼",
           "diffLots": -30,
-          "weightChange": null
+          "weightChange": -0.17,
+          "currentLots": 45,
+          "currentWeight": 0.25
         },
         {
+          "code": "3653",
           "stock": "健策 (3653)",
           "action": "買進／加碼",
           "diffLots": 30,
-          "weightChange": null
+          "weightChange": 0.14,
+          "currentLots": 1160,
+          "currentWeight": 5.1
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "16.58%｜8,850 張"
+          "weight": "16.58%｜8,850 張",
+          "weightPct": 16.58,
+          "sharesLots": 8850
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "6.95%｜2,140 張"
+          "weight": "6.95%｜2,140 張",
+          "weightPct": 6.95,
+          "sharesLots": 2140
         },
         {
+          "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "6.17%｜2,900 張"
+          "weight": "6.17%｜2,900 張",
+          "weightPct": 6.17,
+          "sharesLots": 2900
         },
         {
+          "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "5.30%｜1,585 張"
+          "weight": "5.30%｜1,585 張",
+          "weightPct": 5.3,
+          "sharesLots": 1585
         },
         {
+          "code": "3653",
           "name": "健策 (3653)",
-          "weight": "5.10%｜1,160 張"
+          "weight": "5.10%｜1,160 張",
+          "weightPct": 5.1,
+          "sharesLots": 1160
+        },
+        {
+          "code": "3443",
+          "name": "創意 (3443)",
+          "weight": "4.66%｜845 張",
+          "weightPct": 4.66,
+          "sharesLots": 845
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "4.11%｜7,300 張",
+          "weightPct": 4.11,
+          "sharesLots": 7300
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "3.71%｜1,000 張",
+          "weightPct": 3.71,
+          "sharesLots": 1000
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控 (3711)",
+          "weight": "2.74%｜6,000 張",
+          "weightPct": 2.74,
+          "sharesLots": 6000
+        },
+        {
+          "code": "2327",
+          "name": "國巨 (2327)",
+          "weight": "2.71%｜8,800 張",
+          "weightPct": 2.71,
+          "sharesLots": 8800
         }
       ],
       "logic": {
@@ -1345,6 +1687,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1353,12 +1697,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-3,000 張"
+          "weight": "-3,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1402,6 +1752,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1410,12 +1762,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1459,6 +1817,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1467,12 +1827,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張"
+          "weight": "-500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1506,21 +1872,22 @@
       "reviewSchedule": "每年 6、12 月第 7 個交易日審核",
       "transitionDays": "8 個交易日調整過渡期",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2026/12 定期審核",
-        "estChangeCount": "自動演算 Top 4 候選",
+        "nextReview": "2026/12 定審",
         "predictedAdd": [
           "緯穎 (6669) 11.7%",
-          "中租-KY (5871) 6.5%",
-          "長榮 (2603) 6.4%",
-          "臺企銀 (2834) 6.3%"
+          "致伸 (4915) 11.0%",
+          "興富發 (2542) 10.3%",
+          "材料*-KY (4763) 9.9%"
         ],
         "predictedRemove": [
-          "殖利率跌出緩衝區個股"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動從高流動性母體依 00713 規則模型篩選最新高分候選股",
-        "ruleBasis": "結合高股息、獲利穩定度、營運現金流與低波動因子選取 50 檔"
+        "impactNote": "依 00713 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -1528,12 +1895,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張"
+          "weight": "+1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1577,6 +1950,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1585,12 +1960,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1634,6 +2015,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1642,12 +2025,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1691,6 +2080,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1699,12 +2090,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張"
+          "weight": "-500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1748,6 +2145,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1756,12 +2155,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張"
+          "weight": "+1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1795,6 +2200,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -1803,12 +2210,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+90,000 張"
+          "weight": "+90,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1852,6 +2265,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1860,12 +2275,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1909,6 +2330,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -1917,12 +2340,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -1956,6 +2385,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -1964,12 +2395,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2003,6 +2440,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -2011,12 +2450,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+2,000 張"
+          "weight": "+2,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2050,6 +2495,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -2058,12 +2505,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+500 張"
+          "weight": "+500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2097,6 +2550,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -2105,12 +2560,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2154,6 +2615,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2162,12 +2625,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2201,22 +2670,22 @@
       "reviewSchedule": "每年 5、11 月定期審核",
       "transitionDays": "5 個交易日分批調整",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
-        "nextReview": "2027/05 定期審核",
-        "estChangeCount": "自動演算 Top 5 候選",
+        "nextReview": "2027/05 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.3%",
           "致伸 (4915) 11.0%",
-          "緯穎 (6669) 11.7%",
-          "遠雄 (5522) 8.9%",
-          "達麗 (6177) 7.4%"
+          "興富發 (2542) 10.3%",
+          "材料*-KY (4763) 9.9%",
+          "長榮鋼 (2211) 9.0%"
         ],
         "predictedRemove": [
-          "高本益比／低殖利率剔除區"
+          "訊芯-KY (6451) 0.1%",
+          "鼎元 (2426) 0.2%"
         ],
-        "impactNote": "自動結合高殖利率與低本益比（PE ≤ 15）價值因子評分排序",
-        "ruleBasis": "價值因子（PE ≤ 15）× 高殖利率 × 流動性門檻"
+        "impactNote": "依 00940 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
       "added": [],
       "removed": [],
@@ -2224,12 +2693,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-5,500 張"
+          "weight": "-5,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2273,6 +2748,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2281,12 +2758,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2329,82 +2812,166 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 8 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 1 / 賣 7",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "統一企業 (1216)"
+      ],
+      "removed": [
+        "臻鼎-KY (4958)",
+        "金像電子 (2368)",
+        "台達電子 (2308)",
+        "緯創資通 (3231)",
+        "鴻海精密 (2317)",
+        "廣達電腦 (2382)",
+        "聯華電子 (2303)"
+      ],
       "dailyMoves": [
         {
+          "code": "4958",
           "stock": "臻鼎-KY (4958)",
           "action": "賣出／減碼",
           "diffLots": -1950,
-          "weightChange": null
+          "weightChange": -1.18,
+          "currentLots": 450,
+          "currentWeight": 0.273
         },
         {
+          "code": "2368",
           "stock": "金像電子 (2368)",
           "action": "賣出／減碼",
           "diffLots": -1141,
-          "weightChange": null
+          "weightChange": -1.44,
+          "currentLots": 359,
+          "currentWeight": 0.455
         },
         {
+          "code": "2308",
           "stock": "台達電子 (2308)",
           "action": "賣出／減碼",
           "diffLots": -650,
-          "weightChange": null
+          "weightChange": -1.19,
+          "currentLots": 150,
+          "currentWeight": 0.28
         },
         {
+          "code": "3231",
           "stock": "緯創資通 (3231)",
           "action": "賣出／減碼",
           "diffLots": -400,
-          "weightChange": null
+          "weightChange": -0.1,
+          "currentLots": 350,
+          "currentWeight": 0.102
         },
         {
+          "code": "2317",
           "stock": "鴻海精密 (2317)",
           "action": "賣出／減碼",
           "diffLots": -300,
-          "weightChange": null
+          "weightChange": -0.1,
+          "currentLots": 250,
+          "currentWeight": 0.101
         },
         {
+          "code": "2382",
           "stock": "廣達電腦 (2382)",
           "action": "賣出／減碼",
           "diffLots": -250,
-          "weightChange": null
+          "weightChange": -0.11,
+          "currentLots": 200,
+          "currentWeight": 0.102
         },
         {
+          "code": "2303",
           "stock": "聯華電子 (2303)",
           "action": "賣出／減碼",
           "diffLots": -8,
           "weightChange": null
         },
         {
+          "code": "1216",
           "stock": "統一企業 (1216)",
           "action": "買進／加碼",
           "diffLots": 1,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 1,
+          "currentWeight": 0.0
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台灣積體 (2330)",
-          "weight": "15.73%｜4,000 張"
+          "weight": "15.73%｜4,000 張",
+          "weightPct": 15.73,
+          "sharesLots": 4000
         },
         {
+          "code": "2383",
           "name": "台光電子 (2383)",
-          "weight": "10.18%｜1,450 張"
+          "weight": "10.18%｜1,450 張",
+          "weightPct": 10.18,
+          "sharesLots": 1450
         },
         {
+          "code": "2454",
           "name": "聯發科技 (2454)",
-          "weight": "8.52%｜1,250 張"
+          "weight": "8.52%｜1,250 張",
+          "weightPct": 8.52,
+          "sharesLots": 1250
         },
         {
+          "code": "3017",
           "name": "奇鋐科技 (3017)",
-          "weight": "8.04%｜1,800 張"
+          "weight": "8.04%｜1,800 張",
+          "weightPct": 8.04,
+          "sharesLots": 1800
         },
         {
+          "code": "3037",
           "name": "欣興電子 (3037)",
-          "weight": "6.85%｜5,800 張"
+          "weight": "6.85%｜5,800 張",
+          "weightPct": 6.85,
+          "sharesLots": 5800
+        },
+        {
+          "code": "1303",
+          "name": "南亞塑膠 (1303)",
+          "weight": "6.53%｜15,000 張",
+          "weightPct": 6.53,
+          "sharesLots": 15000
+        },
+        {
+          "code": "2059",
+          "name": "川湖科技 (2059)",
+          "weight": "6.32%｜550 張",
+          "weightPct": 6.32,
+          "sharesLots": 550
+        },
+        {
+          "code": "3711",
+          "name": "日月光投 (3711)",
+          "weight": "4.60%｜4,800 張",
+          "weightPct": 4.6,
+          "sharesLots": 4800
+        },
+        {
+          "code": "3653",
+          "name": "健策精密 (3653)",
+          "weight": "4.22%｜457 張",
+          "weightPct": 4.22,
+          "sharesLots": 457
+        },
+        {
+          "code": "3189",
+          "name": "景碩科技 (3189)",
+          "weight": "4.18%｜5,000 張",
+          "weightPct": 4.18,
+          "sharesLots": 5000
         }
       ],
       "logic": {
@@ -2448,6 +3015,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2456,12 +3025,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2495,6 +3070,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -2503,12 +3080,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張"
+          "weight": "+1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2542,6 +3125,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
       "added": [],
@@ -2550,12 +3135,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2589,6 +3180,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -2597,12 +3190,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2646,6 +3245,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2654,12 +3255,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2703,6 +3310,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2711,12 +3320,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2760,6 +3375,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2768,12 +3385,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜債券型"
+          "weight": "上市｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+2,500 張"
+          "weight": "+2,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2817,6 +3440,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2825,12 +3450,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2864,6 +3495,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -2872,12 +3505,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2921,6 +3560,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2929,12 +3570,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-6,000 張"
+          "weight": "-6,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -2978,6 +3625,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -2986,12 +3635,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3035,6 +3690,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3043,12 +3700,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+4,000 張"
+          "weight": "+4,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3092,6 +3755,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3100,12 +3765,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3148,52 +3819,118 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 3 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 2 / 賣 1",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "楠梓電 (2316)",
+        "聖暉 (5536)"
+      ],
+      "removed": [
+        "愛普 (6531)"
+      ],
       "dailyMoves": [
         {
+          "code": "2316",
           "stock": "楠梓電 (2316)",
           "action": "買進／加碼",
           "diffLots": 1200,
-          "weightChange": null
+          "weightChange": 0.45,
+          "currentLots": 3407,
+          "currentWeight": 1.1943
         },
         {
+          "code": "5536",
           "stock": "聖暉 (5536)",
           "action": "買進／加碼",
           "diffLots": 400,
-          "weightChange": null
+          "weightChange": 0.8,
+          "currentLots": 1220,
+          "currentWeight": 2.2865
         },
         {
+          "code": "6531",
           "stock": "愛普 (6531)",
           "action": "賣出／減碼",
           "diffLots": -358,
-          "weightChange": null
+          "weightChange": -0.49,
+          "currentLots": 2942,
+          "currentWeight": 3.5154
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "3105",
           "name": "穩懋 (3105)",
-          "weight": "9.80%｜7,059 張"
+          "weight": "9.80%｜7,059 張",
+          "weightPct": 9.8,
+          "sharesLots": 7059
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "9.10%｜957 張"
+          "weight": "9.10%｜957 張",
+          "weightPct": 9.1,
+          "sharesLots": 957
         },
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "8.82%｜1,609 張"
+          "weight": "8.82%｜1,609 張",
+          "weightPct": 8.82,
+          "sharesLots": 1609
         },
         {
+          "code": "6139",
           "name": "亞翔 (6139)",
-          "weight": "5.86%｜4,018 張"
+          "weight": "5.86%｜4,018 張",
+          "weightPct": 5.86,
+          "sharesLots": 4018
         },
         {
+          "code": "3491",
           "name": "昇達科 (3491)",
-          "weight": "5.12%｜1,330 張"
+          "weight": "5.12%｜1,330 張",
+          "weightPct": 5.12,
+          "sharesLots": 1330
+        },
+        {
+          "code": "2383",
+          "name": "台光電 (2383)",
+          "weight": "3.61%｜369 張",
+          "weightPct": 3.61,
+          "sharesLots": 369
+        },
+        {
+          "code": "6531",
+          "name": "愛普 (6531)",
+          "weight": "3.52%｜2,942 張",
+          "weightPct": 3.52,
+          "sharesLots": 2942
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "3.27%｜301 張",
+          "weightPct": 3.27,
+          "sharesLots": 301
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "2.93%｜470 張",
+          "weightPct": 2.93,
+          "sharesLots": 470
+        },
+        {
+          "code": "3008",
+          "name": "大立光 (3008)",
+          "weight": "2.87%｜270 張",
+          "weightPct": 2.87,
+          "sharesLots": 270
         }
       ],
       "logic": {
@@ -3237,6 +3974,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3245,12 +3984,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3293,19 +4038,26 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 2 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 0 / 賣 2",
       "predictedNext": null,
       "added": [],
-      "removed": [],
+      "removed": [
+        "南亞科 (2408)",
+        "技嘉 (2376)"
+      ],
       "dailyMoves": [
         {
+          "code": "2408",
           "stock": "南亞科 (2408)",
           "action": "賣出／減碼",
           "diffLots": -1296,
           "weightChange": null
         },
         {
+          "code": "2376",
           "stock": "技嘉 (2376)",
           "action": "賣出／減碼",
           "diffLots": -505,
@@ -3315,24 +4067,74 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "6.90%｜1,246 張"
+          "weight": "6.90%｜1,246 張",
+          "weightPct": 6.9,
+          "sharesLots": 1246
         },
         {
+          "code": "3665",
           "name": "貿聯-KY (3665)",
-          "weight": "6.18%｜1,731 張"
+          "weight": "6.18%｜1,731 張",
+          "weightPct": 6.18,
+          "sharesLots": 1731
         },
         {
+          "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "6.10%｜617 張"
+          "weight": "6.10%｜617 張",
+          "weightPct": 6.1,
+          "sharesLots": 617
         },
         {
+          "code": "8996",
           "name": "高力 (8996)",
-          "weight": "5.83%｜1,743 張"
+          "weight": "5.83%｜1,743 張",
+          "weightPct": 5.83,
+          "sharesLots": 1743
         },
         {
+          "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "5.80%｜921 張"
+          "weight": "5.80%｜921 張",
+          "weightPct": 5.8,
+          "sharesLots": 921
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "5.73%｜1,355 張",
+          "weightPct": 5.73,
+          "sharesLots": 1355
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "5.04%｜3,032 張",
+          "weightPct": 5.04,
+          "sharesLots": 3032
+        },
+        {
+          "code": "3008",
+          "name": "大立光 (3008)",
+          "weight": "4.44%｜414 張",
+          "weightPct": 4.44,
+          "sharesLots": 414
+        },
+        {
+          "code": "3443",
+          "name": "創意 (3443)",
+          "weight": "4.11%｜252 張",
+          "weightPct": 4.11,
+          "sharesLots": 252
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "3.99%｜364 張",
+          "weightPct": 3.99,
+          "sharesLots": 364
         }
       ],
       "logic": {
@@ -3376,6 +4178,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3384,12 +4188,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3433,6 +4243,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3441,12 +4253,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3489,13 +4307,18 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 1 檔",
+      "latestReviewDate": "自動同步：2026-12-10",
+      "holdingsDate": "2026-12-10",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 0 / 賣 1",
       "predictedNext": null,
       "added": [],
-      "removed": [],
+      "removed": [
+        "TESLA INC(特斯拉公司) (TSLA US)"
+      ],
       "dailyMoves": [
         {
+          "code": "TSLA US",
           "stock": "TESLA INC(特斯拉公司) (TSLA US)",
           "action": "賣出／減碼",
           "diffLots": -60,
@@ -3505,24 +4328,74 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "SPCX US",
           "name": "SPACE EXPLORATION TECHN-CL A (SPCX US)",
-          "weight": "8.25%｜630 張"
+          "weight": "8.25%｜630 張",
+          "weightPct": 8.25,
+          "sharesLots": 630
         },
         {
+          "code": "PLTR US",
           "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
-          "weight": "6.98%｜410 張"
+          "weight": "6.98%｜410 張",
+          "weightPct": 6.98,
+          "sharesLots": 410
         },
         {
+          "code": "PANW US",
           "name": "PALO ALTO NETWORKS INC (PANW US)",
-          "weight": "5.78%｜140 張"
+          "weight": "5.78%｜140 張",
+          "weightPct": 5.78,
+          "sharesLots": 140
         },
         {
+          "code": "NTSK US",
           "name": "NETSKOPE INC-CL A (NTSK US)",
-          "weight": "4.54%｜1,400 張"
+          "weight": "4.54%｜1,400 張",
+          "weightPct": 4.54,
+          "sharesLots": 1400
         },
         {
+          "code": "3443",
           "name": "創意 (3443)",
-          "weight": "4.49%｜240 張"
+          "weight": "4.49%｜240 張",
+          "weightPct": 4.49,
+          "sharesLots": 240
+        },
+        {
+          "code": "AMZN US",
+          "name": "AMAZON.COM INC(亞馬遜公司) (AMZN US)",
+          "weight": "4.47%｜190 張",
+          "weightPct": 4.47,
+          "sharesLots": 190
+        },
+        {
+          "code": "ANT US",
+          "name": "ANTHROPIC PBC-CL A (ANT US)",
+          "weight": "4.16%｜380 張",
+          "weightPct": 4.16,
+          "sharesLots": 380
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "3.97%｜550 張",
+          "weightPct": 3.97,
+          "sharesLots": 550
+        },
+        {
+          "code": "NET US",
+          "name": "CLOUDFLARE INC - CLASS A (NET US)",
+          "weight": "3.73%｜120 張",
+          "weightPct": 3.73,
+          "sharesLots": 120
+        },
+        {
+          "code": "BE US",
+          "name": "BLOOM ENERGY CORP- A (BE US)",
+          "weight": "3.56%｜210 張",
+          "weightPct": 3.56,
+          "sharesLots": 210
         }
       ],
       "logic": {
@@ -3556,6 +4429,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -3564,12 +4439,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張"
+          "weight": "-500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3603,6 +4484,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
       "added": [],
@@ -3611,12 +4494,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3650,6 +4539,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
       "added": [],
@@ -3658,12 +4549,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜市值型"
+          "weight": "上市｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張"
+          "weight": "-500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3707,6 +4604,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3715,12 +4614,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3764,6 +4669,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3772,12 +4679,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3821,6 +4734,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3829,12 +4744,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3878,6 +4799,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -3886,12 +4809,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+51,000 張"
+          "weight": "+51,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3925,6 +4854,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -3933,12 +4864,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-7,000 張"
+          "weight": "-7,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -3981,64 +4918,138 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 5 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 3 / 賣 2",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "永豐金 (2890)",
+        "頎邦 (6147)",
+        "聖暉 (5536)"
+      ],
+      "removed": [
+        "中信金 (2891)",
+        "南亞 (1303)"
+      ],
       "dailyMoves": [
         {
+          "code": "2891",
           "stock": "中信金 (2891)",
           "action": "賣出／減碼",
           "diffLots": -4897,
-          "weightChange": null
+          "weightChange": -1.03,
+          "currentLots": 1650,
+          "currentWeight": 0.36
         },
         {
+          "code": "2890",
           "stock": "永豐金 (2890)",
           "action": "買進／加碼",
           "diffLots": 1649,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 1649,
+          "currentWeight": 0.23
         },
         {
+          "code": "1303",
           "stock": "南亞 (1303)",
           "action": "賣出／減碼",
           "diffLots": -1276,
-          "weightChange": null
+          "weightChange": -1.11,
+          "currentLots": 121,
+          "currentWeight": 0.1
         },
         {
+          "code": "6147",
           "stock": "頎邦 (6147)",
           "action": "買進／加碼",
           "diffLots": 1075,
-          "weightChange": null
+          "weightChange": 0.52,
+          "currentLots": 1357,
+          "currentWeight": 0.66
         },
         {
+          "code": "5536",
           "stock": "聖暉 (5536)",
           "action": "買進／加碼",
           "diffLots": 62,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 62,
+          "currentWeight": 0.16
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "10.63%｜1,378 張"
+          "weight": "10.63%｜1,378 張",
+          "weightPct": 10.63,
+          "sharesLots": 1378
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "7.58%｜567 張"
+          "weight": "7.58%｜567 張",
+          "weightPct": 7.58,
+          "sharesLots": 567
         },
         {
+          "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "6.43%｜467 張"
+          "weight": "6.43%｜467 張",
+          "weightPct": 6.43,
+          "sharesLots": 467
         },
         {
+          "code": "3653",
           "name": "健策 (3653)",
-          "weight": "4.67%｜258 張"
+          "weight": "4.67%｜258 張",
+          "weightPct": 4.67,
+          "sharesLots": 258
         },
         {
+          "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "4.66%｜532 張"
+          "weight": "4.66%｜532 張",
+          "weightPct": 4.66,
+          "sharesLots": 532
+        },
+        {
+          "code": "3044",
+          "name": "健鼎 (3044)",
+          "weight": "4.60%｜2,489 張",
+          "weightPct": 4.6,
+          "sharesLots": 2489
+        },
+        {
+          "code": "2059",
+          "name": "川湖 (2059)",
+          "weight": "4.15%｜184 張",
+          "weightPct": 4.15,
+          "sharesLots": 184
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY (3661)",
+          "weight": "3.93%｜272 張",
+          "weightPct": 3.93,
+          "sharesLots": 272
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "3.44%｜1,486 張",
+          "weightPct": 3.44,
+          "sharesLots": 1486
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "3.18%｜208 張",
+          "weightPct": 3.18,
+          "sharesLots": 208
         }
       ],
       "logic": {
@@ -4072,6 +5083,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -4080,12 +5093,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-40,000 張"
+          "weight": "-40,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4128,76 +5147,158 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 7 檔",
+      "latestReviewDate": "自動同步：2026-12-10",
+      "holdingsDate": "2026-12-10",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 3 / 賣 4",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "ROBLOX CORP -CLASS A (RBLX US)",
+        "UNITY SOFTWARE INC (U US)",
+        "CISCO SYSTEMS INC (CSCO US)"
+      ],
+      "removed": [
+        "日月光投控 (3711)",
+        "台積電 (2330)",
+        "創意 (3443)",
+        "聯發科 (2454)"
+      ],
       "dailyMoves": [
         {
+          "code": "3711",
           "stock": "日月光投控 (3711)",
           "action": "賣出／減碼",
           "diffLots": -257,
-          "weightChange": null
+          "weightChange": -0.47,
+          "currentLots": 357,
+          "currentWeight": 0.74
         },
         {
+          "code": "RBLX US",
           "stock": "ROBLOX CORP -CLASS A (RBLX US)",
           "action": "買進／加碼",
           "diffLots": 81,
-          "weightChange": null
+          "weightChange": 0.78,
+          "currentLots": 350,
+          "currentWeight": 3.11
         },
         {
+          "code": "U US",
           "stock": "UNITY SOFTWARE INC (U US)",
           "action": "買進／加碼",
           "diffLots": 75,
-          "weightChange": null
+          "weightChange": 0.51,
+          "currentLots": 252,
+          "currentWeight": 1.69
         },
         {
+          "code": "2330",
           "stock": "台積電 (2330)",
           "action": "賣出／減碼",
           "diffLots": -67,
-          "weightChange": null
+          "weightChange": -0.43,
+          "currentLots": 451,
+          "currentWeight": 3.67
         },
         {
+          "code": "CSCO US",
           "stock": "CISCO SYSTEMS INC (CSCO US)",
           "action": "買進／加碼",
           "diffLots": 67,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 67,
+          "currentWeight": 1.0
         },
         {
+          "code": "3443",
           "stock": "創意 (3443)",
           "action": "賣出／減碼",
           "diffLots": -42,
-          "weightChange": null
+          "weightChange": -1.04,
+          "currentLots": 45,
+          "currentWeight": 1.14
         },
         {
+          "code": "2454",
           "stock": "聯發科 (2454)",
           "action": "賣出／減碼",
           "diffLots": -37,
-          "weightChange": null
+          "weightChange": -0.31,
+          "currentLots": 156,
+          "currentWeight": 2.29
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "GOOGL US",
           "name": "ALPHABET INC-CL A (GOOGL US)",
-          "weight": "5.53%｜159 張"
+          "weight": "5.53%｜159 張",
+          "weightPct": 5.53,
+          "sharesLots": 159
         },
         {
+          "code": "META US",
           "name": "META PLATFORMS INC-CLASS A (META US)",
-          "weight": "5.29%｜64 張"
+          "weight": "5.29%｜64 張",
+          "weightPct": 5.29,
+          "sharesLots": 64
         },
         {
+          "code": "PANW US",
           "name": "PALO ALTO NETWORKS INC (PANW US)",
-          "weight": "4.80%｜86 張"
+          "weight": "4.80%｜86 張",
+          "weightPct": 4.8,
+          "sharesLots": 86
         },
         {
+          "code": "ANT US",
           "name": "ANTHROPIC PBC-CL A (ANT US)",
-          "weight": "4.61%｜311 張"
+          "weight": "4.61%｜311 張",
+          "weightPct": 4.61,
+          "sharesLots": 311
         },
         {
+          "code": "PLTR US",
           "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
-          "weight": "4.61%｜200 張"
+          "weight": "4.61%｜200 張",
+          "weightPct": 4.61,
+          "sharesLots": 200
+        },
+        {
+          "code": "MSFT US",
+          "name": "MICROSOFT CORP (MSFT US)",
+          "weight": "4.07%｜72 張",
+          "weightPct": 4.07,
+          "sharesLots": 72
+        },
+        {
+          "code": "SNOW US",
+          "name": "SNOWFLAKE INC (SNOW US)",
+          "weight": "4.05%｜114 張",
+          "weightPct": 4.05,
+          "sharesLots": 114
+        },
+        {
+          "code": "CRWD US",
+          "name": "CROWDSTRIKE HOLDINGS INC - A (CRWD US)",
+          "weight": "3.93%｜131 張",
+          "weightPct": 3.93,
+          "sharesLots": 131
+        },
+        {
+          "code": "NET US",
+          "name": "CLOUDFLARE INC - CLASS A (NET US)",
+          "weight": "3.81%｜90 張",
+          "weightPct": 3.81,
+          "sharesLots": 90
+        },
+        {
+          "code": "AMZN US",
+          "name": "AMAZON.COM INC (AMZN US)",
+          "weight": "3.79%｜119 張",
+          "weightPct": 3.79,
+          "sharesLots": 119
         }
       ],
       "logic": {
@@ -4231,6 +5332,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -4239,12 +5342,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4288,6 +5397,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4296,12 +5407,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4344,118 +5461,226 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 14 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 10 / 賣 4",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "大聯大控股 (3702)",
+        "景碩科技 (3189)",
+        "文曄科技 (3036)",
+        "愛普科技 (6531)",
+        "穩懋半導體 (3105)",
+        "聯亞光電工業 (3081)",
+        "新代科技 (7750)",
+        "藥華醫藥 (6446)"
+      ],
+      "removed": [
+        "中華航空 (2610)",
+        "華新麗華 (1605)",
+        "陽明海運 (2609)",
+        "長榮海運 (2603)"
+      ],
       "dailyMoves": [
         {
+          "code": "2610",
           "stock": "中華航空 (2610)",
           "action": "賣出／減碼",
           "diffLots": -9929,
-          "weightChange": null
+          "weightChange": -0.82,
+          "currentLots": 5533,
+          "currentWeight": 0.49
         },
         {
+          "code": "1605",
           "stock": "華新麗華 (1605)",
           "action": "賣出／減碼",
           "diffLots": -7160,
-          "weightChange": null
+          "weightChange": -0.8,
+          "currentLots": 8295,
+          "currentWeight": 0.99
         },
         {
+          "code": "2609",
           "stock": "陽明海運 (2609)",
           "action": "賣出／減碼",
           "diffLots": -2259,
-          "weightChange": null
+          "weightChange": -0.49,
+          "currentLots": 2096,
+          "currentWeight": 0.5
         },
         {
+          "code": "2603",
           "stock": "長榮海運 (2603)",
           "action": "賣出／減碼",
           "diffLots": -859,
-          "weightChange": null
+          "weightChange": -0.87,
+          "currentLots": 462,
+          "currentWeight": 0.5
         },
         {
+          "code": "3702",
           "stock": "大聯大控股 (3702)",
           "action": "買進／加碼",
           "diffLots": 304,
-          "weightChange": null
+          "weightChange": 0.2,
+          "currentLots": 5380,
+          "currentWeight": 1.84
         },
         {
+          "code": "3189",
           "stock": "景碩科技 (3189)",
           "action": "買進／加碼",
           "diffLots": 113,
-          "weightChange": null
+          "weightChange": 0.16,
+          "currentLots": 837,
+          "currentWeight": 1.53
         },
         {
+          "code": "3036",
           "stock": "文曄科技 (3036)",
           "action": "買進／加碼",
           "diffLots": 103,
-          "weightChange": null
+          "weightChange": 0.28,
+          "currentLots": 5906,
+          "currentWeight": 4.15
         },
         {
+          "code": "6531",
           "stock": "愛普科技 (6531)",
           "action": "買進／加碼",
           "diffLots": 70,
-          "weightChange": null
+          "weightChange": 0.04,
+          "currentLots": 1579,
+          "currentWeight": 2.96
         },
         {
+          "code": "3105",
           "stock": "穩懋半導體 (3105)",
           "action": "買進／加碼",
           "diffLots": 57,
-          "weightChange": null
+          "weightChange": 0.09,
+          "currentLots": 536,
+          "currentWeight": 1.17
         },
         {
+          "code": "3081",
           "stock": "聯亞光電工業 (3081)",
           "action": "買進／加碼",
           "diffLots": 34,
-          "weightChange": null
+          "weightChange": 0.16,
+          "currentLots": 325,
+          "currentWeight": 2.12
         },
         {
+          "code": "7750",
           "stock": "新代科技 (7750)",
           "action": "買進／加碼",
           "diffLots": 27,
-          "weightChange": null
+          "weightChange": 0.18,
+          "currentLots": 226,
+          "currentWeight": 1.21
         },
         {
+          "code": "6446",
           "stock": "藥華醫藥 (6446)",
           "action": "買進／加碼",
           "diffLots": 22,
-          "weightChange": null
+          "weightChange": 0.17,
+          "currentLots": 228,
+          "currentWeight": 1.26
         },
         {
+          "code": "6669",
           "stock": "緯穎科技服務 (6669)",
           "action": "買進／加碼",
           "diffLots": 16,
-          "weightChange": null
+          "weightChange": 0.15,
+          "currentLots": 490,
+          "currentWeight": 2.94
         },
         {
+          "code": "2059",
           "stock": "川湖科技 (2059)",
           "action": "買進／加碼",
           "diffLots": 5,
-          "weightChange": null
+          "weightChange": 0.04,
+          "currentLots": 121,
+          "currentWeight": 3.05
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台灣積體電路製造 (2330)",
-          "weight": "12.33%｜1,432 張"
+          "weight": "12.33%｜1,432 張",
+          "weightPct": 12.33,
+          "sharesLots": 1432
         },
         {
+          "code": "3036",
           "name": "文曄科技 (3036)",
-          "weight": "4.15%｜5,906 張"
+          "weight": "4.15%｜5,906 張",
+          "weightPct": 4.15,
+          "sharesLots": 5906
         },
         {
+          "code": "2383",
           "name": "台光電子材料 (2383)",
-          "weight": "3.63%｜236 張"
+          "weight": "3.63%｜236 張",
+          "weightPct": 3.63,
+          "sharesLots": 236
         },
         {
+          "code": "3711",
           "name": "日月光投資控股 (3711)",
-          "weight": "3.48%｜1,659 張"
+          "weight": "3.48%｜1,659 張",
+          "weightPct": 3.48,
+          "sharesLots": 1659
         },
         {
+          "code": "2303",
           "name": "聯華電子 (2303)",
-          "weight": "3.07%｜8,583 張"
+          "weight": "3.07%｜8,583 張",
+          "weightPct": 3.07,
+          "sharesLots": 8583
+        },
+        {
+          "code": "3037",
+          "name": "欣興電子 (3037)",
+          "weight": "3.05%｜1,180 張",
+          "weightPct": 3.05,
+          "sharesLots": 1180
+        },
+        {
+          "code": "2059",
+          "name": "川湖科技 (2059)",
+          "weight": "3.05%｜121 張",
+          "weightPct": 3.05,
+          "sharesLots": 121
+        },
+        {
+          "code": "6531",
+          "name": "愛普科技 (6531)",
+          "weight": "2.96%｜1,579 張",
+          "weightPct": 2.96,
+          "sharesLots": 1579
+        },
+        {
+          "code": "6669",
+          "name": "緯穎科技服務 (6669)",
+          "weight": "2.94%｜490 張",
+          "weightPct": 2.94,
+          "sharesLots": 490
+        },
+        {
+          "code": "6442",
+          "name": "光紅建聖 (6442)",
+          "weight": "2.66%｜692 張",
+          "weightPct": 2.66,
+          "sharesLots": 692
         }
       ],
       "logic": {
@@ -4489,6 +5714,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -4497,12 +5724,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,500 張"
+          "weight": "-1,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4536,6 +5769,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -4544,12 +5779,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4593,6 +5834,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4601,12 +5844,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4640,6 +5889,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
       "added": [],
@@ -4648,12 +5899,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜市值型"
+          "weight": "上櫃｜市值型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4697,6 +5954,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4705,12 +5964,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4754,6 +6019,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4762,12 +6029,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4810,58 +6083,127 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 4 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 4 / 賣 0",
       "predictedNext": null,
-      "added": [],
+      "added": [
+        "智邦 (2345)",
+        "世芯-KY (3661)",
+        "聯發科 (2454)",
+        "信驊 (5274)"
+      ],
       "removed": [],
       "dailyMoves": [
         {
+          "code": "2345",
           "stock": "智邦 (2345)",
           "action": "買進／加碼",
           "diffLots": 58,
-          "weightChange": null
+          "weightChange": -0.04,
+          "currentLots": 440,
+          "currentWeight": 3.83
         },
         {
+          "code": "3661",
           "stock": "世芯-KY (3661)",
           "action": "買進／加碼",
           "diffLots": 25,
-          "weightChange": null
+          "weightChange": -0.02,
+          "currentLots": 73,
+          "currentWeight": 1.56
         },
         {
+          "code": "2454",
           "stock": "聯發科 (2454)",
           "action": "買進／加碼",
           "diffLots": 11,
-          "weightChange": null
+          "weightChange": -0.01,
+          "currentLots": 345,
+          "currentWeight": 6.82
         },
         {
+          "code": "5274",
           "stock": "信驊 (5274)",
           "action": "買進／加碼",
           "diffLots": 10,
-          "weightChange": null
+          "weightChange": -0.05,
+          "currentLots": 34,
+          "currentWeight": 2.06
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "12.57%｜1,102 張"
+          "weight": "12.57%｜1,102 張",
+          "weightPct": 12.57,
+          "sharesLots": 1102
         },
         {
+          "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "7.48%｜367 張"
+          "weight": "7.48%｜367 張",
+          "weightPct": 7.48,
+          "sharesLots": 367
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "6.82%｜345 張"
+          "weight": "6.82%｜345 張",
+          "weightPct": 6.82,
+          "sharesLots": 345
         },
         {
+          "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "6.04%｜466 張"
+          "weight": "6.04%｜466 張",
+          "weightPct": 6.04,
+          "sharesLots": 466
         },
         {
+          "code": "3037",
           "name": "欣興 (3037)",
-          "weight": "4.86%｜1,418 張"
+          "weight": "4.86%｜1,418 張",
+          "weightPct": 4.86,
+          "sharesLots": 1418
+        },
+        {
+          "code": "3443",
+          "name": "創意電子 (3443)",
+          "weight": "4.40%｜131 張",
+          "weightPct": 4.4,
+          "sharesLots": 131
+        },
+        {
+          "code": "1303",
+          "name": "南亞 (1303)",
+          "weight": "3.84%｜3,045 張",
+          "weightPct": 3.84,
+          "sharesLots": 3045
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "3.83%｜440 張",
+          "weightPct": 3.83,
+          "sharesLots": 440
+        },
+        {
+          "code": "6223",
+          "name": "旺矽 (6223)",
+          "weight": "3.52%｜156 張",
+          "weightPct": 3.52,
+          "sharesLots": 156
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控 (3711)",
+          "weight": "3.30%｜1,186 張",
+          "weightPct": 3.3,
+          "sharesLots": 1186
         }
       ],
       "logic": {
@@ -4905,6 +6247,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4913,12 +6257,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,500 張"
+          "weight": "+1,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -4962,6 +6312,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -4970,12 +6322,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜債券型"
+          "weight": "上市｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,500 張"
+          "weight": "-1,500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5018,13 +6376,18 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 1 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 0 / 賣 1",
       "predictedNext": null,
       "added": [],
-      "removed": [],
+      "removed": [
+        "矽力*-KY (6415)"
+      ],
       "dailyMoves": [
         {
+          "code": "6415",
           "stock": "矽力*-KY (6415)",
           "action": "賣出／減碼",
           "diffLots": -350,
@@ -5034,24 +6397,74 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "9.10%｜769 張"
+          "weight": "9.10%｜769 張",
+          "weightPct": 9.1,
+          "sharesLots": 769
         },
         {
+          "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "7.67%｜374 張"
+          "weight": "7.67%｜374 張",
+          "weightPct": 7.67,
+          "sharesLots": 374
         },
         {
+          "code": "2345",
           "name": "智邦 (2345)",
-          "weight": "7.05%｜780 張"
+          "weight": "7.05%｜780 張",
+          "weightPct": 7.05,
+          "sharesLots": 780
         },
         {
+          "code": "6223",
           "name": "旺矽 (6223)",
-          "weight": "6.63%｜283 張"
+          "weight": "6.63%｜283 張",
+          "weightPct": 6.63,
+          "sharesLots": 283
         },
         {
+          "code": "5274",
           "name": "信驊 (5274)",
-          "weight": "6.52%｜103 張"
+          "weight": "6.52%｜103 張",
+          "weightPct": 6.52,
+          "sharesLots": 103
+        },
+        {
+          "code": "3665",
+          "name": "貿聯-KY (3665)",
+          "weight": "5.07%｜665 張",
+          "weightPct": 5.07,
+          "sharesLots": 665
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "4.81%｜358 張",
+          "weightPct": 4.81,
+          "sharesLots": 358
+        },
+        {
+          "code": "2383",
+          "name": "台光電 (2383)",
+          "weight": "4.48%｜212 張",
+          "weightPct": 4.48,
+          "sharesLots": 212
+        },
+        {
+          "code": "3653",
+          "name": "健策 (3653)",
+          "weight": "4.44%｜160 張",
+          "weightPct": 4.44,
+          "sharesLots": 160
+        },
+        {
+          "code": "2368",
+          "name": "金像電 (2368)",
+          "weight": "4.30%｜1,127 張",
+          "weightPct": 4.3,
+          "sharesLots": 1127
         }
       ],
       "logic": {
@@ -5095,6 +6508,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5103,12 +6518,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5152,6 +6573,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5160,12 +6583,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5209,6 +6638,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5217,12 +6648,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5266,6 +6703,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5274,12 +6713,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5322,52 +6767,118 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 3 檔",
+      "latestReviewDate": "自動同步：2026-12-11",
+      "holdingsDate": "2026-12-11",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 1 / 賣 2",
       "predictedNext": null,
-      "added": [],
-      "removed": [],
+      "added": [
+        "禾伸堂企業 (3026)"
+      ],
+      "removed": [
+        "寶雅國際 (5904)",
+        "緯穎科技服務 (6669)"
+      ],
       "dailyMoves": [
         {
+          "code": "5904",
           "stock": "寶雅國際 (5904)",
           "action": "賣出／減碼",
           "diffLots": -389,
-          "weightChange": null
+          "weightChange": 0.0,
+          "currentLots": 210,
+          "currentWeight": 0.1
         },
         {
+          "code": "3026",
           "stock": "禾伸堂企業 (3026)",
           "action": "買進／加碼",
           "diffLots": 95,
-          "weightChange": null
+          "weightChange": -0.02,
+          "currentLots": 381,
+          "currentWeight": 0.94
         },
         {
+          "code": "6669",
           "stock": "緯穎科技服務 (6669)",
           "action": "賣出／減碼",
           "diffLots": -54,
-          "weightChange": null
+          "weightChange": 0.03,
+          "currentLots": 80,
+          "currentWeight": 0.79
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "2330",
           "name": "台灣積體電路製造 (2330)",
-          "weight": "10.63%｜753 張"
+          "weight": "10.63%｜753 張",
+          "weightPct": 10.63,
+          "sharesLots": 753
         },
         {
+          "code": "2454",
           "name": "聯發科技 (2454)",
-          "weight": "6.49%｜265 張"
+          "weight": "6.49%｜265 張",
+          "weightPct": 6.49,
+          "sharesLots": 265
         },
         {
+          "code": "2383",
           "name": "台光電子材料 (2383)",
-          "weight": "5.87%｜233 張"
+          "weight": "5.87%｜233 張",
+          "weightPct": 5.87,
+          "sharesLots": 233
         },
         {
+          "code": "1303",
           "name": "南亞塑膠工業 (1303)",
-          "weight": "4.53%｜2,900 張"
+          "weight": "4.53%｜2,900 張",
+          "weightPct": 4.53,
+          "sharesLots": 2900
         },
         {
+          "code": "2059",
           "name": "川湖科技 (2059)",
-          "weight": "3.47%｜84 張"
+          "weight": "3.47%｜84 張",
+          "weightPct": 3.47,
+          "sharesLots": 84
+        },
+        {
+          "code": "3653",
+          "name": "健策精密工業 (3653)",
+          "weight": "3.18%｜96 張",
+          "weightPct": 3.18,
+          "sharesLots": 96
+        },
+        {
+          "code": "6213",
+          "name": "聯茂電子 (6213)",
+          "weight": "3.15%｜969 張",
+          "weightPct": 3.15,
+          "sharesLots": 969
+        },
+        {
+          "code": "3037",
+          "name": "欣興電子 (3037)",
+          "weight": "3.08%｜725 張",
+          "weightPct": 3.08,
+          "sharesLots": 725
+        },
+        {
+          "code": "2317",
+          "name": "鴻海精密工業 (2317)",
+          "weight": "3.05%｜2,108 張",
+          "weightPct": 3.05,
+          "sharesLots": 2108
+        },
+        {
+          "code": "2308",
+          "name": "台達電子工業 (2308)",
+          "weight": "2.71%｜404 張",
+          "weightPct": 2.71,
+          "sharesLots": 404
         }
       ],
       "logic": {
@@ -5401,6 +6912,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -5409,12 +6922,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5458,6 +6977,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5466,12 +6987,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜債券型"
+          "weight": "上市｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5505,6 +7032,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -5513,12 +7042,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5552,6 +7087,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
@@ -5560,12 +7097,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜高股息"
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5609,6 +7152,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5617,12 +7162,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型"
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,000 張"
+          "weight": "-1,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5656,6 +7207,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
       "added": [],
@@ -5664,12 +7217,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型"
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-6,000 張"
+          "weight": "-6,000 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5703,6 +7262,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -5711,12 +7272,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張"
+          "weight": "-500 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5750,6 +7317,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -5758,12 +7327,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5807,6 +7382,8 @@
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
       "added": [],
@@ -5815,12 +7392,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜債券型"
+          "weight": "上市｜債券型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5854,6 +7437,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
@@ -5862,12 +7447,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型"
+          "weight": "上市｜科技／主題型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
@@ -5910,52 +7501,117 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026/12/13",
-      "rebalanceSummary": "當日異動 3 檔",
+      "latestReviewDate": "自動同步：2026-12-10",
+      "holdingsDate": "2026-12-10",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 3 / 賣 0",
       "predictedNext": null,
-      "added": [],
+      "added": [
+        "GRANT THORNTON ADVISORS SER 144A 10.5% 01NOV2031 (US38822TAA07)",
+        "WHIRLPOOL CORP 6.500000 % 15JUN2033 (US963320BE54)",
+        "NEPTUNE BIDCO US INC SER 144A (REG) 10.5% 01DEC2033 (US640695AE23)"
+      ],
       "removed": [],
       "dailyMoves": [
         {
+          "code": "US38822TAA07",
           "stock": "GRANT THORNTON ADVISORS SER 144A 10.5% 01NOV2031 (US38822TAA07)",
           "action": "買進／加碼",
           "diffLots": 2300,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 2300,
+          "currentWeight": 0.697
         },
         {
+          "code": "US963320BE54",
           "stock": "WHIRLPOOL CORP 6.500000 % 15JUN2033 (US963320BE54)",
           "action": "買進／加碼",
           "diffLots": 312,
-          "weightChange": null
+          "weightChange": null,
+          "currentLots": 312,
+          "currentWeight": 0.0524
         },
         {
+          "code": "US640695AE23",
           "stock": "NEPTUNE BIDCO US INC SER 144A (REG) 10.5% 01DEC2033 (US640695AE23)",
           "action": "買進／加碼",
           "diffLots": 123,
-          "weightChange": null
+          "weightChange": 0.04,
+          "currentLots": 348,
+          "currentWeight": 0.1016
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
+          "code": "US5YRNOTE(CBT)MAR2731-MAR-2027",
           "name": "US 5YR NOTE (CBT) MAR27 31-MAR-2027 (US5YRNOTE(CBT)MAR2731-MAR-2027)",
-          "weight": "3.16%｜0 張"
+          "weight": "3.16%｜0 張",
+          "weightPct": 3.16,
+          "sharesLots": 0
         },
         {
+          "code": "US10YRNOTE(CBT)MAR2719-MAR-2027",
           "name": "US 10YR NOTE (CBT)MAR27 19-MAR-2027 (US10YRNOTE(CBT)MAR2719-MAR-2027)",
-          "weight": "2.75%｜0 張"
+          "weight": "2.75%｜0 張",
+          "weightPct": 2.75,
+          "sharesLots": 0
         },
         {
+          "code": "USU9220NAC57",
           "name": "VENTURE GLOBAL LNG INC SER REGS (REG S) 9.5% 01FEB2029 (USU9220NAC57)",
-          "weight": "1.22%｜3,969 張"
+          "weight": "1.22%｜3,969 張",
+          "weightPct": 1.22,
+          "sharesLots": 3969
         },
         {
+          "code": "US71677KAD00",
           "name": "PETSMART INC/PETSMART FI 10.000000 % 15SEP2033 (US71677KAD00)",
-          "weight": "0.95%｜3,696 張"
+          "weight": "0.95%｜3,696 張",
+          "weightPct": 0.95,
+          "sharesLots": 3696
         },
         {
+          "code": "USU04080AA22",
           "name": "ARETEC ESCROW ISSUER 2 SER REGS (REG) (REG S) 10% 15AUG2030 (USU04080AA22)",
-          "weight": "0.91%｜2,995 張"
+          "weight": "0.91%｜2,995 張",
+          "weightPct": 0.91,
+          "sharesLots": 2995
+        },
+        {
+          "code": "USU1638HAD99",
+          "name": "CIVITAS RESOURCES INC SER REGS (REG) (REG S) 9.625% 15JUN2033 (USU1638HAD99)",
+          "weight": "0.86%｜2,705 張",
+          "weightPct": 0.86,
+          "sharesLots": 2705
+        },
+        {
+          "code": "USU1468GAK05",
+          "name": "CARVANA CO VAR PERP 01JUN2031 (USU1468GAK05)",
+          "weight": "0.85%｜2,702 張",
+          "weightPct": 0.85,
+          "sharesLots": 2702
+        },
+        {
+          "code": "USF0270BAA01",
+          "name": "ALTICE FRAN LUX 3/HOLD 1 SER REGS 9.500000 % 01-NOV-2029 (USF0270BAA01)",
+          "weight": "0.81%｜2,884 張",
+          "weightPct": 0.81,
+          "sharesLots": 2884
+        },
+        {
+          "code": "USU05375AX59",
+          "name": "AVIS BUDGET CAR/FINANCE SER REGS 8.375000 % 15JUN2032 (USU05375AX59)",
+          "weight": "0.79%｜2,718 張",
+          "weightPct": 0.79,
+          "sharesLots": 2718
+        },
+        {
+          "code": "USU18915AA31",
+          "name": "CLOUD SOFTWARE GROUP HOL SER REGS (REG S) 10% 31MAR2034 (USU18915AA31)",
+          "weight": "0.78%｜2,632 張",
+          "weightPct": 0.78,
+          "sharesLots": 2632
         }
       ],
       "logic": {
@@ -5989,6 +7645,8 @@
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
       "latestReviewDate": "自動同步：2026/12/13",
+      "holdingsDate": "2026/12/13",
+      "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
       "added": [],
@@ -5997,12 +7655,18 @@
       "candidates": [],
       "topHoldings": [
         {
+          "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型"
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
+          "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張"
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
