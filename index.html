@@ -1054,6 +1054,7 @@ jobs:
     ];
 
     const state = {
+      charts: { holdingsDonut: null },
       etfs: [...INITIAL_ETFS],
       activeTab: 'overview',
       search: '',
@@ -1566,8 +1567,9 @@ jobs:
       `;
 
       // Render Chart.js Doughnut Chart
+      state.charts = state.charts || {};
       if (state.charts.holdingsDonut) {
-        state.charts.holdingsDonut.destroy();
+        try { state.charts.holdingsDonut.destroy(); } catch (_) {}
         state.charts.holdingsDonut = null;
       }
       if (hasChart) {
