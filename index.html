@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台股熱門 ETF 全方位監控中心｜持股・換股・折溢價・期望值</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', 'PingFang TC', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tab-btn {
+      transition: all 0.18s ease;
+    }
+    .tab-btn.active {
+      background-color: #0f172a;
+      color: #ffffff;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.2);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .card-hover {
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.08);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shadow-sm">
+            <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900">台股 ETF 監控中心</h1>
+              <span id="data-badge" class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">2026/12 基準快照</span>
+            </div>
+            <p class="text-xs text-slate-500 hidden sm:block">持股分析・每日換股・折溢價警戒・審核日曆・選股邏輯・期望值試算・前100檔自動更新架構</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btn-export-json" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>下載範本 JSON</span>
+          </button>
+          <label for="input-import-json" class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+            <span>匯入更新 JSON</span>
+          </label>
+          <input id="input-import-json" type="file" accept=".json,application/json" class="hidden" />
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" aria-label="主要功能頁籤">
+        <button type="button" data-tab="overview" class="tab-btn active shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="layout-dashboard" class="w-4 h-4"></i>總覽與持股
+        </button>
+        <button type="button" data-tab="premium" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="activity" class="w-4 h-4"></i>折溢價監控
+        </button>
+        <button type="button" data-tab="rebalance" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="arrow-left-right" class="w-4 h-4"></i>換股異動追蹤
+        </button>
+        <button type="button" data-tab="calendar" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="calendar" class="w-4 h-4"></i>換股審核日
+        </button>
+        <button type="button" data-tab="logic" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="git-compare" class="w-4 h-4"></i>換股邏輯比對
+        </button>
+        <button type="button" data-tab="ev" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="calculator" class="w-4 h-4"></i>期望值試算
+        </button>
+        <button type="button" data-tab="auto" class="tab-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:bg-slate-100">
+          <i data-lucide="refresh-cw" class="w-4 h-4"></i>自動更新設定
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+    <!-- Priority Section: Auto-Predicted Next Rebalance Radar -->
+    <section id="priority-prediction-banner" class="bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white rounded-2xl p-5 shadow-md border border-slate-800 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-400 text-slate-950">優先呈現</span>
+            <span class="text-xs text-indigo-300 font-medium">依換股邏輯 × 證交所殖利率／本益比／流動性自動演算</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold mt-1.5 tracking-tight">下次換股自動預測雷達（搶先鎖定潛在納入與剔除標的）</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="pred-etf-select" class="text-xs rounded-xl bg-slate-800 border border-slate-700 text-slate-100 px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-amber-400/50">
+            <option value="all">全部即將換股 ETF</option>
+          </select>
+          <button id="btn-pred-toggle" type="button" class="text-xs px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">收合／展開</button>
+        </div>
+      </div>
+      <div id="pred-content" class="space-y-3">
+        <div id="pred-hotspot-strip" class="flex flex-wrap items-center gap-2 text-xs bg-white/10 border border-white/10 rounded-xl px-3.5 py-2.5"></div>
+        <div id="pred-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <section id="kpi-strip" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></section>
+
+    <!-- TAB 1: Overview & Holdings -->
+    <section id="panel-overview" class="space-y-4">
+      <!-- Filter Bar -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+        <div class="flex flex-col md:flex-row md:items-center gap-3 justify-between">
+          <div class="relative flex-1 max-w-md">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="search-input" type="text" placeholder="搜尋 ETF 代號、名稱、指數或新增成分股（如 0056、緯穎）..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-slate-900/15 focus:border-slate-400" />
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div id="category-pills" class="flex flex-wrap items-center gap-1.5"></div>
+            <select id="sort-select" class="text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-900/15">
+              <option value="aumDesc" selected>依基金規模（市值）由大到小</option>
+              <option value="volume">依成交量排序</option>
+              <option value="premiumDesc">折溢價由高到低</option>
+              <option value="premiumAsc">折溢價由低到高</option>
+              <option value="ytdDesc">2026 報酬由高到低</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table + Detail Split -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+        <div class="xl:col-span-8 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-slate-800">熱門 ETF 清單 <span id="list-count" class="text-xs font-normal text-slate-500"></span></h2>
+            <span class="text-xs text-slate-400">點選任一列查看持股與換股詳情</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-50/80 text-[11px] font-semibold text-slate-500 uppercase tracking-wider border-b border-slate-200">
+                  <th class="py-2.5 px-4">代號 / 名稱</th>
+                  <th class="py-2.5 px-3 text-right">市價</th>
+                  <th class="py-2.5 px-3 text-right">淨值</th>
+                  <th class="py-2.5 px-3 text-right">折溢價</th>
+                  <th class="py-2.5 px-3 text-right">規模(億)</th>
+                  <th class="py-2.5 px-3 text-right">成交量(張)</th>
+                  <th class="py-2.5 px-3 text-center">近期換股</th>
+                </tr>
+              </thead>
+              <tbody id="etf-table-body" class="divide-y divide-slate-100 text-sm"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Detail Inspector -->
+        <aside id="etf-detail-card" class="xl:col-span-4 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4"></aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: Premium / Discount Monitor -->
+    <section id="panel-premium" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">折溢價即時監控與異常警示</h2>
+            <p class="text-xs text-slate-500 mt-0.5">折溢價公式：(市價 − 淨值) ÷ 淨值。正值為溢價（買貴風險），負值為折價（低於淨值）。</p>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-200">
+            <label for="threshold-slider" class="text-xs font-medium text-slate-700 whitespace-nowrap">異常警戒閾值：±<span id="threshold-val" class="font-bold text-indigo-600">0.50</span>%</label>
+            <input id="threshold-slider" type="range" min="0.1" max="1.5" step="0.05" value="0.5" class="w-32 accent-indigo-600" />
+          </div>
+        </div>
+        <div class="relative h-72 w-full">
+          <canvas id="premium-chart"></canvas>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white rounded-2xl border border-rose-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold text-rose-700 flex items-center gap-1.5">
+              <i data-lucide="alert-triangle" class="w-4 h-4"></i>溢價警戒清單（高於 +<span class="threshold-echo">0.50</span>%）
+            </h3>
+            <span id="high-prem-count" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700"></span>
+          </div>
+          <div id="high-prem-list" class="space-y-2"></div>
+        </div>
+        <div class="bg-white rounded-2xl border border-emerald-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold text-emerald-700 flex items-center gap-1.5">
+              <i data-lucide="trending-down" class="w-4 h-4"></i>折價觀察清單（低於 -<span class="threshold-echo">0.50</span>%）
+            </h3>
+            <span id="low-disc-count" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700"></span>
+          </div>
+          <div id="low-disc-list" class="space-y-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Daily Rebalance & Constituent Diff -->
+    <section id="panel-rebalance" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">成分股換股異動與每日追蹤（T 日 vs T-1 日）</h2>
+            <p class="text-xs text-slate-500 mt-0.5">彙整 2026 年 11～12 月已公告之定期審核新增／刪除成分股；部署自動更新腳本後可自動比對每日 PCF 持股張數增減。</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="rebalance-etf-filter" class="text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-700">
+              <option value="all">全部有換股 ETF</option>
+            </select>
+            <select id="rebalance-action-filter" class="text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-700">
+              <option value="all">全部動作（納入／剔除／每日加減碼）</option>
+              <option value="add">僅看新增納入／加碼</option>
+              <option value="remove">僅看刪除剔除／減碼</option>
+              <option value="active">僅看主動式 ETF（00981A 等）</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="rebalance-overlap-banner" class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900"></div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-50 text-[11px] font-semibold text-slate-500 uppercase border-b border-slate-200">
+                <th class="py-2.5 px-4">ETF</th>
+                <th class="py-2.5 px-3">動作</th>
+                <th class="py-2.5 px-3">異動個股</th>
+                <th class="py-2.5 px-3">調整幅度</th>
+                <th class="py-2.5 px-3">生效與過渡期</th>
+              </tr>
+            </thead>
+            <tbody id="rebalance-table-body" class="divide-y divide-slate-100 text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Review Calendar -->
+    <section id="panel-calendar" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">ETF 換股審核日與過渡期行事曆</h2>
+            <p class="text-xs text-slate-500 mt-0.5">點擊月份快速查看當月執行成分股定審或權重調整之 ETF 與過渡期天數。</p>
+          </div>
+          <button id="btn-cal-all" type="button" class="text-xs font-medium px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-700">顯示全年</button>
+        </div>
+
+        <div id="month-grid" class="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-12 gap-2"></div>
+        <div id="calendar-results" class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: Rebalancing Logic Comparison -->
+    <section id="panel-logic" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900">換股邏輯與指數編製規則並排比較</h2>
+          <p class="text-xs text-slate-500 mt-0.5">勾選最多 3 檔 ETF，直接比較採樣母體、篩選條件、緩衝區與權重規則。</p>
+        </div>
+        <div id="logic-selector" class="flex flex-wrap gap-2"></div>
+        <div id="logic-compare-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: Expected Value Calculator -->
+    <section id="panel-ev" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Event / Arbitrage EV -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">換股事件／折溢價策略期望值試算</h2>
+            <p class="text-xs text-slate-500 mt-0.5">公式：E = (勝率 × 平均獲利) − (敗率 × 平均虧損) − 交易成本</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-preset="tofu" class="ev-preset text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">換股卡位情境</button>
+            <button type="button" data-preset="arb" class="ev-preset text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">折溢價收斂情境</button>
+            <button type="button" data-preset="swing" class="ev-preset text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">除息前波段情境</button>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div>
+              <div class="flex justify-between text-xs mb-1">
+                <span class="text-slate-600 font-medium">策略勝率 (p)</span>
+                <span id="ev-winrate-label" class="font-bold text-slate-900">58%</span>
+              </div>
+              <input id="ev-winrate" type="range" min="10" max="90" step="1" value="58" class="w-full accent-slate-900" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1">
+                <span class="text-slate-600 font-medium">平均獲利幅度 (W)</span>
+                <span id="ev-winpct-label" class="font-bold text-rose-600">+4.5%</span>
+              </div>
+              <input id="ev-winpct" type="range" min="0.5" max="20" step="0.5" value="4.5" class="w-full accent-rose-600" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs mb-1">
+                <span class="text-slate-600 font-medium">平均虧損幅度 (L)</span>
+                <span id="ev-losspct-label" class="font-bold text-emerald-600">-2.5%</span>
+              </div>
+              <input id="ev-losspct" type="range" min="0.5" max="20" step="0.5" value="2.5" class="w-full accent-emerald-600" />
+            </div>
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div>
+                <label for="ev-capital" class="block text-xs font-medium text-slate-600 mb-1">單筆投入資金（元）</label>
+                <input id="ev-capital" type="number" min="10000" step="10000" value="300000" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+              </div>
+              <div>
+                <label for="ev-cost" class="block text-xs font-medium text-slate-600 mb-1">來回交易成本（%）</label>
+                <input id="ev-cost" type="number" min="0" max="2" step="0.05" value="0.25" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EV Output & Chart -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+          <div id="ev-kpis" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+          <div class="relative h-64 w-full">
+            <canvas id="ev-chart"></canvas>
+          </div>
+          <p class="text-[11px] text-slate-400">※ 模擬曲線為依據設定勝率與賠率之期望複利路徑與上下區間推估，僅供策略數學驗證，不代表實際投資保證。</p>
+        </div>
+      </div>
+
+      <!-- Long-term Compounding EV -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">ETF 長期存股期望報酬與股息試算</h3>
+            <p class="text-xs text-slate-500">結合定期定額投入與預期年化報酬率，估算長期複利終值。</p>
+          </div>
+          <select id="lt-etf-preset" class="text-xs rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-700">
+            <option value="custom">自訂參數</option>
+            <option value="0050">參考 0050（市值型設定：年化 9%）</option>
+            <option value="00878">參考 00878（高股息設定：年化 7.5%）</option>
+            <option value="00713">參考 00713（低波動設定：年化 7%）</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div>
+            <label for="lt-monthly" class="block text-xs text-slate-600 mb-1">每月投入（元）</label>
+            <input id="lt-monthly" type="number" min="1000" step="1000" value="15000" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+          </div>
+          <div>
+            <label for="lt-years" class="block text-xs text-slate-600 mb-1">投資年數（年）</label>
+            <input id="lt-years" type="number" min="1" max="40" step="1" value="10" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+          </div>
+          <div>
+            <label for="lt-rate" class="block text-xs text-slate-600 mb-1">預期年化含息報酬（%）</label>
+            <input id="lt-rate" type="number" min="1" max="20" step="0.5" value="8" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+          </div>
+          <div>
+            <label for="lt-yield" class="block text-xs text-slate-600 mb-1">預估平均殖利率（%）</label>
+            <input id="lt-yield" type="number" min="0" max="15" step="0.5" value="5" class="w-full rounded-xl border border-slate-200 px-3 py-1.5 text-sm" />
+          </div>
+        </div>
+        <div id="lt-result" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 7: Auto-Update Architecture -->
+    <section id="panel-auto" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">前 100 檔熱門台股 ETF 零成本全自動更新架構</h2>
+            <p class="text-xs text-slate-500 mt-0.5">搭配一併提供的 <code class="px-1.5 py-0.5 bg-slate-100 rounded text-slate-800">tw-etf-auto-hub.zip</code>，上傳至 GitHub 即可每天盤後全自動抓取更新，完全不用手動跑。</p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">GitHub Pages + Actions（免費）</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+            <div class="text-xs font-bold text-indigo-600">STEP 1｜每日定時觸發</div>
+            <div class="text-sm font-semibold text-slate-900">GitHub Actions Cron 排程</div>
+            <p class="text-xs text-slate-600 leading-relaxed">每週一至週五台灣時間 16:30（盤後收盤）與 20:30（投信淨值與持股更新完成）自動啟動雲端執行器。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+            <div class="text-xs font-bold text-indigo-600">STEP 2｜抓前 100 檔與比對換股</div>
+            <div class="text-sm font-semibold text-slate-900">fetch_tw_etf.py 自動整理</div>
+            <p class="text-xs text-slate-600 leading-relaxed">整合證交所（TWSE）、櫃買中心（TPEx）與 MIS all_etf.txt（360+ 檔上市櫃 ETF），以「已發行單位數 × 淨值」精算基金規模取前 100 大，自動分類 7 大基金類型並比對每日持股進出。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+            <div class="text-xs font-bold text-indigo-600">STEP 3｜自動發布網頁</div>
+            <div class="text-sm font-semibold text-slate-900">寫入 data/etfs.json 即時生效</div>
+            <p class="text-xs text-slate-600 leading-relaxed">腳本自動 commit 最新 JSON 回 Repo，GitHub Pages 前端開啟時會自動 <code class="text-[11px]">fetch('./data/etfs.json')</code> 載入當日最新資料。</p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-slate-900 text-slate-100 text-xs overflow-x-auto">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-semibold text-slate-300">.github/workflows/update-etf-data.yml 核心排程設定</span>
+            <button id="btn-copy-yaml" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px]">複製設定</button>
+          </div>
+          <pre id="yaml-snippet" class="leading-relaxed">name: Auto Update Top 100 Taiwan ETFs
+on:
+  schedule:
+    - cron: '30 8 * * 1-5'   # 台灣時間 16:30 (UTC+8)
+    - cron: '30 12 * * 1-5'  # 台灣時間 20:30 (UTC+8)
+  workflow_dispatch:         # 支援手動一鍵觸發
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_tw_etf.py --top 100 --out data/etfs.json
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/etfs.json data/etfs_prev.json
+          git diff --staged --quiet || git commit -m "chore: daily TW ETF top 100 update"
+          git push</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg"></div>
+
+  <script>
+    // Grounded 2026/12 Taiwan ETF Dataset (verified via official/market snapshots)
+    const INITIAL_ETFS = [
+      {
+        id: '0050',
+        predictedNext: {
+          nextReview: '2027/03 季度定審',
+          estChangeCount: '依市值前 50 名動態',
+          predictedAdd: ['世芯-KY (3661)', '彰銀 (2801)', '台化 (1326)'],
+          predictedRemove: ['市值落出緩衝區個股'],
+          impactNote: '依富時臺灣 50 官方候補順位追蹤，首順位為世芯-KY、彰銀、台化',
+          ruleBasis: '官方候補名單 + 總市值排序'
+        },
+        name: '元大台灣50',
+        category: '市值型',
+        price: 86.15,
+        nav: 86.06,
+        premiumPct: 0.10,
+        volume: 340876,
+        aumBillion: 24752.03,
+        beneficiariesWan: 353.99,
+        ytdReturn: 45.12,
+        divFreq: '半年配（1、7月）',
+        div2026: '1.60 元（1月 1.00 / 7月 0.60）',
+        constituentCount: 50,
+        indexName: '富時臺灣50指數',
+        reviewMonths: [3, 6, 9, 12],
+        reviewSchedule: '每年 3、6、9、12 月定審，第 3 個星期五收盤後生效（下個交易日適用）',
+        transitionDays: '一般調整（12/18 盤後生效，12/21 適用）',
+        latestReviewDate: '2026/12/04 公布｜12/18 盤後生效',
+        rebalanceSummary: '1 進 1 出',
+        added: ['台塑 (1301)'],
+        removed: ['京元電子 (2449)'],
+        candidates: ['世芯-KY (3661)', '彰銀 (2801)', '台化 (1326)', '和泰車 (2207)', '瑞昱 (2379)'],
+        topHoldings: [
+          { name: '台積電', weight: '56.45%' },
+          { name: '聯發科', weight: '6.74%' },
+          { name: '台達電', weight: '3.40%' },
+          { name: '鴻海', weight: '前五大成分股' },
+          { name: '日月光投控', weight: '前五大成分股' }
+        ],
+        logic: {
+          universe: '臺灣證券交易所上市公司普通股',
+          criteria: '挑選總市值最大前 50 家公司，依自由流通量調整市值加權',
+          buffer: '設有市值排名資格篩選與緩衝機制，並公布 5 檔候補名單',
+          cap: '市值加權，大型權值股（台積電）比重高'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '0056',
+        name: '元大高股息',
+        category: '高股息',
+        price: 45.00,
+        nav: 44.81,
+        premiumPct: 0.42,
+        volume: 84355,
+        aumBillion: 7556.5,
+        beneficiariesWan: 183.9,
+        ytdReturn: 36.0,
+        divFreq: '季配（1、4、7、10月）',
+        div2026: '4.936 元（0.866 / 1.00 / 1.35 / 1.72）',
+        constituentCount: 50,
+        indexName: '臺灣高股息指數',
+        reviewMonths: [6, 12],
+        reviewSchedule: '每年 6、12 月半年度審核（3、9 月另有季度權重檢視）',
+        transitionDays: '5 個交易日過渡期（12/21～12/28 分批調整）',
+        latestReviewDate: '2026/12/04 公布｜12/18 盤後生效',
+        rebalanceSummary: '5 進 5 出',
+        added: ['緯穎 (6669)', '聯茂 (6213)', '神達 (3706)', '台塑化 (6505)', '祥碩 (5269)'],
+        removed: ['聯發科 (2454)', '正新 (2105)', '日月光投控 (3711)', '華南金 (2880)', '兆豐金 (2886)'],
+        candidates: [],
+        topHoldings: [
+          { name: '電子產業合計', weight: '調整後約 60%' },
+          { name: '新納入 AI 指標', weight: '緯穎、聯茂、神達、祥碩' }
+        ],
+        logic: {
+          universe: '臺灣 50 指數與臺灣中型 100 指數（共 150 檔）',
+          criteria: '預測未來 1 年現金股利殖利率最高 50 檔，採殖利率加權',
+          buffer: '排名第 35 名以內納入、第 66 名以後剔除，並限制換股檔數',
+          cap: '每季檢視權重上限，審核生效日起 5 個交易日逐步再平衡'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00878',
+        name: '國泰永續高股息',
+        category: '高股息',
+        price: 27.50,
+        nav: 27.37,
+        premiumPct: 0.47,
+        volume: 111737,
+        aumBillion: 5815.44,
+        beneficiariesWan: 182.8,
+        ytdReturn: 49.66,
+        divFreq: '季配（2、5、8、11月）',
+        div2026: '3.34 元（0.42 / 0.66 / 1.01 / 1.25）',
+        constituentCount: 30,
+        indexName: 'MSCI臺灣ESG永續高股息精選30指數',
+        reviewMonths: [5, 11],
+        reviewSchedule: '每年 5、11 月半年度定期審核',
+        transitionDays: '12/01 已正式生效',
+        latestReviewDate: '2026/11 定審｜12/01 已生效',
+        rebalanceSummary: '3 進 2 出',
+        added: ['第一金 (2892)', '永豐金 (2890)', '群聯 (8299)'],
+        removed: ['中租-KY (5871)', '長榮 (2603)'],
+        candidates: [],
+        topHoldings: [
+          { name: '配置風格', weight: '金融股與大型電子股並重' },
+          { name: '本次新增焦點', weight: '第一金、永豐金、群聯' }
+        ],
+        logic: {
+          universe: 'MSCI 臺灣指數（大型與中型股）',
+          criteria: 'MSCI ESG 評級 BB 以上、爭議分數達 3 分以上（既有 1 分以上），再篩選高股息 30 檔',
+          buffer: '既有成分股爭議分數門檻較寬鬆以降低週轉率',
+          cap: '金融與大型電子均衡配置，著重歷史配息穩定性'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00919',
+        predictedNext: {
+          nextReview: '2026/12/16 盤後公布（倒數中）',
+          estChangeCount: '預估約 8 檔',
+          predictedAdd: ['創見 (2451)', '亞泥 (1102)', '緯穎 (6669)', '中再保 (2851)'],
+          predictedRemove: ['致伸 (4915)'],
+          impactNote: '小摩預估中再保現金殖利率約 5%、潛在買盤占流通股數約 6%；致伸因市值跌破門檻恐面臨賣壓',
+          ruleBasis: '預估股利率 × 前三季 EPS 成長 × 日成交額 > 8,000 萬'
+        },
+        name: '群益台灣精選高息',
+        category: '高股息',
+        price: 26.49,
+        nav: 26.30,
+        premiumPct: 0.72,
+        volume: 330602,
+        aumBillion: null,
+        beneficiariesWan: 158.6,
+        ytdReturn: 31.0,
+        divFreq: '季配（3、6、9、12月，具收益平準金）',
+        div2026: '前三季 0.78 / 1.00 / 1.10 元（12/16 除息）',
+        constituentCount: 40,
+        indexName: '臺灣指數公司特選臺灣上市上櫃精選高息指數',
+        reviewMonths: [5, 12],
+        reviewSchedule: '每年 5 月與 12 月定審',
+        transitionDays: '預計 2026/12/16 盤後公布、12/17 生效',
+        latestReviewDate: '2026/12/16 預計公布（6 月曾 18 進 18 出）',
+        rebalanceSummary: '12/16 待公布',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '配置風格', weight: '金融股集中度較突出' },
+          { name: '2026/6 納入代表', weight: '廣達、瑞昱、凱基金、鈊象等 18 檔' }
+        ],
+        logic: {
+          universe: '上市櫃普通股，日均成交額逾 8,000 萬元、近四季稅後 ROE 為正',
+          criteria: '5 月依已公告股利率排序取前 40 檔；12 月依預估股利率搭配前三季 EPS 成長率排序',
+          buffer: '須至少 20 檔屬前 150 大市值，且至少 7 檔屬前 50 大市值（2025/04 規則調整）',
+          cap: '5 月排除未公告股利及生效日前已除息之年配息股'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00929',
+        predictedNext: {
+          nextReview: '2026/12 定審待公布',
+          estChangeCount: '預估約 16 檔',
+          predictedAdd: ['創見 (2451)', '緯穎 (6669)'],
+          predictedRemove: ['致伸 (4915)'],
+          impactNote: '聚焦高息電子科技股，創見與緯穎獲多檔高息 ETF 同步鎖定',
+          ruleBasis: '科技股前 200 大市值 × 殖利率排序（28/52 緩衝區）'
+        },
+        name: '復華台灣科技優息',
+        category: '科技／主題型',
+        price: 22.13,
+        nav: 22.11,
+        premiumPct: 0.09,
+        volume: 59876,
+        aumBillion: 1479.68,
+        beneficiariesWan: null,
+        ytdReturn: 45.32,
+        divFreq: '月配息',
+        div2026: '月配機制（聚焦電子科技股）',
+        constituentCount: 40,
+        indexName: '臺灣指數公司特選臺灣上市上櫃科技優息指數',
+        reviewMonths: [3, 6, 9, 12],
+        reviewSchedule: '每年 6 月定審成分股（第 7 個交易日資料截止）；3、9、12 月權重定審',
+        transitionDays: '12 月進行季度權重檢視',
+        latestReviewDate: '2026/12 權重定審待公布',
+        rebalanceSummary: '12 月權重調整',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '半導體產業', weight: '約 43%（17 檔）' },
+          { name: '電子零組件 / 電腦週邊', weight: '各約 17%（各 7 檔）' }
+        ],
+        logic: {
+          universe: '上市櫃電子科技類股發行市值前 200 大且達 50 億元',
+          criteria: '依股息殖利率遞減排序取前 40 名',
+          buffer: '第 28 名以內直接納入、第 52 名以後剔除，29～52 名以既有成分股優先',
+          cap: '純科技高息策略，一年 1 次成分股定審 + 3 次權重定審'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00940',
+        name: '元大台灣價值高息',
+        category: '高股息',
+        price: 10.84,
+        nav: 10.91,
+        premiumPct: -0.64,
+        volume: 15204,
+        aumBillion: 591.0,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '月配息',
+        div2026: '月配機制',
+        constituentCount: 50,
+        indexName: '臺灣指數公司特選臺灣價值高息指數',
+        reviewMonths: [5, 11],
+        reviewSchedule: '每年 5、11 月定期審核',
+        transitionDays: '5 個交易日分批調整（11/18 生效）',
+        latestReviewDate: '2026/11/18 已生效',
+        rebalanceSummary: '10 進 10 出',
+        added: ['儒鴻 (1476)', '大成鋼 (2027)', '創見 (2451)', '德律 (3030)', '遠傳 (4904)', '宜鼎 (5289)', '聖暉* (5536)', '上海商銀 (5876)', '台塑化 (6505)', '洋基工程 (6691)'],
+        removed: ['英業達 (2356)', '華碩 (2357)', '聯發科 (2454)', '健鼎 (3044)', '大聯大 (3702)', '神達 (3706)', '致伸 (4915)', '和碩 (4938)', '瀚宇博 (5469)', '寶成 (9904)'],
+        candidates: [],
+        topHoldings: [
+          { name: '2026/11 新納入焦點', weight: '創見、宜鼎、聖暉*、遠傳等 10 檔' }
+        ],
+        logic: {
+          universe: '上市櫃前 300 大市值股票',
+          criteria: '融合價值投資指標（本益比、自由現金流、ROE、毛利率）與高股息篩選 50 檔',
+          buffer: '每年兩次汰弱留強，5 月鎖定高息、11 月提前卡位隔年獲利成長股',
+          cap: '設有 5 個交易日調整過渡期降低市場衝擊'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00713',
+        predictedNext: {
+          nextReview: '2026/12 定審待公布（8日過渡期）',
+          estChangeCount: '預估約 15 檔',
+          predictedAdd: ['創見 (2451)', '亞泥 (1102)', '緯穎 (6669)'],
+          predictedRemove: ['致伸 (4915)'],
+          impactNote: '小摩估創見、亞泥、緯穎受惠高息低波資金流入；8 個交易日分批建倉',
+          ruleBasis: '高股息 × 獲利穩定度 × 低波動因子'
+        },
+        name: '元大台灣高息低波',
+        category: '高股息',
+        price: null,
+        nav: null,
+        premiumPct: null,
+        volume: null,
+        aumBillion: 1000.0,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '季配（3、6、9、12月，具收益平準金）',
+        div2026: '近 5 年殖利率維持 6% 以上（經理費 0.30%）',
+        constituentCount: 50,
+        indexName: '臺灣指數公司特選高股息低波動股價指數',
+        reviewMonths: [6, 12],
+        reviewSchedule: '每年 6、12 月第 7 個交易日審核（資料截至 5、11 月底）',
+        transitionDays: '8 個交易日指數調整過渡期',
+        latestReviewDate: '2026/12 定審待公布（6 月曾 15 進 15 出）',
+        rebalanceSummary: '12 月待公布',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '權重特徵', weight: '前 2 大合計逾 18%，前 10 大逾 5 成' }
+        ],
+        logic: {
+          universe: '台股大型與中型股',
+          criteria: '結合高股息、獲利穩定度、營運現金流與低波動因子選取 50 檔',
+          buffer: '半年審核一次，逢高獲利了結高估值個股、轉進低波動標的',
+          cap: '單一成分股權重上限 10%，設 8 個交易日最長過渡期'
+        },
+        snapshotDate: '2026/12 規則資料'
+      },
+      {
+        id: '006208',
+        predictedNext: {
+          nextReview: '2027/03 季度定審',
+          estChangeCount: '與 0050 同步連動',
+          predictedAdd: ['世芯-KY (3661)', '彰銀 (2801)', '台化 (1326)'],
+          predictedRemove: ['市值落出緩衝區個股'],
+          impactNote: '同步追蹤富時臺灣 50 指數候補順位',
+          ruleBasis: '官方候補名單 + 總市值排序'
+        },
+        name: '富邦台50',
+        category: '市值型',
+        price: 206.30,
+        nav: 205.44,
+        premiumPct: 0.42,
+        volume: null,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '半年配（7、11月）',
+        div2026: '經理費約 0.11%（級距式 0.05%～0.15%）',
+        constituentCount: 50,
+        indexName: '富時臺灣50指數',
+        reviewMonths: [3, 6, 9, 12],
+        reviewSchedule: '每年 3、6、9、12 月第 2 個星期五審核，第 3 個星期五後下個交易日生效',
+        transitionDays: '一般調整（12/18 盤後生效，12/21 適用）',
+        latestReviewDate: '2026/12/04 公布｜12/18 盤後生效',
+        rebalanceSummary: '1 進 1 出',
+        added: ['台塑 (1301)'],
+        removed: ['京元電子 (2449)'],
+        candidates: ['世芯-KY (3661)', '彰銀 (2801)', '台化 (1326)', '和泰車 (2207)', '瑞昱 (2379)'],
+        topHoldings: [
+          { name: '追蹤標的', weight: '與 0050 同為臺灣 50 指數（完全複製法為主）' }
+        ],
+        logic: {
+          universe: '臺灣證券交易所上市公司普通股',
+          criteria: '完全複製臺灣 50 指數，投資成分股金額不低於淨資產 90%',
+          buffer: '3 月同步進行年度流動性檢驗',
+          cap: '市值加權，採規模遞減級距式低費用率'
+        },
+        snapshotDate: '2026/12/07'
+      },
+      {
+        id: '00918',
+        name: '大華優利高填息30',
+        category: '高股息',
+        price: 28.60,
+        nav: 28.49,
+        premiumPct: 0.39,
+        volume: 84946,
+        aumBillion: 1492.18,
+        beneficiariesWan: null,
+        ytdReturn: 48.70,
+        divFreq: '季配息',
+        div2026: '2026 YTD 48.70% 跑贏大盤',
+        constituentCount: 30,
+        indexName: '特選台灣優利高填息30指數',
+        reviewMonths: [6, 12],
+        reviewSchedule: '每年 6、12 月定期審核',
+        transitionDays: '依台灣指數公司公告執行',
+        latestReviewDate: '2026/12 定審追蹤中',
+        rebalanceSummary: '30 檔精選',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '策略特色', weight: '強調歷史填息紀錄與股價修復力' }
+        ],
+        logic: {
+          universe: '台灣上市櫃大型流動性佳個股',
+          criteria: '將「歷史填息次數與比率」納入核心篩選指標，降低賺股息賠價差風險',
+          buffer: '精選 30 檔高股利且具填息動能標的',
+          cap: '兼顧股息收益與多頭修復動能'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '009816',
+        name: '凱基台灣TOP50',
+        category: '市值型',
+        price: 12.71,
+        nav: 12.71,
+        premiumPct: 0.00,
+        volume: 280228,
+        aumBillion: 2146.0,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '市值型配置',
+        div2026: '規模突破 2,146 億元',
+        constituentCount: 50,
+        indexName: '臺灣指數公司特選臺灣TOP 50指數',
+        reviewMonths: [5, 11],
+        reviewSchedule: '依指數規則定期審核（11 月調整已生效）',
+        transitionDays: '一般調整（11/18 生效）',
+        latestReviewDate: '2026/11/18 已生效',
+        rebalanceSummary: '3 進 3 出',
+        added: ['台塑 (1301)', '台化 (1326)', '景碩 (3189)'],
+        removed: ['群創 (3481)', '貿聯-KY (3665)', '遠傳 (4904)'],
+        candidates: [],
+        topHoldings: [
+          { name: '2026/11 新增', weight: '台塑、台化、景碩' }
+        ],
+        logic: {
+          universe: '台股大型權值 50 強',
+          criteria: '聚焦台灣前 50 大市值龍頭股',
+          buffer: '定期依市值與流動性汰換',
+          cap: '大型權值市值型配置'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '0052',
+        name: '富邦科技',
+        category: '科技／主題型',
+        price: 49.72,
+        nav: 49.90,
+        premiumPct: -0.36,
+        volume: 34701,
+        aumBillion: 1524.1,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '年配息',
+        div2026: '高含積量科技龍頭（規模 1,524.1 億）',
+        constituentCount: null,
+        indexName: '臺灣資訊科技指數',
+        reviewMonths: [3, 6, 9, 12],
+        reviewSchedule: '隨富時羅素系列指數 3、6、9、12 月定期審核',
+        transitionDays: '12/18 盤後生效',
+        latestReviewDate: '2026/12/04 公布｜12/18 盤後生效',
+        rebalanceSummary: '2 進 1 出',
+        added: ['冠西電 (2466)', '玉晶光 (3406)'],
+        removed: ['志聖 (2467)'],
+        candidates: [],
+        topHoldings: [
+          { name: '核心定位', weight: '市場稱「小台積」，高權重布局台灣資訊科技龍頭' }
+        ],
+        logic: {
+          universe: '富時臺灣 50 與臺灣中型 100 指數中之資訊科技類股',
+          criteria: '涵蓋台灣上市核心半導體與資訊科技龍頭',
+          buffer: '連動富時系列每季定期審核',
+          cap: '市值加權，科技權值高度集中'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00981A',
+        name: '主動統一台股增長',
+        category: '主動式',
+        price: 19.65,
+        nav: 19.81,
+        premiumPct: -0.81,
+        volume: 349614,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '季配（3、6、9、12月，具平準金）',
+        div2026: '經理人陳釧瑤｜2025/05/27 掛牌，經理費 1.0%～1.2%',
+        constituentCount: null,
+        indexName: '績效指標：發行量加權股價報酬指數（主動選股）',
+        reviewMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        reviewSchedule: '無固定審核週期，經理人每日靈活調整持股',
+        transitionDays: '每日盤後投信官網揭露最新持股張數（PCF）',
+        latestReviewDate: '每日盤後自動比對 T 日 vs T-1 日',
+        rebalanceSummary: '每日主動進出',
+        predictedNext: {
+          nextReview: '每日盤後動態調整（無固定審核日）',
+          estChangeCount: '每日追蹤加減碼張數',
+          predictedAdd: ['大型權值＋AI創新成長股（市值前 300 大）'],
+          predictedRemove: ['依盤後 PCF 股數比對偵測減碼／清倉'],
+          impactNote: '至少 60% 配置台股大型股，部署自動更新後每天自動比對持股張數增減（2026/12/11 持有台積電 20,216 張）',
+          ruleBasis: '主動選股（大型＋創新＋成長）× 每日 PCF 張數比對'
+        },
+        added: [],
+        removed: [],
+        dailyMoves: [],
+        candidates: [],
+        topHoldings: [
+          { name: '台積電 (2330)', weight: '20,216 張（2026/12/11 持股）' },
+          { name: '核心配置策略', weight: '至少 60% 大型股，鎖定市值前 300 大創新成長股' }
+        ],
+        logic: {
+          universe: '台灣上市櫃市值前 300 大企業（至少 60% 為大型股）',
+          criteria: '以「大型、創新、成長」為核心，由經理人主動選股追求超額報酬',
+          buffer: '不受被動指數審核日限制，最快可每日加減碼換股',
+          cap: '盤中折溢價波動較大（近期 -0.81%～-1.11%），每日盤後追蹤張數變化最具參考價值'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00991A',
+        name: '主動復華未來50',
+        category: '主動式',
+        price: 11.09,
+        nav: 11.19,
+        premiumPct: -0.89,
+        volume: 94308,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '主動式管理',
+        div2026: '高人氣主動式台股 ETF',
+        constituentCount: null,
+        indexName: '不適用（主動選股）',
+        reviewMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        reviewSchedule: '無固定審核日，經理人每日動態調整持股',
+        transitionDays: '每日盤後揭露持股明細',
+        latestReviewDate: '每日動態調整',
+        rebalanceSummary: '每日主動進出',
+        added: [],
+        removed: [],
+        dailyMoves: [],
+        candidates: [],
+        topHoldings: [
+          { name: '操作特性', weight: '部署自動更新後每日比對復華投信持股張數增減' }
+        ],
+        logic: {
+          universe: '台灣具未來成長潛力上市櫃個股',
+          criteria: '主動式選股策略，聚焦未來產業趨勢與獲利成長標的',
+          buffer: '每日可彈性加減碼，無固定換股過渡期',
+          cap: '須留意折溢價變化（2026/12/11 折價 -0.89%）'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00982A',
+        name: '主動群益台灣強棒',
+        category: '主動式',
+        price: 14.93,
+        nav: 15.01,
+        premiumPct: -0.53,
+        volume: 32209,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '主動式管理',
+        div2026: '群益主動式台股選股 ETF',
+        constituentCount: null,
+        indexName: '不適用（主動選股）',
+        reviewMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        reviewSchedule: '無固定審核日，經理人每日動態調整持股',
+        transitionDays: '每日盤後揭露持股明細',
+        latestReviewDate: '每日動態調整',
+        rebalanceSummary: '每日主動進出',
+        added: [],
+        removed: [],
+        dailyMoves: [],
+        candidates: [],
+        topHoldings: [
+          { name: '操作特性', weight: '部署自動更新後每日比對群益投信持股張數增減' }
+        ],
+        logic: {
+          universe: '台灣上市櫃具強勢動能與基本面個股',
+          criteria: '主動選股，結合產業趨勢與獲利成長動態換股',
+          buffer: '每日可彈性調整持股權重',
+          cap: '須留意折溢價變化（2026/12/11 折價 -0.53%）'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00937B',
+        name: '群益ESG投等債20+',
+        category: '債券型',
+        price: 14.46,
+        nav: 14.445,
+        premiumPct: 0.10,
+        volume: 61436,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '月配息',
+        div2026: '長天期投資等級美元公司債',
+        constituentCount: null,
+        indexName: 'ICE ESG 20年期以上BBB級成熟市場大型美元公司債指數',
+        reviewMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        reviewSchedule: '每月月底依債券指數規則再平衡',
+        transitionDays: '月底債券指數調整',
+        latestReviewDate: '每月月底再平衡',
+        rebalanceSummary: '月度再平衡',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '資產類別', weight: '20 年期以上 BBB 級成熟市場美元投資等級債' }
+        ],
+        logic: {
+          universe: '成熟市場大型美元公司債',
+          criteria: '剩餘到期年限 20 年以上、BBB 級投等債並納入 ESG 篩選',
+          buffer: '每月月底定期再平衡',
+          cap: '受美國公債殖利率與匯率波動影響顯著'
+        },
+        snapshotDate: '2026/12/11'
+      },
+      {
+        id: '00679B',
+        name: '元大美債20年',
+        category: '債券型',
+        price: 26.79,
+        nav: 26.7748,
+        premiumPct: 0.06,
+        volume: 38672,
+        aumBillion: null,
+        beneficiariesWan: null,
+        ytdReturn: null,
+        divFreq: '季配息',
+        div2026: '美國長天期公債避險配置',
+        constituentCount: null,
+        indexName: 'ICE美國政府20+年期債券指數',
+        reviewMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        reviewSchedule: '每月月底依 ICE 債券指數規則再平衡',
+        transitionDays: '月底債券指數調整',
+        latestReviewDate: '每月月底再平衡',
+        rebalanceSummary: '月度再平衡',
+        added: [],
+        removed: [],
+        candidates: [],
+        topHoldings: [
+          { name: '資產類別', weight: '美國財政部發行之 20 年期以上公債' }
+        ],
+        logic: {
+          universe: '美國政府發行之長天期公債',
+          criteria: '剩餘到期日 20 年以上、固定利率美元計價公債',
+          buffer: '每月月底依市值調整權重',
+          cap: '信用風險極低，主要反映利率存續期間與美元匯率'
+        },
+        snapshotDate: '2026/12/11'
+      }
+    ];
+
+    const state = {
+      etfs: [...INITIAL_ETFS],
+      activeTab: 'overview',
+      search: '',
+      category: '全部',
+      sortBy: 'aumDesc',
+      selectedId: '0050',
+      alertThreshold: 0.5,
+      rebalanceEtf: 'all',
+      rebalanceAction: 'all',
+      predFilter: 'all',
+      predCollapsed: false,
+      calendarMonth: 12,
+      compareIds: ['0050', '0056', '00878'],
+      ev: {
+        winRate: 58,
+        winPct: 4.5,
+        lossPct: 2.5,
+        capital: 300000,
+        costPct: 0.25
+      },
+      lt: {
+        monthly: 15000,
+        years: 10,
+        rate: 8,
+        yieldRate: 5
+      }
+    };
+
+    let premiumChart = null;
+    let evChart = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
+    function fmtNum(val, digits = 2) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
+      return Number(val).toLocaleString('zh-TW', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    }
+
+    function fmtInt(val) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
+      return Math.round(Number(val)).toLocaleString('zh-TW');
+    }
+
+    function fmtPremiumBadge(val) {
+      if (val === null || val === undefined) return '<span class="text-slate-400">—</span>';
+      const sign = val > 0 ? '+' : '';
+      const cls = val >= state.alertThreshold
+        ? 'bg-rose-50 text-rose-700 border-rose-200 font-semibold'
+        : val <= -state.alertThreshold
+          ? 'bg-emerald-50 text-emerald-700 border-emerald-200 font-semibold'
+          : 'bg-slate-50 text-slate-700 border-slate-200';
+      return `<span class="inline-block px-2 py-0.5 rounded-md border text-xs ${cls}">${sign}${val.toFixed(2)}%</span>`;
+    }
+
+    function getFilteredEtfs() {
+      const q = state.search.trim().toLowerCase();
+      return state.etfs
+        .filter(e => {
+          if (state.category !== '全部' && e.category !== state.category) return false;
+          if (!q) return true;
+          const hay = [
+            e.id, e.name, e.category, e.indexName || '',
+            ...(e.added || []), ...(e.removed || [])
+          ].join(' ').toLowerCase();
+          return hay.includes(q);
+        })
+        .sort((a, b) => {
+          if (state.sortBy === 'volume') return (b.volume ?? -1) - (a.volume ?? -1);
+          if (state.sortBy === 'premiumDesc') return (b.premiumPct ?? -999) - (a.premiumPct ?? -999);
+          if (state.sortBy === 'premiumAsc') return (a.premiumPct ?? 999) - (b.premiumPct ?? 999);
+          if (state.sortBy === 'ytdDesc') return (b.ytdReturn ?? -999) - (a.ytdReturn ?? -999);
+          if (state.sortBy === 'aumDesc') return (b.aumBillion ?? -1) - (a.aumBillion ?? -1);
+          return 0;
+        });
+    }
+
+    function renderPredictionRadar() {
+      const predEtfs = state.etfs.filter(e => e.predictedNext && ((e.predictedNext.predictedAdd || []).length || (e.predictedNext.predictedRemove || []).length));
+      const sel = document.getElementById('pred-etf-select');
+      if (sel) {
+        const prevVal = state.predFilter;
+        sel.innerHTML = `<option value="all">全部預測標的 (${predEtfs.length} 檔 ETF)</option>` +
+          predEtfs.map(e => `<option value="${e.id}">${e.id} ${e.name}｜${e.predictedNext.nextReview}</option>`).join('');
+        sel.value = predEtfs.some(e => e.id === prevVal) ? prevVal : 'all';
+      }
+
+      const content = document.getElementById('pred-content');
+      if (content) content.classList.toggle('hidden', state.predCollapsed);
+
+      const addTallies = {};
+      const remTallies = {};
+      predEtfs.forEach(e => {
+        (e.predictedNext.predictedAdd || []).forEach(st => { addTallies[st] = (addTallies[st] || 0) + 1; });
+        (e.predictedNext.predictedRemove || []).forEach(st => { remTallies[st] = (remTallies[st] || 0) + 1; });
+      });
+
+      const topAdds = Object.entries(addTallies).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      const topRems = Object.entries(remTallies).sort((a, b) => b[1] - a[1]).slice(0, 2);
+
+      document.getElementById('pred-hotspot-strip').innerHTML = `
+        <span class="font-bold text-amber-300 shrink-0">多檔共識熱點：</span>
+        ${topAdds.map(([st, cnt]) => `<span class="px-2 py-0.5 rounded-lg bg-rose-500/25 border border-rose-400/40 text-rose-100 font-semibold">▲ ${st}（${cnt}檔預測納入）</span>`).join('')}
+        ${topRems.map(([st, cnt]) => `<span class="px-2 py-0.5 rounded-lg bg-emerald-500/25 border border-emerald-400/40 text-emerald-100 font-semibold">▼ ${st}（${cnt}檔潛在賣壓）</span>`).join('')}
+      `;
+
+      const shown = state.predFilter === 'all' ? predEtfs.slice(0, 4) : predEtfs.filter(e => e.id === state.predFilter);
+      document.getElementById('pred-cards-grid').innerHTML = shown.map(e => `
+        <div data-pred-etf="${e.id}" class="pred-card cursor-pointer rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 p-3.5 space-y-2 transition-colors">
+          <div class="flex items-center justify-between gap-1">
+            <div class="font-bold text-sm text-white">${e.id} ${e.name}</div>
+            <span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-200 font-medium">${e.predictedNext.estChangeCount}</span>
+          </div>
+          <div class="text-[11px] text-indigo-200">${e.predictedNext.nextReview}</div>
+          <div class="flex flex-wrap gap-1 pt-0.5">
+            ${(e.predictedNext.predictedAdd || []).slice(0, 4).map(st => `<span class="text-[11px] px-1.5 py-0.5 rounded bg-rose-500/30 text-rose-100">+ ${st}</span>`).join('')}
+            ${(e.predictedNext.predictedRemove || []).slice(0, 2).map(st => `<span class="text-[11px] px-1.5 py-0.5 rounded bg-emerald-500/30 text-emerald-100">- ${st}</span>`).join('')}
+          </div>
+          <div class="text-[10px] text-slate-300 border-t border-white/10 pt-1.5">演算依據：${e.predictedNext.ruleBasis}</div>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.pred-card').forEach(card => {
+        card.addEventListener('click', () => {
+          state.selectedId = card.dataset.predEtf;
+          switchTab('overview');
+          showToast(`已切換至 ${state.selectedId} 詳情與預測分析`);
+        });
+      });
+    }
+
+    function renderKpis() {
+      const withPrem = state.etfs.filter(e => e.premiumPct !== null && e.premiumPct !== undefined);
+      const maxPrem = withPrem.reduce((a, b) => (b.premiumPct > a.premiumPct ? b : a), withPrem[0] || { id: '—', premiumPct: 0 });
+      const minPrem = withPrem.reduce((a, b) => (b.premiumPct < a.premiumPct ? b : a), withPrem[0] || { id: '—', premiumPct: 0 });
+      const decReviewCount = state.etfs.filter(e => (e.reviewMonths || []).includes(12) && e.category !== '債券型').length;
+      const alertCount = withPrem.filter(e => Math.abs(e.premiumPct) >= state.alertThreshold).length;
+
+      document.getElementById('kpi-strip').innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">追蹤 ETF 檔數</div>
+          <div class="mt-1 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900">${state.etfs.length}</span>
+            <span class="text-xs text-slate-400">支援匯入前 100 檔 JSON</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">最高溢價標的</div>
+          <div class="mt-1 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-rose-600">+${fmtNum(maxPrem.premiumPct)}%</span>
+            <span class="text-xs font-medium text-slate-600">${maxPrem.id} ${maxPrem.name || ''}</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">最深折價標的</div>
+          <div class="mt-1 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-emerald-600">${fmtNum(minPrem.premiumPct)}%</span>
+            <span class="text-xs font-medium text-slate-600">${minPrem.id} ${minPrem.name || ''}</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">折溢價警戒 / 12月審核</div>
+          <div class="mt-1 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-indigo-600">${alertCount}</span>
+            <span class="text-xs text-slate-500">檔逾 ±${state.alertThreshold.toFixed(2)}%｜${decReviewCount} 檔 12 月定審</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCategoryPills() {
+      const cats = ['全部', '市值型', '高股息', '科技／主題型', '主動式', '債券型', '海外股權型', '槓桿／反向型'];
+      const counts = { '全部': state.etfs.length };
+      state.etfs.forEach(e => {
+        const c = e.category || '其他';
+        counts[c] = (counts[c] || 0) + 1;
+      });
+      const container = document.getElementById('category-pills');
+      container.innerHTML = cats
+        .filter(c => c === '全部' || (counts[c] || 0) > 0)
+        .map(c => {
+          const active = state.category === c;
+          return `<button type="button" data-cat="${c}" class="cat-pill px-2.5 py-1.5 rounded-xl text-xs font-medium border ${active ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">${c} <span class="${active ? 'text-slate-300' : 'text-slate-400'}">(${counts[c] || 0})</span></button>`;
+        }).join('');
+      container.querySelectorAll('.cat-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          renderOverview();
+        });
+      });
+    }
+
+    function renderOverview() {
+      renderCategoryPills();
+      const list = getFilteredEtfs();
+      document.getElementById('list-count').textContent = `（顯示 ${list.length} / ${state.etfs.length} 檔）`;
+
+      if (!list.find(e => e.id === state.selectedId) && list.length > 0) {
+        state.selectedId = list[0].id;
+      }
+
+      const tbody = document.getElementById('etf-table-body');
+      if (list.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7" class="py-10 text-center text-sm text-slate-400">找不到符合條件的 ETF，請調整搜尋關鍵字或分類。</td></tr>`;
+      } else {
+        tbody.innerHTML = list.map(e => {
+          const isSel = e.id === state.selectedId;
+          const ytdStr = e.ytdReturn !== null && e.ytdReturn !== undefined
+            ? `<span class="font-semibold text-rose-600">+${e.ytdReturn.toFixed(2)}%</span>`
+            : '<span class="text-slate-400">—</span>';
+          return `
+            <tr data-id="${e.id}" class="etf-row cursor-pointer transition-colors ${isSel ? 'bg-indigo-50/70' : 'hover:bg-slate-50'}">
+              <td class="py-3 px-4">
+                <div class="flex items-center gap-2">
+                  <span class="font-bold text-slate-900">${e.id}</span>
+                  <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-medium">${e.category}</span>
+                </div>
+                <div class="text-xs text-slate-500 mt-0.5">${e.name}</div>
+              </td>
+              <td class="py-3 px-3 text-right font-medium text-slate-800">${fmtNum(e.price)}</td>
+              <td class="py-3 px-3 text-right text-slate-600">${fmtNum(e.nav)}</td>
+              <td class="py-3 px-3 text-right">${fmtPremiumBadge(e.premiumPct)}</td>
+              <td class="py-3 px-3 text-right font-semibold text-slate-800">${e.aumBillion ? fmtNum(e.aumBillion, 1) : '—'}</td>
+              <td class="py-3 px-3 text-right text-slate-600">${fmtInt(e.volume)}</td>
+              <td class="py-3 px-3 text-center">
+                <span class="text-xs px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">${e.rebalanceSummary || '—'}</span>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        tbody.querySelectorAll('.etf-row').forEach(row => {
+          row.addEventListener('click', () => {
+            state.selectedId = row.dataset.id;
+            renderOverview();
+          });
+        });
+      }
+      renderDetailCard();
+    }
+
+    function renderDetailCard() {
+      const e = state.etfs.find(x => x.id === state.selectedId) || state.etfs[0];
+      const box = document.getElementById('etf-detail-card');
+      if (!e) {
+        box.innerHTML = '<p class="text-sm text-slate-400">無資料</p>';
+        return;
+      }
+      const holdingsHtml = (e.topHoldings || []).map(h => `
+        <div class="flex items-center justify-between text-xs py-1.5 border-b border-slate-100 last:border-0">
+          <span class="font-medium text-slate-700">${h.name}</span>
+          <span class="text-slate-600">${h.weight}</span>
+        </div>
+      `).join('');
+
+      const addedHtml = (e.added && e.added.length)
+        ? e.added.map(s => `<span class="inline-block text-[11px] px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 border border-rose-200">+ ${s}</span>`).join(' ')
+        : '<span class="text-xs text-slate-400">本期無公告新增名單</span>';
+
+      const removedHtml = (e.removed && e.removed.length)
+        ? e.removed.map(s => `<span class="inline-block text-[11px] px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">- ${s}</span>`).join(' ')
+        : '<span class="text-xs text-slate-400">本期無公告刪除名單</span>';
+
+      box.innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl font-extrabold text-slate-900">${e.id}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">${e.category}</span>
+            </div>
+            <div class="text-sm font-semibold text-slate-700 mt-0.5">${e.name}</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">${e.indexName || '—'}</div>
+          </div>
+          <div class="text-right">
+            <div class="text-lg font-bold text-slate-900">${fmtNum(e.price)}</div>
+            <div class="mt-0.5">${fmtPremiumBadge(e.premiumPct)}</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 text-xs">
+          <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-slate-400">基金規模</div>
+            <div class="font-bold text-slate-800 mt-0.5">${e.aumBillion ? fmtNum(e.aumBillion, 1) + ' 億元' : '依最新公告'}</div>
+          </div>
+          <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-slate-400">成分股數 / 配息</div>
+            <div class="font-bold text-slate-800 mt-0.5">${e.constituentCount ? e.constituentCount + ' 檔' : '動態'}｜${e.divFreq}</div>
+          </div>
+          <div class="col-span-2 p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="text-slate-400">2026 配息與備註</div>
+            <div class="font-medium text-slate-800 mt-0.5">${e.div2026 || '—'}</div>
+          </div>
+        </div>
+
+        ${e.predictedNext ? `
+        <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-amber-900">下次換股自動預測（優先追蹤）</span>
+            <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-amber-200 text-amber-950">${e.predictedNext.nextReview}</span>
+          </div>
+          <div class="flex flex-wrap gap-1">
+            ${(e.predictedNext.predictedAdd || []).map(x => `<span class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 font-semibold">預測納入：${x}</span>`).join('')}
+            ${(e.predictedNext.predictedRemove || []).map(x => `<span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">潛在剔除：${x}</span>`).join('')}
+          </div>
+          <p class="text-[11px] text-amber-900/80 leading-relaxed">${e.predictedNext.impactNote || ''}</p>
+        </div>` : ''}
+
+        <div>
+          <h3 class="text-xs font-bold text-slate-800 uppercase tracking-wider mb-1.5">重點持股與配置結構</h3>
+          <div class="bg-slate-50/70 rounded-xl px-3 py-1 border border-slate-100">${holdingsHtml}</div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold text-slate-800 uppercase tracking-wider">最新換股異動</h3>
+            <span class="text-[11px] text-indigo-600 font-medium">${e.latestReviewDate || ''}</span>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[11px] font-medium text-slate-500">新增納入</div>
+            <div class="flex flex-wrap gap-1.5">${addedHtml}</div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[11px] font-medium text-slate-500">刪除剔除</div>
+            <div class="flex flex-wrap gap-1.5">${removedHtml}</div>
+          </div>
+        </div>
+
+        <div class="p-3 rounded-xl bg-indigo-50/60 border border-indigo-100 text-xs space-y-1">
+          <div class="font-bold text-indigo-900">換股審核與選股核心</div>
+          <p class="text-indigo-900/80 leading-relaxed">${e.logic?.criteria || '—'}</p>
+          <div class="text-[11px] text-indigo-700 pt-1">審核時程：${e.reviewSchedule}</div>
+        </div>
+        <div class="text-[11px] text-slate-400 text-right">快照基準：${e.snapshotDate || '2026/12'}</div>
+      `;
+    }
+
+    function renderPremiumTab() {
+      document.getElementById('threshold-val').textContent = state.alertThreshold.toFixed(2);
+      document.querySelectorAll('.threshold-echo').forEach(el => el.textContent = state.alertThreshold.toFixed(2));
+
+      const data = state.etfs
+        .filter(e => e.premiumPct !== null && e.premiumPct !== undefined)
+        .sort((a, b) => b.premiumPct - a.premiumPct);
+
+      const high = data.filter(e => e.premiumPct >= state.alertThreshold);
+      const low = data.filter(e => e.premiumPct <= -state.alertThreshold);
+
+      document.getElementById('high-prem-count').textContent = `${high.length} 檔`;
+      document.getElementById('low-disc-count').textContent = `${low.length} 檔`;
+
+      document.getElementById('high-prem-list').innerHTML = high.length
+        ? high.map(e => `
+          <div class="flex items-center justify-between p-2.5 rounded-xl bg-rose-50/60 border border-rose-100 text-xs">
+            <div><span class="font-bold text-slate-900">${e.id}</span> ${e.name} <span class="text-slate-400">(${e.category})</span></div>
+            <div class="text-right"><span class="font-bold text-rose-700">+${e.premiumPct.toFixed(2)}%</span> <span class="text-slate-500 ml-1">市價 ${fmtNum(e.price)} / 淨值 ${fmtNum(e.nav)}</span></div>
+          </div>`).join('')
+        : '<p class="text-xs text-slate-400 py-3">目前沒有超過此閾值的溢價 ETF。</p>';
+
+      document.getElementById('low-disc-list').innerHTML = low.length
+        ? low.map(e => `
+          <div class="flex items-center justify-between p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-xs">
+            <div><span class="font-bold text-slate-900">${e.id}</span> ${e.name} <span class="text-slate-400">(${e.category})</span></div>
+            <div class="text-right"><span class="font-bold text-emerald-700">${e.premiumPct.toFixed(2)}%</span> <span class="text-slate-500 ml-1">市價 ${fmtNum(e.price)} / 淨值 ${fmtNum(e.nav)}</span></div>
+          </div>`).join('')
+        : '<p class="text-xs text-slate-400 py-3">目前沒有超過此閾值的折價 ETF。</p>';
+
+      const ctx = document.getElementById('premium-chart').getContext('2d');
+      if (premiumChart) premiumChart.destroy();
+      premiumChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: data.map(e => `${e.id} ${e.name}`),
+          datasets: [{
+            label: '折溢價 (%)',
+            data: data.map(e => e.premiumPct),
+            backgroundColor: data.map(e => {
+              if (e.premiumPct >= state.alertThreshold) return '#e11d48';
+              if (e.premiumPct <= -state.alertThreshold) return '#059669';
+              return e.premiumPct >= 0 ? '#fb7185' : '#34d399';
+            }),
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: ctx => `折溢價：${ctx.raw > 0 ? '+' : ''}${ctx.raw.toFixed(2)}%`
+              }
+            }
+          },
+          scales: {
+            y: {
+              grid: { color: '#f1f5f9' },
+              ticks: { callback: v => `${v}%` }
+            },
+            x: {
+              grid: { display: false },
+              ticks: { font: { size: 11 } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderRebalanceTab() {
+      const etfsWithChanges = state.etfs.filter(e =>
+        (e.added && e.added.length) || (e.removed && e.removed.length) || (e.dailyMoves && e.dailyMoves.length) || e.category === '主動式'
+      );
+      const sel = document.getElementById('rebalance-etf-filter');
+      const currentVal = state.rebalanceEtf;
+      sel.innerHTML = `<option value="all">全部有換股／主動式 ETF (${etfsWithChanges.length})</option>` +
+        etfsWithChanges.map(e => `<option value="${e.id}">${e.id} ${e.name}（${e.rebalanceSummary}）</option>`).join('');
+      sel.value = etfsWithChanges.some(e => e.id === currentVal) ? currentVal : 'all';
+
+      const rows = [];
+      const addCounts = {};
+      etfsWithChanges.forEach(e => {
+        (e.dailyMoves || []).forEach(m => {
+          const isAdd = (m.diffLots || 0) > 0 || m.action === '新買進' || m.action === '加碼';
+          if (isAdd) addCounts[m.stock] = (addCounts[m.stock] || 0) + 1;
+          rows.push({
+            etf: e,
+            action: isAdd ? 'add' : 'remove',
+            badge: m.action || (isAdd ? '加碼' : '減碼'),
+            stock: m.stock,
+            detail: `${m.diffLots > 0 ? '+' : ''}${fmtInt(m.diffLots)} 張${m.weightChange !== undefined && m.weightChange !== null ? ` (${m.weightChange > 0 ? '+' : ''}${Number(m.weightChange).toFixed(2)}%)` : ''}`,
+            timing: `每日 PCF 比對 (${e.snapshotDate || ''})`
+          });
+        });
+        (e.added || []).forEach(stock => {
+          addCounts[stock] = (addCounts[stock] || 0) + 1;
+          rows.push({ etf: e, action: 'add', badge: '新增納入', stock, detail: e.rebalanceSummary, timing: e.transitionDays });
+        });
+        (e.removed || []).forEach(stock => {
+          rows.push({ etf: e, action: 'remove', badge: '刪除剔除', stock, detail: e.rebalanceSummary, timing: e.transitionDays });
+        });
+        if (e.category === '主動式' && !(e.dailyMoves && e.dailyMoves.length)) {
+          rows.push({
+            etf: e,
+            action: 'add',
+            badge: '主動每日追蹤',
+            stock: e.id === '00981A' ? '台積電 (2330) 等每日動態持股' : '部署後每日盤後自動比對張數增減',
+            detail: 'T 日 vs T-1 日自動相減',
+            timing: e.transitionDays
+          });
+        }
+      });
+
+      const overlaps = Object.entries(addCounts).filter(([, c]) => c >= 2);
+      const banner = document.getElementById('rebalance-overlap-banner');
+      if (overlaps.length) {
+        banner.innerHTML = `<strong>多檔 ETF 同步納入／加碼焦點：</strong> ${overlaps.map(([st, c]) => `<span class="inline-block mx-1 px-2 py-0.5 rounded bg-amber-200/70 font-semibold">${st}（${c} 檔）</span>`).join('')}`;
+      } else {
+        banner.textContent = '部署 GitHub Actions 後，系統每日盤後自動比對元大、統一主動式（00981A 等）與富邦 API 持股張數，並標示多檔同步買進個股。';
+      }
+
+      const filtered = rows.filter(r => {
+        if (state.rebalanceEtf !== 'all' && r.etf.id !== state.rebalanceEtf) return false;
+        if (state.rebalanceAction === 'active') return r.etf.category === '主動式';
+        if (state.rebalanceAction !== 'all' && r.action !== state.rebalanceAction) return false;
+        return true;
+      });
+
+      document.getElementById('rebalance-table-body').innerHTML = filtered.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-4 font-semibold text-slate-900">${r.etf.id} <span class="font-normal text-xs text-slate-500">${r.etf.name}</span></td>
+          <td class="py-2.5 px-3">
+            ${r.action === 'add'
+              ? `<span class="px-2 py-0.5 rounded-md text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">${r.badge}</span>`
+              : `<span class="px-2 py-0.5 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">${r.badge}</span>`}
+          </td>
+          <td class="py-2.5 px-3 font-medium text-slate-800">${r.stock}</td>
+          <td class="py-2.5 px-3 text-xs text-slate-600">${r.detail}</td>
+          <td class="py-2.5 px-3 text-xs text-slate-600">${r.timing}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderCalendarTab() {
+      const grid = document.getElementById('month-grid');
+      grid.innerHTML = Array.from({ length: 12 }, (_, i) => i + 1).map(m => {
+        const count = state.etfs.filter(e => (e.reviewMonths || []).includes(m) && e.category !== '債券型' && e.category !== '主動式').length;
+        const active = state.calendarMonth === m;
+        return `
+          <button type="button" data-month="${m}" class="month-btn p-2.5 rounded-xl border text-center transition-all ${active ? 'bg-slate-900 text-white border-slate-900 shadow-sm' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'}">
+            <div class="text-sm font-bold">${m}月</div>
+            <div class="text-[11px] mt-0.5 ${active ? 'text-slate-300' : 'text-slate-400'}">${count} 檔定審</div>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.month-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.calendarMonth = Number(btn.dataset.month);
+          renderCalendarTab();
+        });
+      });
+
+      const list = state.etfs.filter(e => {
+        if (state.calendarMonth === 'all') return true;
+        return (e.reviewMonths || []).includes(state.calendarMonth);
+      });
+
+      document.getElementById('calendar-results').innerHTML = list.map(e => `
+        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/60 space-y-1.5 card-hover">
+          <div class="flex items-center justify-between">
+            <div class="font-bold text-slate-900">${e.id} ${e.name} <span class="text-xs font-medium text-indigo-600 ml-1">${e.category}</span></div>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-white border border-slate-200 text-slate-600">${e.rebalanceSummary}</span>
+          </div>
+          <div class="text-xs text-slate-700"><strong>審核規則：</strong>${e.reviewSchedule}</div>
+          <div class="text-xs text-slate-600"><strong>過渡期／生效：</strong>${e.transitionDays}</div>
+          <div class="text-[11px] text-slate-500">近期進度：${e.latestReviewDate}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderLogicTab() {
+      const sel = document.getElementById('logic-selector');
+      sel.innerHTML = state.etfs.map(e => {
+        const checked = state.compareIds.includes(e.id);
+        return `
+          <button type="button" data-cid="${e.id}" class="compare-pill px-3 py-1.5 rounded-xl text-xs font-medium border transition-colors ${checked ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}">
+            ${checked ? '✓ ' : ''}${e.id} ${e.name}
+          </button>
+        `;
+      }).join('');
+
+      sel.querySelectorAll('.compare-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.cid;
+          if (state.compareIds.includes(id)) {
+            if (state.compareIds.length === 1) {
+              showToast('至少保留 1 檔 ETF 進行檢視');
+              return;
+            }
+            state.compareIds = state.compareIds.filter(x => x !== id);
+          } else {
+            if (state.compareIds.length >= 3) {
+              state.compareIds = [...state.compareIds.slice(1), id];
+            } else {
+              state.compareIds = [...state.compareIds, id];
+            }
+          }
+          renderLogicTab();
+        });
+      });
+
+      const selected = state.compareIds.map(id => state.etfs.find(e => e.id === id)).filter(Boolean);
+      document.getElementById('logic-compare-grid').innerHTML = selected.map(e => `
+        <div class="rounded-2xl border border-slate-200 bg-white p-4 space-y-3 shadow-sm">
+          <div class="border-b border-slate-100 pb-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-lg font-extrabold text-slate-900">${e.id}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-medium">${e.category}</span>
+            </div>
+            <div class="text-sm font-semibold text-slate-700">${e.name}</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">${e.indexName}</div>
+          </div>
+          <div class="space-y-2.5 text-xs">
+            <div><div class="text-slate-400 font-medium">採樣母體</div><div class="text-slate-800 mt-0.5 leading-relaxed">${e.logic?.universe || '—'}</div></div>
+            <div><div class="text-slate-400 font-medium">核心篩選邏輯</div><div class="text-slate-800 mt-0.5 leading-relaxed">${e.logic?.criteria || '—'}</div></div>
+            <div><div class="text-slate-400 font-medium">緩衝區與汰換規則</div><div class="text-slate-800 mt-0.5 leading-relaxed">${e.logic?.buffer || '—'}</div></div>
+            <div><div class="text-slate-400 font-medium">權重與結構特色</div><div class="text-slate-800 mt-0.5 leading-relaxed">${e.logic?.cap || '—'}</div></div>
+            <div class="pt-1 border-t border-slate-100"><div class="text-slate-400 font-medium">審核頻率</div><div class="text-indigo-700 font-medium mt-0.5">${e.reviewSchedule}</div></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderEvTab() {
+      const { winRate, winPct, lossPct, capital, costPct } = state.ev;
+      document.getElementById('ev-winrate-label').textContent = `${winRate}%`;
+      document.getElementById('ev-winpct-label').textContent = `+${winPct.toFixed(1)}%`;
+      document.getElementById('ev-losspct-label').textContent = `-${lossPct.toFixed(1)}%`;
+
+      const p = winRate / 100;
+      const q = 1 - p;
+      const netEvPct = (p * winPct) - (q * lossPct) - costPct;
+      const evAmount = capital * (netEvPct / 100);
+      const rewardRisk = lossPct > 0 ? winPct / lossPct : 0;
+      const kelly = rewardRisk > 0 ? Math.max(0, (p - q / rewardRisk) * 100) : 0;
+
+      document.getElementById('ev-kpis').innerHTML = `
+        <div class="p-3 rounded-xl border ${netEvPct >= 0 ? 'bg-rose-50 border-rose-200' : 'bg-emerald-50 border-emerald-200'}">
+          <div class="text-[11px] text-slate-600">單次淨期望報酬</div>
+          <div class="text-xl font-extrabold mt-0.5 ${netEvPct >= 0 ? 'text-rose-700' : 'text-emerald-700'}">${netEvPct >= 0 ? '+' : ''}${netEvPct.toFixed(2)}%</div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-[11px] text-slate-500">單次期望損益</div>
+          <div class="text-xl font-bold text-slate-900 mt-0.5">${evAmount >= 0 ? '+' : ''}${fmtInt(evAmount)} 元</div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-[11px] text-slate-500">盈虧比 (W/L)</div>
+          <div class="text-xl font-bold text-slate-900 mt-0.5">${rewardRisk.toFixed(2)} : 1</div>
+        </div>
+        <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200">
+          <div class="text-[11px] text-indigo-700">半凱利建議倉位</div>
+          <div class="text-xl font-bold text-indigo-900 mt-0.5">${(kelly / 2).toFixed(1)}%</div>
+        </div>
+      `;
+
+      const trades = Array.from({ length: 21 }, (_, i) => i);
+      const expectedCurve = trades.map(n => Math.round(capital * Math.pow(1 + netEvPct / 100, n)));
+      const bullCurve = trades.map(n => Math.round(capital * Math.pow(1 + (netEvPct + 0.6) / 100, n)));
+      const bearCurve = trades.map(n => Math.round(capital * Math.pow(1 + (netEvPct - 0.6) / 100, n)));
+
+      const ctx = document.getElementById('ev-chart').getContext('2d');
+      if (evChart) evChart.destroy();
+      evChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: trades.map(t => `第${t}次`),
+          datasets: [
+            { label: '期望複利曲線', data: expectedCurve, borderColor: '#0f172a', backgroundColor: 'rgba(15,23,42,0.08)', fill: false, tension: 0.25, borderWidth: 2.5 },
+            { label: '樂觀情境 (+0.6%)', data: bullCurve, borderColor: '#e11d48', borderDash: [4, 4], fill: false, tension: 0.25, borderWidth: 1.5, pointRadius: 0 },
+            { label: '保守情境 (-0.6%)', data: bearCurve, borderColor: '#059669', borderDash: [4, 4], fill: false, tension: 0.25, borderWidth: 1.5, pointRadius: 0 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'top', labels: { boxWidth: 12, font: { size: 11 } } } },
+          scales: {
+            y: { grid: { color: '#f1f5f9' }, ticks: { callback: v => `${Math.round(v / 10000)}萬` } },
+            x: { grid: { display: false }, ticks: { maxTicksLimit: 7 } }
+          }
+        }
+      });
+
+      renderLongTermEv();
+    }
+
+    function renderLongTermEv() {
+      const { monthly, years, rate, yieldRate } = state.lt;
+      const months = Math.max(1, years * 12);
+      const r = (rate / 100) / 12;
+      const totalInvested = monthly * months;
+      const fv = r > 0 ? monthly * ((Math.pow(1 + r, months) - 1) / r) * (1 + r) : totalInvested;
+      const totalGain = fv - totalInvested;
+      const annualDivAtEnd = fv * (yieldRate / 100);
+
+      document.getElementById('lt-result').innerHTML = `
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs text-slate-500">累計投入本金</div>
+          <div class="text-lg font-bold text-slate-900 mt-0.5">${fmtInt(totalInvested)} 元</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200">
+          <div class="text-xs text-rose-700">${years} 年後預估總資產（含息複利）</div>
+          <div class="text-lg font-extrabold text-rose-700 mt-0.5">${fmtInt(fv)} 元 <span class="text-xs font-medium">(+${fmtInt(totalGain)})</span></div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-200">
+          <div class="text-xs text-indigo-700">期末預估年領股息（殖利率 ${yieldRate}%）</div>
+          <div class="text-lg font-bold text-indigo-900 mt-0.5">${fmtInt(annualDivAtEnd)} 元 / 年</div>
+        </div>
+      `;
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+      ['overview', 'premium', 'rebalance', 'calendar', 'logic', 'ev', 'auto'].forEach(id => {
+        document.getElementById(`panel-${id}`).classList.toggle('hidden', id !== tab);
+      });
+      if (tab === 'overview') renderOverview();
+      if (tab === 'premium') renderPremiumTab();
+      if (tab === 'rebalance') renderRebalanceTab();
+      if (tab === 'calendar') renderCalendarTab();
+      if (tab === 'logic') renderLogicTab();
+      if (tab === 'ev') renderEvTab();
+    }
+
+    function bindEvents() {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      document.getElementById('pred-etf-select').addEventListener('change', e => {
+        state.predFilter = e.target.value;
+        renderPredictionRadar();
+      });
+
+      document.getElementById('btn-pred-toggle').addEventListener('click', () => {
+        state.predCollapsed = !state.predCollapsed;
+        renderPredictionRadar();
+      });
+
+      document.getElementById('search-input').addEventListener('input', e => {
+        state.search = e.target.value;
+        renderOverview();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', e => {
+        state.sortBy = e.target.value;
+        renderOverview();
+      });
+
+      document.getElementById('threshold-slider').addEventListener('input', e => {
+        state.alertThreshold = Number(e.target.value);
+        renderKpis();
+        renderPremiumTab();
+      });
+
+      document.getElementById('rebalance-etf-filter').addEventListener('change', e => {
+        state.rebalanceEtf = e.target.value;
+        renderRebalanceTab();
+      });
+
+      document.getElementById('rebalance-action-filter').addEventListener('change', e => {
+        state.rebalanceAction = e.target.value;
+        renderRebalanceTab();
+      });
+
+      document.getElementById('btn-cal-all').addEventListener('click', () => {
+        state.calendarMonth = 'all';
+        renderCalendarTab();
+      });
+
+      // EV controls
+      ['ev-winrate', 'ev-winpct', 'ev-losspct', 'ev-capital', 'ev-cost'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          state.ev.winRate = Number(document.getElementById('ev-winrate').value) || 50;
+          state.ev.winPct = Number(document.getElementById('ev-winpct').value) || 1;
+          state.ev.lossPct = Number(document.getElementById('ev-losspct').value) || 1;
+          state.ev.capital = Math.max(1000, Number(document.getElementById('ev-capital').value) || 100000);
+          state.ev.costPct = Math.max(0, Number(document.getElementById('ev-cost').value) || 0);
+          renderEvTab();
+        });
+      });
+
+      document.querySelectorAll('.ev-preset').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const presets = {
+            tofu: { winRate: 58, winPct: 4.5, lossPct: 2.5, costPct: 0.25 },
+            arb: { winRate: 72, winPct: 1.2, lossPct: 0.8, costPct: 0.20 },
+            swing: { winRate: 54, winPct: 6.0, lossPct: 3.5, costPct: 0.30 }
+          };
+          const p = presets[btn.dataset.preset];
+          Object.assign(state.ev, p);
+          document.getElementById('ev-winrate').value = p.winRate;
+          document.getElementById('ev-winpct').value = p.winPct;
+          document.getElementById('ev-losspct').value = p.lossPct;
+          document.getElementById('ev-cost').value = p.costPct;
+          renderEvTab();
+          showToast(`已套用「${btn.textContent}」參數`);
+        });
+      });
+
+      ['lt-monthly', 'lt-years', 'lt-rate', 'lt-yield'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          state.lt.monthly = Math.max(1000, Number(document.getElementById('lt-monthly').value) || 10000);
+          state.lt.years = Math.max(1, Number(document.getElementById('lt-years').value) || 10);
+          state.lt.rate = Math.max(0, Number(document.getElementById('lt-rate').value) || 0);
+          state.lt.yieldRate = Math.max(0, Number(document.getElementById('lt-yield').value) || 0);
+          renderLongTermEv();
+        });
+      });
+
+      document.getElementById('lt-etf-preset').addEventListener('change', e => {
+        const map = {
+          '0050': { rate: 9.0, yieldRate: 2.5 },
+          '00878': { rate: 7.5, yieldRate: 6.5 },
+          '00713': { rate: 7.0, yieldRate: 6.0 }
+        };
+        if (map[e.target.value]) {
+          state.lt.rate = map[e.target.value].rate;
+          state.lt.yieldRate = map[e.target.value].yieldRate;
+          document.getElementById('lt-rate').value = state.lt.rate;
+          document.getElementById('lt-yield').value = state.lt.yieldRate;
+          renderLongTermEv();
+        }
+      });
+
+      // Export & Import JSON
+      document.getElementById('btn-export-json').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify({ updatedAt: new Date().toISOString(), etfs: state.etfs }, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'etfs.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('已下載 etfs.json 範本');
+      });
+
+      document.getElementById('input-import-json').addEventListener('change', async e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        try {
+          const text = await file.text();
+          const parsed = JSON.parse(text);
+          const list = Array.isArray(parsed) ? parsed : parsed.etfs;
+          if (!Array.isArray(list) || list.length === 0) throw new Error('格式錯誤');
+          state.etfs = list;
+          state.selectedId = list[0].id;
+          document.getElementById('data-badge').textContent = `已匯入 ${list.length} 檔｜${parsed.updatedAt ? parsed.updatedAt.slice(0, 10) : '自訂更新'}`;
+          renderPredictionRadar();
+          renderKpis();
+          switchTab(state.activeTab);
+          showToast(`成功匯入 ${list.length} 檔 ETF 最新資料！`);
+        } catch (err) {
+          showToast('JSON 格式無法解析，請確認包含 etfs 陣列');
+        }
+        e.target.value = '';
+      });
+
+      // Copy YAML
+      document.getElementById('btn-copy-yaml').addEventListener('click', () => {
+        const txt = document.getElementById('yaml-snippet').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(() => showToast('已複製 GitHub Actions 排程設定')).catch(() => fallbackCopy(txt));
+        } else {
+          fallbackCopy(txt);
+        }
+      });
+    }
+
+    function fallbackCopy(txt) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('已複製 GitHub Actions 排程設定'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    async function tryAutoLoadDeployedJson() {
+      // Only fetch relative ./data/etfs.json when deployed on an http(s) host (e.g., GitHub Pages)
+      if (!window.location || !['http:', 'https:'].includes(window.location.protocol) || !window.location.hostname) {
+        return;
+      }
+      try {
+        const res = await fetch('./data/etfs.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const parsed = await res.json();
+        const list = Array.isArray(parsed) ? parsed : parsed.etfs;
+        if (Array.isArray(list) && list.length > 0) {
+          state.etfs = list;
+          state.selectedId = list[0].id;
+          document.getElementById('data-badge').textContent = `自動更新 ${list.length} 檔｜${(parsed.updatedAt || '').slice(0, 10)}`;
+          renderPredictionRadar();
+          renderKpis();
+          switchTab(state.activeTab);
+        }
+      } catch (err) {
+        // Silent fallback to built-in snapshot in standalone preview
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      bindEvents();
+      renderPredictionRadar();
+      renderKpis();
+      renderOverview();
+      tryAutoLoadDeployedJson();
+    });
+  </script>
+</body>
+</html>
