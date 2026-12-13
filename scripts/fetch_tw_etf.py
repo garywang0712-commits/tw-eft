@@ -29,6 +29,7 @@ TWSE_MIS_ETF_NAV_URL = "https://mis.twse.com.tw/stock/data/all_etf.txt"
 YUANTA_WEIGHTS_URL = "https://www.yuantaetfs.com/api/StkWeights?date=&fundid={fund_id}"
 EZMONEY_PORTFOLIO_URL = "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode={fund_code}"
 FUBON_HOLDINGS_URL = "https://api.fugle.tw/marketdata/v1.0/stock/historical/etf-holdings/{symbol}"
+FINMIND_API_URL = "https://api.finmindtrade.com/api/v4/data"
 
 YUANTA_FUND_IDS: Dict[str, str] = {
     "0050": "1066",
@@ -338,6 +339,84 @@ def fetch_ezmoney_holdings(etf_code: str) -> Optional[Dict[str, Dict[str, Any]]]
         return None
 
 
+def fetch_finmind_active_holdings(etf_code: str, token: str, start_date: str) -> Optional[Dict[str, Dict[str, Any]]]:
+    """透過 FinMind TaiwanStockActiveETFHolding 抓取主動式 ETF 最新一日持股明細。"""
+    if not token:
+        return None
+    try:
+        resp = requests.get(
+            FINMIND_API_URL,
+            params={"dataset": "TaiwanStockActiveETFHolding", "data_id": etf_code, "start_date": start_date},
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=25,
+        )
+        resp.raise_for_status()
+        rows = resp.json().get("data", [])
+        if not rows:
+            return None
+        latest_date = max(str(r.get("date", "")) for r in rows)
+        holdings: Dict[str, Dict[str, Any]] = {}
+        for r in rows:
+            if str(r.get("date", "")) != latest_date:
+                continue
+            sc = str(r.get("component_stock_id", "")).strip()
+            if not sc:
+                continue
+            holdings[sc] = {
+                "code": sc,
+                "name": str(r.get("component_stock_name", "")).strip(),
+                "shares": to_float(r.get("shares")) or 0.0,
+                "weight": to_float(r.get("weight")),
+            }
+        return holdings or None
+    except Exception as exc:
+        print(f"[WARN] FinMind active holdings failed for {etf_code}: {exc}", file=sys.stderr)
+        return None
+
+
+def fetch_finmind_active_changes(etf_code: str, token: str, start_date: str) -> Optional[Dict[str, Any]]:
+    """透過 FinMind TaiwanStockActiveETFHoldingChange 抓取主動式 ETF 當日實際買賣股數增減。"""
+    if not token:
+        return None
+    try:
+        resp = requests.get(
+            FINMIND_API_URL,
+            params={"dataset": "TaiwanStockActiveETFHoldingChange", "data_id": etf_code, "start_date": start_date},
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=25,
+        )
+        resp.raise_for_status()
+        rows = resp.json().get("data", [])
+        if not rows:
+            return None
+        latest_date = max(str(r.get("date", "")) for r in rows)
+        daily_moves: List[Dict[str, Any]] = []
+        for r in rows:
+            if str(r.get("date", "")) != latest_date:
+                continue
+            buy_sh = to_float(r.get("buy")) or 0.0
+            sell_sh = to_float(r.get("sell")) or 0.0
+            net_lots = int(round((buy_sh - sell_sh) / 1000.0))
+            if net_lots == 0:
+                continue
+            sc = str(r.get("component_stock_id") or r.get("stock_id_component") or "").strip()
+            nm = str(r.get("component_stock_name") or r.get("name") or "").strip()
+            label = f"{nm} ({sc})" if (nm and sc) else (nm or sc or "成分股")
+            daily_moves.append({
+                "stock": label,
+                "action": "買進／加碼" if net_lots > 0 else "賣出／減碼",
+                "diffLots": net_lots,
+                "weightChange": None,
+            })
+        if not daily_moves:
+            return None
+        daily_moves.sort(key=lambda x: abs(x["diffLots"]), reverse=True)
+        return {"date": latest_date, "dailyMoves": daily_moves[:15]}
+    except Exception as exc:
+        print(f"[WARN] FinMind active changes failed for {etf_code}: {exc}", file=sys.stderr)
+        return None
+
+
 def fetch_fubon_holdings(etf_code: str, api_key: str) -> Optional[Dict[str, Dict[str, Any]]]:
     if not api_key:
         return None
@@ -508,7 +587,9 @@ def main() -> None:
         except Exception:
             prev_holdings_all = {}
 
+    finmind_token = os.environ.get("FINMIND_TOKEN", "").strip()
     fubon_key = os.environ.get("FUBON_API_KEY", "").strip()
+    finmind_start = (dt.datetime.now(dt.timezone(dt.timedelta(hours=8))) - dt.timedelta(days=7)).strftime("%Y-%m-%d")
     all_mis_etfs = fetch_all_etf_mis()
     vol_map = fetch_market_volumes()
 
@@ -544,8 +625,16 @@ def main() -> None:
         cat = rule.get("category") or classify_fund_type(code, name, m["tzK"])
         pred = predict_next_rebalance(code, stock_universe, now_tw.date())
 
-        today_h = fetch_yuanta_holdings(code) or fetch_ezmoney_holdings(code) or fetch_fubon_holdings(code, fubon_key)
+        fm_chg = fetch_finmind_active_changes(code, finmind_token, finmind_start) if cat == "主動式" else None
+        today_h = (
+            (fetch_finmind_active_holdings(code, finmind_token, finmind_start) if cat == "主動式" else None)
+            or fetch_yuanta_holdings(code)
+            or fetch_ezmoney_holdings(code)
+            or fetch_fubon_holdings(code, fubon_key)
+        )
         added, removed, daily_moves = [], [], []
+        if fm_chg and fm_chg.get("dailyMoves"):
+            daily_moves = fm_chg["dailyMoves"]
         net_flow_lots = int(round((m["unitDiff"] or 0.0) / 1000.0))
         top_holdings = [
             {"name": "市場別／基金類型", "weight": f"{mkt.get('market', '上市／上櫃')}｜{cat}"},
@@ -561,7 +650,7 @@ def main() -> None:
                 }
                 for h in sorted_h
             ]
-            if code in prev_holdings_all:
+            if not daily_moves and code in prev_holdings_all:
                 diff = compute_holdings_diff(today_h, prev_holdings_all[code])
                 added, removed, daily_moves = diff["added"], diff["removed"], diff["dailyMoves"]
             new_holdings_all[code] = today_h
