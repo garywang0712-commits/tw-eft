@@ -1,0 +1,33 @@
+name: Auto Update Top 100 Taiwan ETFs
+
+on:
+  schedule:
+    - cron: '30 8 * * 1-5'
+    - cron: '30 12 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  update-etf-json:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Fetch Top 100 Taiwan ETFs, Daily Holdings Diff & Predictions
+        env:
+          FUBON_API_KEY: ${{ secrets.FUBON_API_KEY }}
+        run: python scripts/fetch_tw_etf.py --top 100 --out data/etfs.json
+      - name: Commit & push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/etfs.json data/etfs_prev.json data/holdings_prev.json
+          git diff --staged --quiet || git commit -m "chore: daily TW ETF top 100 & holdings diff update"
+          git push
