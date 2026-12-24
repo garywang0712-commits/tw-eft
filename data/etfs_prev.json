@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:13:40.786218+08:00",
+  "updatedAt": "2026-12-24T23:49:14.833295+08:00",
   "count": 100,
   "sortBy": "aumBillion",
   "source": "TWSE MIS all_etf.txt (AUM) + TWSE/TPEx + BWIBBU + FinMind Active ETF + PCF/MoneyDJ Holdings",
@@ -9,15 +9,15 @@
       "name": "元大台灣50",
       "category": "市值型",
       "market": "上市",
-      "price": 90.45,
-      "nav": 86.97,
-      "premiumPct": 0.09,
-      "volume": 98901,
-      "aumBillion": 23615.4,
+      "price": 87.05,
+      "nav": 89.07,
+      "premiumPct": 0.2,
+      "volume": 181738,
+      "aumBillion": 24189.19,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "半年配（1、7月）",
-      "div2026": "前日淨申贖：+54,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+4,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 50,
       "indexName": "富時臺灣50指數",
       "reviewMonths": [
@@ -65,7 +65,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+54,500 張",
+          "weight": "+4,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -83,15 +83,15 @@
       "name": "元大高股息",
       "category": "高股息",
       "market": "上市",
-      "price": 45.23,
-      "nav": 44.32,
-      "premiumPct": 0.0,
-      "volume": 30726,
-      "aumBillion": 7094.1,
+      "price": 44.32,
+      "nav": 44.83,
+      "premiumPct": -0.16,
+      "volume": 44230,
+      "aumBillion": 7177.97,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "季配（1、4、7、10月）",
-      "div2026": "前日淨申贖：+31,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+5,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 50,
       "indexName": "臺灣高股息指數",
       "reviewMonths": [
@@ -107,10 +107,10 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
-          "緯穎 (6669) 10.1%",
+          "興富發 (2542) 10.6%",
+          "緯穎 (6669) 10.6%",
           "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.2%"
+          "材料*-KY (4763) 9.1%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
@@ -133,7 +133,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+31,000 張",
+          "weight": "+5,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -151,15 +151,15 @@
       "name": "國泰永續高股息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "高股息",
       "market": "上市",
-      "price": 27.97,
-      "nav": 27.44,
-      "premiumPct": 0.04,
-      "volume": 29320,
-      "aumBillion": 5696.49,
+      "price": 27.45,
+      "nav": 27.72,
+      "premiumPct": -0.04,
+      "volume": 46079,
+      "aumBillion": 5765.98,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "季配（2、5、8、11月）",
-      "div2026": "前日淨申贖：+14,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+41,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 30,
       "indexName": "MSCI臺灣ESG永續高股息精選30指數",
       "reviewMonths": [
@@ -175,10 +175,10 @@
       "predictedNext": {
         "nextReview": "2027/05 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
-          "緯穎 (6669) 10.1%",
+          "興富發 (2542) 10.6%",
+          "緯穎 (6669) 10.6%",
           "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.2%"
+          "材料*-KY (4763) 9.1%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
@@ -201,7 +201,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+14,000 張",
+          "weight": "+41,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -219,15 +219,15 @@
       "name": "群益台灣精選高息",
       "category": "高股息",
       "market": "上市",
-      "price": 26.15,
-      "nav": 25.92,
-      "premiumPct": -0.19,
-      "volume": 46927,
-      "aumBillion": 5621.82,
+      "price": 25.87,
+      "nav": 26.27,
+      "premiumPct": -0.42,
+      "volume": 61868,
+      "aumBillion": 5697.87,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "季配（3、6、9、12月）",
-      "div2026": "前日淨申贖：+6,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 40,
       "indexName": "臺灣指數公司特選臺灣上市上櫃精選高息指數",
       "reviewMonths": [
@@ -243,10 +243,10 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
-          "緯穎 (6669) 10.1%",
+          "興富發 (2542) 10.6%",
+          "緯穎 (6669) 10.6%",
           "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.2%"
+          "材料*-KY (4763) 9.1%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
@@ -269,7 +269,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+6,500 張",
+          "weight": "+500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -287,15 +287,15 @@
       "name": "富邦台50",
       "category": "市值型",
       "market": "上市",
-      "price": 203.55,
-      "nav": 195.65,
-      "premiumPct": 0.26,
-      "volume": 3400,
-      "aumBillion": 3878.84,
+      "price": 196.15,
+      "nav": 200.41,
+      "premiumPct": 0.27,
+      "volume": 5573,
+      "aumBillion": 3975.21,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "半年配（7、11月）",
-      "div2026": "前日淨申贖：+1,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 50,
       "indexName": "富時臺灣50指數",
       "reviewMonths": [
@@ -343,7 +343,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,500 張",
+          "weight": "+1,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -361,15 +361,15 @@
       "name": "元大台灣50正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 24.16,
-      "nav": 22.3,
-      "premiumPct": 0.0,
-      "volume": 381517,
-      "aumBillion": 2555.88,
+      "price": 22.3,
+      "nav": 23.38,
+      "premiumPct": 0.34,
+      "volume": 586903,
+      "aumBillion": 2667.15,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+50,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-53,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -398,7 +398,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+50,000 張",
+          "weight": "-53,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -412,19 +412,198 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00981A",
+      "name": "主動統一台股增長",
+      "category": "主動式",
+      "market": "上市",
+      "price": 18.65,
+      "nav": 19.49,
+      "premiumPct": 0.05,
+      "volume": 306199,
+      "aumBillion": 2356.58,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "季配（3、6、9、12月，具平準金）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 51,
+      "indexName": "績效指標：發行量加權股價報酬指數（主動選股）",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "無固定審核週期，經理人每日靈活調整持股",
+      "transitionDays": "每日盤後揭露最新持股張數（PCF）",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 2 / 賣 3",
+      "predictedNext": {
+        "nextReview": "每日動態調整（無固定定審日）",
+        "predictedAdd": [
+          "每日盤後自動偵測 FinMind / PCF 買超前段個股"
+        ],
+        "predictedRemove": [
+          "每日盤後自動偵測 FinMind / PCF 賣超前段個股"
+        ],
+        "impactNote": "主動式 ETF 每日盤後自動比對 T 日與 T-1 日持股張數異動"
+      },
+      "added": [
+        "光寶科 (2301)",
+        "緯穎 (6669)"
+      ],
+      "removed": [
+        "聯電 (2303)",
+        "南亞科 (2408)",
+        "臻鼎-KY (4958)"
+      ],
+      "dailyMoves": [
+        {
+          "code": "2303",
+          "stock": "聯電 (2303)",
+          "action": "賣出／減碼",
+          "diffLots": -4403,
+          "weightChange": -0.21,
+          "currentLots": 39621,
+          "currentWeight": 1.38
+        },
+        {
+          "code": "2301",
+          "stock": "光寶科 (2301)",
+          "action": "買進／加碼",
+          "diffLots": 1100,
+          "weightChange": 0.1,
+          "currentLots": 1692,
+          "currentWeight": 0.15
+        },
+        {
+          "code": "6669",
+          "stock": "緯穎 (6669)",
+          "action": "買進／加碼",
+          "diffLots": 130,
+          "weightChange": 0.21,
+          "currentLots": 4028,
+          "currentWeight": 2.86
+        },
+        {
+          "code": "2408",
+          "stock": "南亞科 (2408)",
+          "action": "賣出／減碼",
+          "diffLots": -1,
+          "weightChange": null
+        },
+        {
+          "code": "4958",
+          "stock": "臻鼎-KY (4958)",
+          "action": "賣出／減碼",
+          "diffLots": -1,
+          "weightChange": null
+        }
+      ],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "2330",
+          "name": "台積電 (2330)",
+          "weight": "18.20%｜20,216 張",
+          "weightPct": 18.2,
+          "sharesLots": 20216
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "7.63%｜7,732 張",
+          "weightPct": 7.63,
+          "sharesLots": 7732
+        },
+        {
+          "code": "2454",
+          "name": "聯發科 (2454)",
+          "weight": "7.15%｜4,793 張",
+          "weightPct": 7.15,
+          "sharesLots": 4793
+        },
+        {
+          "code": "2383",
+          "name": "台光電 (2383)",
+          "weight": "6.84%｜4,959 張",
+          "weightPct": 6.84,
+          "sharesLots": 4959
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控 (3711)",
+          "weight": "5.91%｜27,417 張",
+          "weightPct": 5.91,
+          "sharesLots": 27417
+        },
+        {
+          "code": "3653",
+          "name": "健策 (3653)",
+          "weight": "5.62%｜2,689 張",
+          "weightPct": 5.62,
+          "sharesLots": 2689
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "5.49%｜8,132 張",
+          "weightPct": 5.49,
+          "sharesLots": 8132
+        },
+        {
+          "code": "TX",
+          "name": "台指期貨 (TX)",
+          "weight": "4.98%｜2 張",
+          "weightPct": 4.98,
+          "sharesLots": 2
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "4.96%｜20,843 張",
+          "weightPct": 4.96,
+          "sharesLots": 20843
+        },
+        {
+          "code": "2308",
+          "name": "台達電 (2308)",
+          "weight": "3.56%｜8,106 張",
+          "weightPct": 3.56,
+          "sharesLots": 8106
+        }
+      ],
+      "logic": {
+        "universe": "台灣上市櫃市值前 300 大企業（至少 60% 大型股）",
+        "criteria": "以「大型、創新、成長」為核心主動選股，追求超額報酬",
+        "buffer": "無固定換股週期，每日彈性加減碼",
+        "cap": "每日盤後追蹤張數變化最具參考價值"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "00937B",
       "name": "群益ESG投等債20+",
       "category": "債券型",
       "market": "上櫃",
-      "price": 14.25,
-      "nav": 14.2754,
-      "premiumPct": -0.18,
-      "volume": 16003,
-      "aumBillion": 2286.25,
+      "price": 14.27,
+      "nav": 14.2579,
+      "premiumPct": 0.08,
+      "volume": 10809,
+      "aumBillion": 2283.45,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+6,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -463,7 +642,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+6,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -477,190 +656,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00981A",
-      "name": "主動統一台股增長",
-      "category": "主動式",
-      "market": "上市",
-      "price": 20.05,
-      "nav": 18.78,
-      "premiumPct": -0.69,
-      "volume": 218517,
-      "aumBillion": 2270.73,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "季配（3、6、9、12月，具平準金）",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 53,
-      "indexName": "績效指標：發行量加權股價報酬指數（主動選股）",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "無固定審核週期，經理人每日靈活調整持股",
-      "transitionDays": "每日盤後揭露最新持股張數（PCF）",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 2 / 賣 2",
-      "predictedNext": {
-        "nextReview": "每日動態調整（無固定定審日）",
-        "predictedAdd": [
-          "每日盤後自動偵測 FinMind / PCF 買超前段個股"
-        ],
-        "predictedRemove": [
-          "每日盤後自動偵測 FinMind / PCF 賣超前段個股"
-        ],
-        "impactNote": "主動式 ETF 每日盤後自動比對 T 日與 T-1 日持股張數異動"
-      },
-      "added": [
-        "全新 (2455)",
-        "智易 (3596)"
-      ],
-      "removed": [
-        "金居 (8358)",
-        "智邦 (2345)"
-      ],
-      "dailyMoves": [
-        {
-          "code": "8358",
-          "stock": "金居 (8358)",
-          "action": "賣出／減碼",
-          "diffLots": -354,
-          "weightChange": null
-        },
-        {
-          "code": "2455",
-          "stock": "全新 (2455)",
-          "action": "買進／加碼",
-          "diffLots": 200,
-          "weightChange": null,
-          "currentLots": 200,
-          "currentWeight": 0.02
-        },
-        {
-          "code": "3596",
-          "stock": "智易 (3596)",
-          "action": "買進／加碼",
-          "diffLots": 100,
-          "weightChange": 0.02,
-          "currentLots": 400,
-          "currentWeight": 0.04
-        },
-        {
-          "code": "2345",
-          "stock": "智邦 (2345)",
-          "action": "賣出／減碼",
-          "diffLots": -80,
-          "weightChange": -0.24,
-          "currentLots": 8132,
-          "currentWeight": 5.35
-        }
-      ],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "2330",
-          "name": "台積電 (2330)",
-          "weight": "18.39%｜20,216 張",
-          "weightPct": 18.39,
-          "sharesLots": 20216
-        },
-        {
-          "code": "2454",
-          "name": "聯發科 (2454)",
-          "weight": "7.41%｜4,793 張",
-          "weightPct": 7.41,
-          "sharesLots": 4793
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐 (3017)",
-          "weight": "7.20%｜7,732 張",
-          "weightPct": 7.2,
-          "sharesLots": 7732
-        },
-        {
-          "code": "2383",
-          "name": "台光電 (2383)",
-          "weight": "6.75%｜4,959 張",
-          "weightPct": 6.75,
-          "sharesLots": 4959
-        },
-        {
-          "code": "3711",
-          "name": "日月光投控 (3711)",
-          "weight": "6.00%｜27,417 張",
-          "weightPct": 6.0,
-          "sharesLots": 27417
-        },
-        {
-          "code": "2345",
-          "name": "智邦 (2345)",
-          "weight": "5.35%｜8,132 張",
-          "weightPct": 5.35,
-          "sharesLots": 8132
-        },
-        {
-          "code": "3653",
-          "name": "健策 (3653)",
-          "weight": "5.31%｜2,689 張",
-          "weightPct": 5.31,
-          "sharesLots": 2689
-        },
-        {
-          "code": "TX",
-          "name": "台指期貨 (TX)",
-          "weight": "5.05%｜2 張",
-          "weightPct": 5.05,
-          "sharesLots": 2
-        },
-        {
-          "code": "3037",
-          "name": "欣興 (3037)",
-          "weight": "4.88%｜20,843 張",
-          "weightPct": 4.88,
-          "sharesLots": 20843
-        },
-        {
-          "code": "6223",
-          "name": "旺矽 (6223)",
-          "weight": "3.68%｜2,813 張",
-          "weightPct": 3.68,
-          "sharesLots": 2813
-        }
-      ],
-      "logic": {
-        "universe": "台灣上市櫃市值前 300 大企業（至少 60% 大型股）",
-        "criteria": "以「大型、創新、成長」為核心主動選股，追求超額報酬",
-        "buffer": "無固定換股週期，每日彈性加減碼",
-        "cap": "每日盤後追蹤張數變化最具參考價值"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "009816",
       "name": "凱基台灣TOP50",
       "category": "市值型",
       "market": "上市",
-      "price": 13.23,
-      "nav": 12.75,
-      "premiumPct": 0.0,
-      "volume": 97413,
-      "aumBillion": 2086.2,
+      "price": 12.75,
+      "nav": 13.03,
+      "premiumPct": 0.15,
+      "volume": 168243,
+      "aumBillion": 2138.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+45,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+47,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -689,7 +697,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+45,500 張",
+          "weight": "+47,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -707,15 +715,15 @@
       "name": "主動中信台灣收益",
       "category": "主動式",
       "market": "上市",
-      "price": 6.2,
-      "nav": 5.82,
-      "premiumPct": 0.69,
-      "volume": 772934,
-      "aumBillion": 1782.23,
+      "price": 5.86,
+      "nav": 6.0,
+      "premiumPct": 0.33,
+      "volume": 1606978,
+      "aumBillion": 1900.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+226,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,053,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 64,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -734,25 +742,19 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
       "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 4 / 賣 7",
+      "rebalanceSummary": "買 3 / 賣 2",
       "predictedNext": null,
       "added": [
         "大聯大控股 (3702)",
-        "臺指選擇權第四週週三到期契約 (TX4)",
-        "富世達股份有限公司 (6805)",
-        "金像電子 (2368)"
+        "鴻海精密工業 (2317)",
+        "華城電機 (1519)"
       ],
       "removed": [
-        "臻鼎科技控股 (4958)",
-        "緯創資通 (3231)",
-        "台灣積體電路製造 (2330)",
-        "大量科技 (3167)",
         "嘉基科技 (6715)",
-        "臺指選擇權第四週週五到期契約 (TXY)",
-        "臺指選擇權第五週週三到期契約 (TX5)"
+        "臺指選擇權第四週週五到期契約 (TXY)"
       ],
       "dailyMoves": [
         {
@@ -760,95 +762,45 @@
           "stock": "大聯大控股 (3702)",
           "action": "買進／加碼",
           "diffLots": 6000,
-          "weightChange": null,
-          "currentLots": 6000,
-          "currentWeight": 0.28
+          "weightChange": 0.31,
+          "currentLots": 12000,
+          "currentWeight": 0.59
         },
         {
-          "code": "4958",
-          "stock": "臻鼎科技控股 (4958)",
-          "action": "賣出／減碼",
-          "diffLots": -1079,
-          "weightChange": null
+          "code": "2317",
+          "stock": "鴻海精密工業 (2317)",
+          "action": "買進／加碼",
+          "diffLots": 4000,
+          "weightChange": 0.46,
+          "currentLots": 6345,
+          "currentWeight": 0.74
         },
         {
-          "code": "3231",
-          "stock": "緯創資通 (3231)",
-          "action": "賣出／減碼",
-          "diffLots": -1000,
-          "weightChange": -0.08,
-          "currentLots": 2800,
-          "currentWeight": 0.22
-        },
-        {
-          "code": "2330",
-          "stock": "台灣積體電路製造 (2330)",
-          "action": "賣出／減碼",
-          "diffLots": -423,
-          "weightChange": -0.61,
-          "currentLots": 8279,
-          "currentWeight": 9.27
-        },
-        {
-          "code": "3167",
-          "stock": "大量科技 (3167)",
-          "action": "賣出／減碼",
-          "diffLots": -400,
-          "weightChange": -0.13,
-          "currentLots": 1051,
-          "currentWeight": 0.27
+          "code": "1519",
+          "stock": "華城電機 (1519)",
+          "action": "買進／加碼",
+          "diffLots": 300,
+          "weightChange": 0.09,
+          "currentLots": 2612,
+          "currentWeight": 0.83
         },
         {
           "code": "6715",
           "stock": "嘉基科技 (6715)",
           "action": "賣出／減碼",
-          "diffLots": -221,
-          "weightChange": -0.04,
-          "currentLots": 1813,
-          "currentWeight": 0.17
-        },
-        {
-          "code": "TX4",
-          "stock": "臺指選擇權第四週週三到期契約 (TX4)",
-          "action": "買進／加碼",
-          "diffLots": 17,
-          "weightChange": null
-        },
-        {
-          "code": "6805",
-          "stock": "富世達股份有限公司 (6805)",
-          "action": "買進／加碼",
-          "diffLots": 10,
-          "weightChange": -0.06,
-          "currentLots": 1643,
-          "currentWeight": 1.0
+          "diffLots": -250,
+          "weightChange": -0.02,
+          "currentLots": 1563,
+          "currentWeight": 0.15
         },
         {
           "code": "TXY",
           "stock": "臺指選擇權第四週週五到期契約 (TXY)",
           "action": "賣出／減碼",
-          "diffLots": -8,
-          "weightChange": -2.42,
-          "currentLots": -15,
-          "currentWeight": -7.42
-        },
-        {
-          "code": "TX5",
-          "stock": "臺指選擇權第五週週三到期契約 (TX5)",
-          "action": "賣出／減碼",
-          "diffLots": -7,
-          "weightChange": null,
-          "currentLots": -7,
-          "currentWeight": -4.14
-        },
-        {
-          "code": "2368",
-          "stock": "金像電子 (2368)",
-          "action": "買進／加碼",
-          "diffLots": 2,
-          "weightChange": -0.13,
-          "currentLots": 5603,
-          "currentWeight": 1.78
+          "diffLots": -2,
+          "weightChange": -4.66,
+          "currentLots": -17,
+          "currentWeight": -12.08
         }
       ],
       "candidates": [],
@@ -856,71 +808,71 @@
         {
           "code": "TX",
           "name": "臺股期貨 (TX)",
-          "weight": "24.09%｜6 張",
-          "weightPct": 24.09,
+          "weight": "23.62%｜6 張",
+          "weightPct": 23.62,
           "sharesLots": 6
         },
         {
           "code": "現金",
           "name": "現金",
-          "weight": "15.34%",
-          "weightPct": 15.34,
+          "weight": "13.96%",
+          "weightPct": 13.96,
           "sharesLots": null
         },
         {
           "code": "保證金",
           "name": "保證金",
-          "weight": "9.96%",
-          "weightPct": 9.96,
+          "weight": "10.12%",
+          "weightPct": 10.12,
           "sharesLots": null
         },
         {
           "code": "2330",
           "name": "台灣積體電路製造 (2330)",
-          "weight": "9.27%｜8,279 張",
-          "weightPct": 9.27,
+          "weight": "9.12%｜8,279 張",
+          "weightPct": 9.12,
           "sharesLots": 8279
         },
         {
           "code": "2454",
           "name": "聯發科技 (2454)",
-          "weight": "6.54%｜3,439 張",
-          "weightPct": 6.54,
+          "weight": "6.27%｜3,439 張",
+          "weightPct": 6.27,
           "sharesLots": 3439
         },
         {
           "code": "2383",
           "name": "台光電子材料 (2383)",
-          "weight": "5.76%｜3,440 張",
-          "weightPct": 5.76,
+          "weight": "5.80%｜3,440 張",
+          "weightPct": 5.8,
           "sharesLots": 3440
         },
         {
           "code": "3017",
           "name": "奇鋐科技 (3017)",
-          "weight": "5.45%｜4,759 張",
-          "weightPct": 5.45,
+          "weight": "5.74%｜4,759 張",
+          "weightPct": 5.74,
           "sharesLots": 4759
-        },
-        {
-          "code": "3711",
-          "name": "日月光投資控股 (3711)",
-          "weight": "4.17%｜15,482 張",
-          "weightPct": 4.17,
-          "sharesLots": 15482
         },
         {
           "code": "3653",
           "name": "健策精密工業 (3653)",
-          "weight": "4.14%｜1,707 張",
-          "weightPct": 4.14,
+          "weight": "4.36%｜1,707 張",
+          "weightPct": 4.36,
           "sharesLots": 1707
+        },
+        {
+          "code": "3711",
+          "name": "日月光投資控股 (3711)",
+          "weight": "4.08%｜15,482 張",
+          "weightPct": 4.08,
+          "sharesLots": 15482
         },
         {
           "code": "3443",
           "name": "創意電子 (3443)",
-          "weight": "3.53%｜1,081 張",
-          "weightPct": 3.53,
+          "weight": "3.61%｜1,081 張",
+          "weightPct": 3.61,
           "sharesLots": 1081
         }
       ],
@@ -937,15 +889,15 @@
       "name": "元大AAA至A公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 30.39,
-      "nav": 30.4406,
-      "premiumPct": -0.17,
-      "volume": 1982,
-      "aumBillion": 1541.09,
+      "price": 30.47,
+      "nav": 30.4161,
+      "premiumPct": 0.18,
+      "volume": 1222,
+      "aumBillion": 1539.85,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -984,7 +936,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+3,000 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1002,15 +954,15 @@
       "name": "復華台灣科技優息",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 23.29,
-      "nav": 22.88,
-      "premiumPct": 0.04,
-      "volume": 23838,
-      "aumBillion": 1488.38,
+      "price": 22.89,
+      "nav": 23.05,
+      "premiumPct": 0.13,
+      "volume": 31835,
+      "aumBillion": 1499.78,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "月配息",
-      "div2026": "前日淨申贖：+3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 40,
       "indexName": "臺灣指數公司特選臺灣上市上櫃科技優息指數",
       "reviewMonths": [
@@ -1028,10 +980,10 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
-          "緯穎 (6669) 10.1%",
+          "興富發 (2542) 10.6%",
+          "緯穎 (6669) 10.6%",
           "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.2%"
+          "材料*-KY (4763) 9.1%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
@@ -1054,7 +1006,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+3,000 張",
+          "weight": "+1,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1068,84 +1020,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00679B",
-      "name": "元大美債20年",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 26.27,
-      "nav": 26.2842,
-      "premiumPct": -0.05,
-      "volume": 7509,
-      "aumBillion": 1479.46,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-1,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "-1,000 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00918",
       "name": "大華優利高填息30(本基金並無保證收益及配息且配息來源可能為收益平準金)",
       "category": "高股息",
       "market": "上市",
-      "price": 27.85,
-      "nav": 27.46,
-      "premiumPct": -0.11,
-      "volume": 28500,
-      "aumBillion": 1473.71,
+      "price": 27.43,
+      "nav": 27.76,
+      "premiumPct": -0.18,
+      "volume": 28262,
+      "aumBillion": 1489.95,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+5,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1174,7 +1061,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+5,500 張",
+          "weight": "+500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1188,15 +1075,80 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00679B",
+      "name": "元大美債20年",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 26.29,
+      "nav": 26.2513,
+      "premiumPct": 0.15,
+      "volume": 4953,
+      "aumBillion": 1477.6,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：-5,000 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "-5,000 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "0052",
       "name": "富邦科技",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 53.0,
-      "nav": 50.87,
-      "premiumPct": 0.06,
-      "volume": 13934,
-      "aumBillion": 1361.03,
+      "price": 50.9,
+      "nav": 52.11,
+      "premiumPct": 0.17,
+      "volume": 14067,
+      "aumBillion": 1394.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -1247,15 +1199,15 @@
       "name": "元大投資級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 32.16,
-      "nav": 32.2288,
-      "premiumPct": -0.21,
-      "volume": 2222,
-      "aumBillion": 1298.21,
+      "price": 32.23,
+      "nav": 32.2007,
+      "premiumPct": 0.09,
+      "volume": 3281,
+      "aumBillion": 1297.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+25,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1294,7 +1246,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+25,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1312,11 +1264,11 @@
       "name": "國泰投資級公司債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
       "market": "上櫃",
-      "price": 34.13,
-      "nav": 34.1406,
-      "premiumPct": -0.03,
-      "volume": 996,
-      "aumBillion": 1267.2,
+      "price": 34.16,
+      "nav": 34.0867,
+      "premiumPct": 0.22,
+      "volume": 1845,
+      "aumBillion": 1265.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -1377,15 +1329,15 @@
       "name": "富邦NASDAQ",
       "category": "海外股權型",
       "market": "上市",
-      "price": 23.58,
-      "nav": 23.39,
-      "premiumPct": -0.43,
-      "volume": 7229,
-      "aumBillion": 1178.31,
+      "price": 23.29,
+      "nav": 23.64,
+      "premiumPct": 0.17,
+      "volume": 10877,
+      "aumBillion": 1190.54,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-40,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-1,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1414,7 +1366,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-40,500 張",
+          "weight": "-1,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1432,11 +1384,11 @@
       "name": "國泰台灣科技龍頭",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 37.95,
-      "nav": 36.25,
-      "premiumPct": 0.11,
-      "volume": 11460,
-      "aumBillion": 1135.5,
+      "price": 36.29,
+      "nav": 37.09,
+      "premiumPct": 0.27,
+      "volume": 14089,
+      "aumBillion": 1162.74,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -1487,15 +1439,15 @@
       "name": "中信高評級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 32.88,
-      "nav": 32.9156,
-      "premiumPct": -0.11,
-      "volume": 1141,
-      "aumBillion": 1085.49,
+      "price": 32.94,
+      "nav": 32.8937,
+      "premiumPct": 0.14,
+      "volume": 1610,
+      "aumBillion": 1084.77,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-1,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1534,72 +1486,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-1,500 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00933B",
-      "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 15.66,
-      "nav": 15.6341,
-      "premiumPct": 0.17,
-      "volume": 4424,
-      "aumBillion": 1057.95,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-3,500 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "-3,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1617,11 +1504,11 @@
       "name": "主動統一升級50",
       "category": "主動式",
       "market": "上市",
-      "price": 7.55,
-      "nav": 7.15,
-      "premiumPct": -0.56,
-      "volume": 71427,
-      "aumBillion": 1029.35,
+      "price": 7.11,
+      "nav": 7.36,
+      "premiumPct": 0.0,
+      "volume": 142159,
+      "aumBillion": 1059.58,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -1644,131 +1531,83 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
       "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 7 / 賣 5",
+      "rebalanceSummary": "買 6 / 賣 1",
       "predictedNext": null,
       "added": [
         "中信金 (2891)",
-        "富邦金 (2881)",
         "華通 (2313)",
         "台塑化 (6505)",
-        "瑞昱 (2379)",
-        "宜鼎 (5289)",
-        "嘉澤 (3533)"
+        "緯穎 (6669)",
+        "穩懋 (3105)",
+        "世芯-KY (3661)"
       ],
       "removed": [
-        "國巨 (2327)",
-        "南亞科 (2408)",
-        "景碩 (3189)",
-        "金像電 (2368)",
-        "健策 (3653)"
+        "南亞科 (2408)"
       ],
       "dailyMoves": [
-        {
-          "code": "2891",
-          "stock": "中信金 (2891)",
-          "action": "買進／加碼",
-          "diffLots": 1500,
-          "weightChange": 0.1,
-          "currentLots": 9000,
-          "currentWeight": 0.48
-        },
-        {
-          "code": "2327",
-          "stock": "國巨 (2327)",
-          "action": "賣出／減碼",
-          "diffLots": -1000,
-          "weightChange": -0.32,
-          "currentLots": 4400,
-          "currentWeight": 1.36
-        },
-        {
-          "code": "2881",
-          "stock": "富邦金 (2881)",
-          "action": "買進／加碼",
-          "diffLots": 700,
-          "weightChange": 0.09,
-          "currentLots": 2000,
-          "currentWeight": 0.24
-        },
         {
           "code": "2408",
           "stock": "南亞科 (2408)",
           "action": "賣出／減碼",
-          "diffLots": -550,
-          "weightChange": -0.13,
-          "currentLots": 1700,
-          "currentWeight": 0.46
+          "diffLots": -1700,
+          "weightChange": null
+        },
+        {
+          "code": "2891",
+          "stock": "中信金 (2891)",
+          "action": "買進／加碼",
+          "diffLots": 1000,
+          "weightChange": 0.05,
+          "currentLots": 10000,
+          "currentWeight": 0.53
         },
         {
           "code": "2313",
           "stock": "華通 (2313)",
           "action": "買進／加碼",
-          "diffLots": 500,
-          "weightChange": 0.08,
-          "currentLots": 5000,
-          "currentWeight": 0.83
-        },
-        {
-          "code": "3189",
-          "stock": "景碩 (3189)",
-          "action": "賣出／減碼",
-          "diffLots": -490,
-          "weightChange": null
-        },
-        {
-          "code": "2368",
-          "stock": "金像電 (2368)",
-          "action": "賣出／減碼",
-          "diffLots": -150,
-          "weightChange": null
+          "diffLots": 700,
+          "weightChange": 0.13,
+          "currentLots": 5700,
+          "currentWeight": 0.96
         },
         {
           "code": "6505",
           "stock": "台塑化 (6505)",
           "action": "買進／加碼",
           "diffLots": 150,
-          "weightChange": null,
-          "currentLots": 150,
-          "currentWeight": 0.01
+          "weightChange": 0.01,
+          "currentLots": 300,
+          "currentWeight": 0.02
         },
         {
-          "code": "2379",
-          "stock": "瑞昱 (2379)",
+          "code": "6669",
+          "stock": "緯穎 (6669)",
           "action": "買進／加碼",
-          "diffLots": 100,
-          "weightChange": 0.11,
-          "currentLots": 500,
-          "currentWeight": 0.42
+          "diffLots": 120,
+          "weightChange": 0.38,
+          "currentLots": 2571,
+          "currentWeight": 4.06
         },
         {
-          "code": "3653",
-          "stock": "健策 (3653)",
-          "action": "賣出／減碼",
-          "diffLots": -80,
-          "weightChange": -0.57,
-          "currentLots": 1200,
-          "currentWeight": 5.23
-        },
-        {
-          "code": "5289",
-          "stock": "宜鼎 (5289)",
+          "code": "3105",
+          "stock": "穩懋 (3105)",
           "action": "買進／加碼",
           "diffLots": 50,
           "weightChange": null,
           "currentLots": 50,
-          "currentWeight": 0.04
+          "currentWeight": 0.03
         },
         {
-          "code": "3533",
-          "stock": "嘉澤 (3533)",
+          "code": "3661",
+          "stock": "世芯-KY (3661)",
           "action": "買進／加碼",
-          "diffLots": 45,
-          "weightChange": 0.08,
-          "currentLots": 50,
-          "currentWeight": 0.09
+          "diffLots": 40,
+          "weightChange": 0.09,
+          "currentLots": 400,
+          "currentWeight": 1.56
         }
       ],
       "candidates": [],
@@ -1776,71 +1615,71 @@
         {
           "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "18.07%｜9,000 張",
-          "weightPct": 18.07,
+          "weight": "18.00%｜9,000 張",
+          "weightPct": 18.0,
           "sharesLots": 9000
         },
         {
           "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "7.44%｜2,180 張",
-          "weightPct": 7.44,
+          "weight": "7.23%｜2,180 張",
+          "weightPct": 7.23,
           "sharesLots": 2180
         },
         {
           "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "6.17%｜3,000 張",
-          "weightPct": 6.17,
+          "weight": "6.58%｜3,000 張",
+          "weightPct": 6.58,
           "sharesLots": 3000
         },
         {
           "code": "3653",
           "name": "健策 (3653)",
-          "weight": "5.23%｜1,200 張",
-          "weightPct": 5.23,
+          "weight": "5.58%｜1,200 張",
+          "weightPct": 5.58,
           "sharesLots": 1200
         },
         {
           "code": "3443",
           "name": "創意 (3443)",
-          "weight": "4.95%｜845 張",
-          "weightPct": 4.95,
+          "weight": "5.14%｜845 張",
+          "weightPct": 5.14,
           "sharesLots": 845
         },
         {
           "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "4.87%｜1,620 張",
-          "weightPct": 4.87,
+          "weight": "4.97%｜1,620 張",
+          "weightPct": 4.97,
           "sharesLots": 1620
-        },
-        {
-          "code": "3037",
-          "name": "欣興 (3037)",
-          "weight": "3.94%｜7,620 張",
-          "weightPct": 3.94,
-          "sharesLots": 7620
         },
         {
           "code": "6669",
           "name": "緯穎 (6669)",
-          "weight": "3.68%｜2,451 張",
-          "weightPct": 3.68,
-          "sharesLots": 2451
+          "weight": "4.06%｜2,571 張",
+          "weightPct": 4.06,
+          "sharesLots": 2571
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "4.03%｜7,620 張",
+          "weightPct": 4.03,
+          "sharesLots": 7620
         },
         {
           "code": "3711",
           "name": "日月光投控 (3711)",
-          "weight": "3.21%｜6,650 張",
-          "weightPct": 3.21,
+          "weight": "3.19%｜6,650 張",
+          "weightPct": 3.19,
           "sharesLots": 6650
         },
         {
           "code": "6223",
           "name": "旺矽 (6223)",
-          "weight": "2.89%｜1,000 張",
-          "weightPct": 2.89,
+          "weight": "2.79%｜1,000 張",
+          "weightPct": 2.79,
           "sharesLots": 1000
         }
       ],
@@ -1853,19 +1692,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00687B",
-      "name": "國泰20年美債(基金之配息來源可能為收益平準金)",
+      "id": "00933B",
+      "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
       "market": "上櫃",
-      "price": 27.29,
-      "nav": 27.2704,
-      "premiumPct": 0.07,
-      "volume": 5523,
-      "aumBillion": 1024.65,
+      "price": 15.68,
+      "nav": 15.6179,
+      "premiumPct": 0.4,
+      "volume": 1738,
+      "aumBillion": 1056.86,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1904,7 +1743,72 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00687B",
+      "name": "國泰20年美債(基金之配息來源可能為收益平準金)",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 27.27,
+      "nav": 27.2325,
+      "premiumPct": 0.14,
+      "volume": 3880,
+      "aumBillion": 1023.36,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1922,15 +1826,15 @@
       "name": "群益投資級金融債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 33.05,
-      "nav": 33.0529,
-      "premiumPct": -0.01,
-      "volume": 3739,
-      "aumBillion": 1008.04,
+      "price": 33.06,
+      "nav": 33.0038,
+      "premiumPct": 0.17,
+      "volume": 3622,
+      "aumBillion": 1016.28,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+30,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+29,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -1969,7 +1873,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+30,000 張",
+          "weight": "+29,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -1987,15 +1891,15 @@
       "name": "元大台灣高息低波",
       "category": "高股息",
       "market": "上市",
-      "price": 58.0,
-      "nav": 57.5,
-      "premiumPct": 0.0,
-      "volume": 3367,
-      "aumBillion": 981.24,
+      "price": 57.5,
+      "nav": 57.81,
+      "premiumPct": -0.02,
+      "volume": 4560,
+      "aumBillion": 986.53,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "季配（3、6、9、12月）",
-      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 50,
       "indexName": "臺灣指數公司特選高股息低波動股價指數",
       "reviewMonths": [
@@ -2011,10 +1915,10 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
+          "興富發 (2542) 10.6%",
+          "緯穎 (6669) 10.6%",
           "致伸 (4915) 10.0%",
-          "緯穎 (6669) 10.1%",
-          "材料*-KY (4763) 9.2%"
+          "材料*-KY (4763) 9.1%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
@@ -2037,7 +1941,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2051,15 +1955,70 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00685L",
+      "name": "群益臺灣加權正2",
+      "category": "槓桿／反向型",
+      "market": "上市",
+      "price": 7.19,
+      "nav": 7.55,
+      "premiumPct": -0.26,
+      "volume": 610852,
+      "aumBillion": 908.89,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+41,500 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "槓桿／反向型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+41,500 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 槓桿／反向型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "00746B",
       "name": "富邦A級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 35.02,
-      "nav": 35.0733,
-      "premiumPct": -0.15,
-      "volume": 64,
-      "aumBillion": 910.67,
+      "price": 35.08,
+      "nav": 34.9691,
+      "premiumPct": 0.32,
+      "volume": 52,
+      "aumBillion": 907.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2120,11 +2079,11 @@
       "name": "國泰A級公司債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
       "market": "上櫃",
-      "price": 33.54,
-      "nav": 33.5315,
-      "premiumPct": 0.03,
-      "volume": 117,
-      "aumBillion": 898.34,
+      "price": 33.62,
+      "nav": 33.4863,
+      "premiumPct": 0.4,
+      "volume": 205,
+      "aumBillion": 897.13,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2185,11 +2144,11 @@
       "name": "中信優先金融債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 35.03,
-      "nav": 35.0486,
-      "premiumPct": -0.05,
-      "volume": 220,
-      "aumBillion": 885.25,
+      "price": 35.09,
+      "nav": 34.9945,
+      "premiumPct": 0.27,
+      "volume": 1215,
+      "aumBillion": 883.89,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2251,14 +2210,14 @@
       "category": "債券型",
       "market": "上櫃",
       "price": 37.22,
-      "nav": 37.2764,
-      "premiumPct": -0.15,
-      "volume": 651,
-      "aumBillion": 868.9,
+      "nav": 37.1553,
+      "premiumPct": 0.17,
+      "volume": 2049,
+      "aumBillion": 866.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-2,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -2297,7 +2256,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-2,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2311,70 +2270,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00685L",
-      "name": "群益臺灣加權正2",
-      "category": "槓桿／反向型",
-      "market": "上市",
-      "price": 7.79,
-      "nav": 7.19,
-      "premiumPct": 0.0,
-      "volume": 435632,
-      "aumBillion": 862.57,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "槓桿／反向型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 槓桿／反向型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00792B",
       "name": "群益A級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 30.79,
-      "nav": 30.8163,
-      "premiumPct": -0.09,
-      "volume": 104,
-      "aumBillion": 752.26,
+      "price": 30.85,
+      "nav": 30.7876,
+      "premiumPct": 0.2,
+      "volume": 150,
+      "aumBillion": 751.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2435,15 +2339,15 @@
       "name": "國泰費城半導體",
       "category": "海外股權型",
       "market": "上市",
-      "price": 72.4,
-      "nav": 70.7,
-      "premiumPct": -1.34,
-      "volume": 4944,
-      "aumBillion": 733.49,
+      "price": 69.75,
+      "nav": 71.82,
+      "premiumPct": -0.1,
+      "volume": 7018,
+      "aumBillion": 744.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-4,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-1,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -2472,7 +2376,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-4,000 張",
+          "weight": "-1,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2490,11 +2394,11 @@
       "name": "國泰台灣領袖50(基金之配息來源可能為收益平準金)",
       "category": "高股息",
       "market": "上市",
-      "price": 33.0,
-      "nav": 31.61,
-      "premiumPct": 0.06,
-      "volume": 5095,
-      "aumBillion": 689.63,
+      "price": 31.63,
+      "nav": 32.34,
+      "premiumPct": -0.25,
+      "volume": 7975,
+      "aumBillion": 705.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2545,11 +2449,11 @@
       "name": "凱基AAA至A公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 31.67,
-      "nav": 31.61,
-      "premiumPct": 0.21,
-      "volume": 101,
-      "aumBillion": 681.4,
+      "price": 31.61,
+      "nav": 31.58,
+      "premiumPct": 0.1,
+      "volume": 100,
+      "aumBillion": 680.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2610,15 +2514,15 @@
       "name": "群益半導體收益",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 29.33,
-      "nav": 28.33,
-      "premiumPct": -0.14,
-      "volume": 15464,
-      "aumBillion": 668.28,
+      "price": 28.29,
+      "nav": 28.46,
+      "premiumPct": 0.14,
+      "volume": 17552,
+      "aumBillion": 673.19,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+6,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+6,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -2647,7 +2551,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+6,000 張",
+          "weight": "+6,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2665,15 +2569,15 @@
       "name": "中信關鍵半導體",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 27.8,
-      "nav": 26.43,
-      "premiumPct": 0.15,
-      "volume": 9896,
-      "aumBillion": 619.81,
+      "price": 26.47,
+      "nav": 26.84,
+      "premiumPct": 0.41,
+      "volume": 15424,
+      "aumBillion": 629.69,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -2702,7 +2606,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張",
+          "weight": "+1,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2720,15 +2624,15 @@
       "name": "凱基A級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 13.86,
-      "nav": 13.86,
-      "premiumPct": -0.02,
-      "volume": 1105,
-      "aumBillion": 577.31,
+      "price": 13.89,
+      "nav": 13.85,
+      "premiumPct": 0.3,
+      "volume": 1345,
+      "aumBillion": 576.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -2767,7 +2671,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張",
+          "weight": "+500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2785,15 +2689,15 @@
       "name": "元大台灣價值高息",
       "category": "高股息",
       "market": "上市",
-      "price": 11.45,
-      "nav": 11.36,
-      "premiumPct": -0.53,
-      "volume": 6969,
-      "aumBillion": 558.33,
+      "price": 11.3,
+      "nav": 11.44,
+      "premiumPct": -0.35,
+      "volume": 9767,
+      "aumBillion": 562.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "月配息",
-      "div2026": "前日淨申贖：-3,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-2,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 50,
       "indexName": "臺灣指數公司特選臺灣價值高息指數",
       "reviewMonths": [
@@ -2809,9 +2713,9 @@
       "predictedNext": {
         "nextReview": "2027/05 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.5%",
+          "興富發 (2542) 10.6%",
           "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.2%",
+          "材料*-KY (4763) 9.1%",
           "長榮鋼 (2211) 8.3%"
         ],
         "predictedRemove": [
@@ -2835,7 +2739,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-3,500 張",
+          "weight": "-2,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -2853,11 +2757,11 @@
       "name": "凱基金融債20+",
       "category": "債券型",
       "market": "上櫃",
-      "price": 33.34,
-      "nav": 33.33,
-      "premiumPct": 0.02,
+      "price": 33.31,
+      "nav": 33.27,
+      "premiumPct": 0.13,
       "volume": 100,
-      "aumBillion": 507.5,
+      "aumBillion": 506.59,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2918,11 +2822,11 @@
       "name": "元大S&P500",
       "category": "海外股權型",
       "market": "上市",
-      "price": 76.65,
-      "nav": 76.43,
-      "premiumPct": -0.24,
-      "volume": 1348,
-      "aumBillion": 503.28,
+      "price": 76.25,
+      "nav": 76.93,
+      "premiumPct": 0.22,
+      "volume": 1022,
+      "aumBillion": 506.57,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -2973,11 +2877,11 @@
       "name": "群益投資級電信債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 34.15,
-      "nav": 34.1981,
-      "premiumPct": -0.14,
-      "volume": 3388,
-      "aumBillion": 494.42,
+      "price": 34.19,
+      "nav": 34.1639,
+      "premiumPct": 0.08,
+      "volume": 3312,
+      "aumBillion": 493.92,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -3038,15 +2942,15 @@
       "name": "主動復華未來50",
       "category": "主動式",
       "market": "上市",
-      "price": 11.18,
-      "nav": 10.43,
-      "premiumPct": -0.58,
-      "volume": 57299,
-      "aumBillion": 476.02,
+      "price": 10.37,
+      "nav": 10.75,
+      "premiumPct": 0.28,
+      "volume": 87011,
+      "aumBillion": 490.62,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 55,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3065,35 +2969,34 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
       "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 1 / 賣 1",
+      "rebalanceSummary": "買 2 / 賣 0",
       "predictedNext": null,
       "added": [
+        "華通電腦 (2313)",
         "力旺電子 (3529)"
       ],
-      "removed": [
-        "南亞電路 (8046)"
-      ],
+      "removed": [],
       "dailyMoves": [
         {
-          "code": "8046",
-          "stock": "南亞電路 (8046)",
-          "action": "賣出／減碼",
-          "diffLots": -600,
-          "weightChange": -0.67,
-          "currentLots": 3000,
-          "currentWeight": 2.805
+          "code": "2313",
+          "stock": "華通電腦 (2313)",
+          "action": "買進／加碼",
+          "diffLots": 500,
+          "weightChange": 0.21,
+          "currentLots": 6000,
+          "currentWeight": 2.183
         },
         {
           "code": "3529",
           "stock": "力旺電子 (3529)",
           "action": "買進／加碼",
           "diffLots": 20,
-          "weightChange": 0.19,
-          "currentLots": 370,
-          "currentWeight": 2.943
+          "weightChange": -0.03,
+          "currentLots": 390,
+          "currentWeight": 2.917
         }
       ],
       "candidates": [],
@@ -3101,72 +3004,72 @@
         {
           "code": "2330",
           "name": "台灣積體 (2330)",
-          "weight": "17.36%｜4,000 張",
-          "weightPct": 17.36,
+          "weight": "17.28%｜4,000 張",
+          "weightPct": 17.28,
           "sharesLots": 4000
         },
         {
           "code": "2383",
           "name": "台光電子 (2383)",
-          "weight": "9.42%｜1,450 張",
-          "weightPct": 9.42,
+          "weight": "9.60%｜1,450 張",
+          "weightPct": 9.6,
           "sharesLots": 1450
         },
         {
           "code": "2454",
           "name": "聯發科技 (2454)",
-          "weight": "9.22%｜1,250 張",
-          "weightPct": 9.22,
+          "weight": "8.95%｜1,250 張",
+          "weightPct": 8.95,
           "sharesLots": 1250
         },
         {
           "code": "3017",
           "name": "奇鋐科技 (3017)",
-          "weight": "8.00%｜1,800 張",
-          "weightPct": 8.0,
+          "weight": "8.53%｜1,800 張",
+          "weightPct": 8.53,
           "sharesLots": 1800
         },
         {
           "code": "3037",
           "name": "欣興電子 (3037)",
-          "weight": "6.48%｜5,800 張",
-          "weightPct": 6.48,
+          "weight": "6.63%｜5,800 張",
+          "weightPct": 6.63,
           "sharesLots": 5800
         },
         {
           "code": "2059",
           "name": "川湖科技 (2059)",
-          "weight": "6.03%｜550 張",
-          "weightPct": 6.03,
+          "weight": "6.19%｜550 張",
+          "weightPct": 6.19,
           "sharesLots": 550
         },
         {
           "code": "1303",
           "name": "南亞塑膠 (1303)",
-          "weight": "5.78%｜15,000 張",
-          "weightPct": 5.78,
+          "weight": "5.61%｜15,000 張",
+          "weightPct": 5.61,
           "sharesLots": 15000
         },
         {
           "code": "3711",
           "name": "日月光投 (3711)",
-          "weight": "5.01%｜4,800 張",
-          "weightPct": 5.01,
+          "weight": "4.97%｜4,800 張",
+          "weightPct": 4.97,
           "sharesLots": 4800
-        },
-        {
-          "code": "2345",
-          "name": "智邦科技 (2345)",
-          "weight": "4.55%｜1,450 張",
-          "weightPct": 4.55,
-          "sharesLots": 1450
         },
         {
           "code": "3653",
           "name": "健策精密 (3653)",
-          "weight": "4.52%｜480 張",
-          "weightPct": 4.52,
+          "weight": "4.82%｜480 張",
+          "weightPct": 4.82,
           "sharesLots": 480
+        },
+        {
+          "code": "2345",
+          "name": "智邦科技 (2345)",
+          "weight": "4.70%｜1,450 張",
+          "weightPct": 4.7,
+          "sharesLots": 1450
         }
       ],
       "logic": {
@@ -3182,11 +3085,11 @@
       "name": "富邦公司治理",
       "category": "市值型",
       "market": "上市",
-      "price": 77.2,
-      "nav": 74.21,
+      "price": 74.15,
+      "nav": 75.86,
       "premiumPct": -0.08,
-      "volume": 332,
-      "aumBillion": 459.2,
+      "volume": 600,
+      "aumBillion": 469.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -3237,11 +3140,11 @@
       "name": "野村臺灣新科技50",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 44.56,
-      "nav": 42.08,
-      "premiumPct": 0.07,
-      "volume": 7459,
-      "aumBillion": 447.31,
+      "price": 42.11,
+      "nav": 42.93,
+      "premiumPct": 0.42,
+      "volume": 10156,
+      "aumBillion": 456.35,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -3292,15 +3195,15 @@
       "name": "群益投資級科技債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 28.92,
-      "nav": 28.9133,
-      "premiumPct": 0.02,
-      "volume": 103,
-      "aumBillion": 444.42,
+      "price": 28.95,
+      "nav": 28.8879,
+      "premiumPct": 0.21,
+      "volume": 172,
+      "aumBillion": 444.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+17,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3339,7 +3242,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+17,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -3358,14 +3261,14 @@
       "category": "債券型",
       "market": "上市",
       "price": 9.6,
-      "nav": 9.5873,
-      "premiumPct": 0.13,
-      "volume": 17828,
-      "aumBillion": 430.58,
+      "nav": 9.5801,
+      "premiumPct": 0.52,
+      "volume": 31233,
+      "aumBillion": 430.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+8,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3404,7 +3307,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+8,000 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -3422,15 +3325,15 @@
       "name": "群益25年美債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 27.23,
-      "nav": 27.1769,
-      "premiumPct": 0.2,
-      "volume": 22417,
-      "aumBillion": 420.83,
+      "price": 27.22,
+      "nav": 27.1606,
+      "premiumPct": 0.22,
+      "volume": 22475,
+      "aumBillion": 420.99,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3469,7 +3372,72 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+3,000 張",
+          "weight": "+1,500 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00754B",
+      "name": "群益AAA-AA公司債",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 31.76,
+      "nav": 31.6839,
+      "premiumPct": 0.24,
+      "volume": 101,
+      "aumBillion": 420.1,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+5,500 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+5,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -3487,15 +3455,15 @@
       "name": "復華富時不動產",
       "category": "海外股權型",
       "market": "上市",
-      "price": 6.66,
-      "nav": 6.74,
-      "premiumPct": -1.34,
-      "volume": 20324,
-      "aumBillion": 420.58,
+      "price": 6.65,
+      "nav": 6.68,
+      "premiumPct": -0.45,
+      "volume": 27727,
+      "aumBillion": 415.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-23,500 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3524,7 +3492,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-3,000 張",
+          "weight": "-23,500 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -3538,15 +3506,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00754B",
-      "name": "群益AAA-AA公司債",
+      "id": "00948B",
+      "name": "中信優息投資級債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 31.73,
-      "nav": 31.7171,
-      "premiumPct": 0.04,
-      "volume": 111,
-      "aumBillion": 418.79,
+      "price": 9.19,
+      "nav": 9.1805,
+      "premiumPct": 0.1,
+      "volume": 2507,
+      "aumBillion": 392.87,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -3590,71 +3558,6 @@
           "code": "",
           "name": "前日淨申購／贖回",
           "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00948B",
-      "name": "中信優息投資級債",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 9.18,
-      "nav": 9.1847,
-      "premiumPct": -0.05,
-      "volume": 1852,
-      "aumBillion": 393.05,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-13,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "-13,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -3672,141 +3575,11 @@
       "name": "國泰新興投等債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
       "market": "上櫃",
-      "price": 32.07,
-      "nav": 32.0939,
-      "premiumPct": -0.07,
-      "volume": 118,
-      "aumBillion": 382.23,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00795B",
-      "name": "中信美國公債20年",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 26.39,
-      "nav": 26.3885,
-      "premiumPct": 0.01,
-      "volume": 1114,
-      "aumBillion": 375.8,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+12,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+12,000 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00768B",
-      "name": "復華20年美債",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 48.58,
-      "nav": 48.5735,
-      "premiumPct": 0.01,
-      "volume": 137,
-      "aumBillion": 374.79,
+      "price": 32.06,
+      "nav": 32.0481,
+      "premiumPct": 0.04,
+      "volume": 115,
+      "aumBillion": 381.69,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -3867,15 +3640,15 @@
       "name": "主動群益台灣強棒",
       "category": "主動式",
       "market": "上市",
-      "price": 15.84,
-      "nav": 14.96,
-      "premiumPct": 0.07,
-      "volume": 22457,
-      "aumBillion": 368.38,
+      "price": 14.97,
+      "nav": 15.34,
+      "premiumPct": 0.26,
+      "volume": 20564,
+      "aumBillion": 379.12,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+4,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+9,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 55,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -3894,8 +3667,8 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
       "holdingsSource": "FinMind 主動式每日持股",
       "rebalanceSummary": "買 1 / 賣 1",
       "predictedNext": null,
@@ -3910,19 +3683,19 @@
           "code": "2316",
           "stock": "楠梓電 (2316)",
           "action": "買進／加碼",
-          "diffLots": 1300,
-          "weightChange": 0.59,
-          "currentLots": 8170,
-          "currentWeight": 3.1596
+          "diffLots": 479,
+          "weightChange": 0.42,
+          "currentLots": 8649,
+          "currentWeight": 3.5817
         },
         {
           "code": "6510",
           "stock": "精測 (6510)",
           "action": "賣出／減碼",
-          "diffLots": -23,
-          "weightChange": -0.14,
-          "currentLots": 127,
-          "currentWeight": 0.589
+          "diffLots": -50,
+          "weightChange": -0.25,
+          "currentLots": 77,
+          "currentWeight": 0.3402
         }
       ],
       "candidates": [],
@@ -3930,50 +3703,50 @@
         {
           "code": "3105",
           "name": "穩懋 (3105)",
-          "weight": "9.89%｜7,059 張",
-          "weightPct": 9.89,
+          "weight": "10.00%｜7,059 張",
+          "weightPct": 10.0,
           "sharesLots": 7059
-        },
-        {
-          "code": "2454",
-          "name": "聯發科 (2454)",
-          "weight": "9.08%｜957 張",
-          "weightPct": 9.08,
-          "sharesLots": 957
         },
         {
           "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "8.99%｜1,609 張",
-          "weightPct": 8.99,
+          "weight": "9.00%｜1,609 張",
+          "weightPct": 9.0,
           "sharesLots": 1609
+        },
+        {
+          "code": "2454",
+          "name": "聯發科 (2454)",
+          "weight": "8.87%｜957 張",
+          "weightPct": 8.87,
+          "sharesLots": 957
         },
         {
           "code": "6139",
           "name": "亞翔 (6139)",
-          "weight": "6.28%｜4,018 張",
-          "weightPct": 6.28,
+          "weight": "6.27%｜4,018 張",
+          "weightPct": 6.27,
           "sharesLots": 4018
         },
         {
           "code": "3491",
           "name": "昇達科 (3491)",
-          "weight": "5.49%｜1,330 張",
-          "weightPct": 5.49,
+          "weight": "5.44%｜1,330 張",
+          "weightPct": 5.44,
           "sharesLots": 1330
         },
         {
           "code": "2316",
           "name": "楠梓電 (2316)",
-          "weight": "3.16%｜8,170 張",
-          "weightPct": 3.16,
-          "sharesLots": 8170
+          "weight": "3.58%｜8,649 張",
+          "weightPct": 3.58,
+          "sharesLots": 8649
         },
         {
           "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "3.08%｜369 張",
-          "weightPct": 3.08,
+          "weight": "3.16%｜369 張",
+          "weightPct": 3.16,
           "sharesLots": 369
         },
         {
@@ -3984,18 +3757,18 @@
           "sharesLots": 1574
         },
         {
-          "code": "3008",
-          "name": "大立光 (3008)",
-          "weight": "2.81%｜270 張",
-          "weightPct": 2.81,
-          "sharesLots": 270
-        },
-        {
           "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "2.69%｜470 張",
-          "weightPct": 2.69,
+          "weight": "2.88%｜470 張",
+          "weightPct": 2.88,
           "sharesLots": 470
+        },
+        {
+          "code": "3008",
+          "name": "大立光 (3008)",
+          "weight": "2.76%｜270 張",
+          "weightPct": 2.76,
+          "sharesLots": 270
         }
       ],
       "logic": {
@@ -4007,19 +3780,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00785B",
-      "name": "富邦金融投等債",
+      "id": "00795B",
+      "name": "中信美國公債20年",
       "category": "債券型",
       "market": "上櫃",
-      "price": 34.5,
-      "nav": 34.4016,
-      "premiumPct": 0.29,
-      "volume": 50,
-      "aumBillion": 365.68,
+      "price": 26.37,
+      "nav": 26.3456,
+      "premiumPct": 0.09,
+      "volume": 4757,
+      "aumBillion": 378.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+11,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -4058,7 +3831,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+0 張",
+          "weight": "+11,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -4072,70 +3845,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00757",
-      "name": "統一FANG+",
-      "category": "海外股權型",
-      "market": "上市",
-      "price": 137.9,
-      "nav": 137.12,
-      "premiumPct": -0.31,
-      "volume": 554,
-      "aumBillion": 364.73,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "海外股權型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 海外股權型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00756B",
-      "name": "群益投等新興公債",
+      "id": "00768B",
+      "name": "復華20年美債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 29.54,
-      "nav": 29.5498,
-      "premiumPct": -0.03,
-      "volume": 111,
-      "aumBillion": 363.7,
+      "price": 48.65,
+      "nav": 48.4443,
+      "premiumPct": 0.42,
+      "volume": 7,
+      "aumBillion": 373.8,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -4196,180 +3914,16 @@
       "name": "主動統一全球創新",
       "category": "主動式",
       "market": "上市",
-      "price": 13.39,
-      "nav": 13.17,
-      "premiumPct": -1.14,
-      "volume": 8768,
-      "aumBillion": 361.57,
+      "price": 13.02,
+      "nav": 13.47,
+      "premiumPct": 0.15,
+      "volume": 7649,
+      "aumBillion": 369.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-11,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 31,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每日動態調整",
-      "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-22",
-      "holdingsDate": "2026-12-22",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 1 / 賣 3",
-      "predictedNext": null,
-      "added": [
-        "SHIFT INC (3697 JP)"
-      ],
-      "removed": [
-        "欣興 (3037)",
-        "奇鋐 (3017)",
-        "ADVANCED MICRO DEVICES.amd us(超微半導體公司) (AMD US)"
-      ],
-      "dailyMoves": [
-        {
-          "code": "3037",
-          "stock": "欣興 (3037)",
-          "action": "賣出／減碼",
-          "diffLots": -397,
-          "weightChange": -0.73,
-          "currentLots": 353,
-          "currentWeight": 0.57
-        },
-        {
-          "code": "3697 JP",
-          "stock": "SHIFT INC (3697 JP)",
-          "action": "買進／加碼",
-          "diffLots": 300,
-          "weightChange": 0.24,
-          "currentLots": 3000,
-          "currentWeight": 2.13
-        },
-        {
-          "code": "3017",
-          "stock": "奇鋐 (3017)",
-          "action": "賣出／減碼",
-          "diffLots": -150,
-          "weightChange": -1.08,
-          "currentLots": 400,
-          "currentWeight": 2.57
-        },
-        {
-          "code": "AMD US",
-          "stock": "ADVANCED MICRO DEVICES.amd us(超微半導體公司) (AMD US)",
-          "action": "賣出／減碼",
-          "diffLots": -13,
-          "weightChange": -0.61,
-          "currentLots": 27,
-          "currentWeight": 1.17
-        }
-      ],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "SPCX US",
-          "name": "SPACE EXPLORATION TECHN-CL A (SPCX US)",
-          "weight": "9.08%｜665 張",
-          "weightPct": 9.08,
-          "sharesLots": 665
-        },
-        {
-          "code": "PLTR US",
-          "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
-          "weight": "7.66%｜410 張",
-          "weightPct": 7.66,
-          "sharesLots": 410
-        },
-        {
-          "code": "ANT US",
-          "name": "ANTHROPIC PBC-CL A (ANT US)",
-          "weight": "7.32%｜585 張",
-          "weightPct": 7.32,
-          "sharesLots": 585
-        },
-        {
-          "code": "PANW US",
-          "name": "PALO ALTO NETWORKS INC (PANW US)",
-          "weight": "7.16%｜160 張",
-          "weightPct": 7.16,
-          "sharesLots": 160
-        },
-        {
-          "code": "NTSK US",
-          "name": "NETSKOPE INC-CL A (NTSK US)",
-          "weight": "6.00%｜1,700 張",
-          "weightPct": 6.0,
-          "sharesLots": 1700
-        },
-        {
-          "code": "3443",
-          "name": "創意 (3443)",
-          "weight": "4.40%｜240 張",
-          "weightPct": 4.4,
-          "sharesLots": 240
-        },
-        {
-          "code": "NET US",
-          "name": "CLOUDFLARE INC - CLASS A (NET US)",
-          "weight": "4.23%｜120 張",
-          "weightPct": 4.23,
-          "sharesLots": 120
-        },
-        {
-          "code": "BE US",
-          "name": "BLOOM ENERGY CORP- A (BE US)",
-          "weight": "3.95%｜210 張",
-          "weightPct": 3.95,
-          "sharesLots": 210
-        },
-        {
-          "code": "OKTA US",
-          "name": "OKTA INC (OKTA US)",
-          "weight": "3.90%｜190 張",
-          "weightPct": 3.9,
-          "sharesLots": 190
-        },
-        {
-          "code": "APP US",
-          "name": "APPLOVIN CORP-CLASS A (APP US)",
-          "weight": "3.07%｜68 張",
-          "weightPct": 3.07,
-          "sharesLots": 68
-        }
-      ],
-      "logic": {
-        "universe": "上市 主動式 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "主動每日彈性調整",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00992A",
-      "name": "主動群益科技創新",
-      "category": "主動式",
-      "market": "上市",
-      "price": 11.6,
-      "nav": 10.77,
-      "premiumPct": -0.37,
-      "volume": 52319,
-      "aumBillion": 348.73,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+2,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 42,
       "indexName": "依公開說明書",
       "reviewMonths": [
         1,
@@ -4390,41 +3944,390 @@
       "latestReviewDate": "自動同步：2026-12-23",
       "holdingsDate": "2026-12-23",
       "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 3 / 賣 0",
+      "rebalanceSummary": "買 2 / 賣 4",
       "predictedNext": null,
       "added": [
-        "全新 (2455)",
-        "健鼎 (3044)",
-        "漢唐 (2404)"
+        "SHIFT INC (3697 JP)",
+        "APPLOVIN CORP-CLASS A (APP US)"
       ],
-      "removed": [],
+      "removed": [
+        "奇鋐 (3017)",
+        "台光電 (2383)",
+        "COHERENT INC (COHR US)",
+        "Samsung Electro-Mechanics co(009150 ks) (009150 KS)"
+      ],
       "dailyMoves": [
         {
-          "code": "2455",
-          "stock": "全新 (2455)",
+          "code": "3697 JP",
+          "stock": "SHIFT INC (3697 JP)",
           "action": "買進／加碼",
-          "diffLots": 400,
-          "weightChange": 0.29,
-          "currentLots": 917,
-          "currentWeight": 0.7004
+          "diffLots": 500,
+          "weightChange": 0.32,
+          "currentLots": 3500,
+          "currentWeight": 2.45
         },
         {
-          "code": "3044",
-          "stock": "健鼎 (3044)",
-          "action": "買進／加碼",
-          "diffLots": 350,
-          "weightChange": 0.49,
-          "currentLots": 610,
-          "currentWeight": 0.8331
+          "code": "3017",
+          "stock": "奇鋐 (3017)",
+          "action": "賣出／減碼",
+          "diffLots": -90,
+          "weightChange": -0.78,
+          "currentLots": 310,
+          "currentWeight": 1.79
         },
         {
-          "code": "2404",
-          "stock": "漢唐 (2404)",
+          "code": "2383",
+          "stock": "台光電 (2383)",
+          "action": "賣出／減碼",
+          "diffLots": -70,
+          "weightChange": -0.71,
+          "currentLots": 70,
+          "currentWeight": 0.59
+        },
+        {
+          "code": "COHR US",
+          "stock": "COHERENT INC (COHR US)",
+          "action": "賣出／減碼",
+          "diffLots": -66,
+          "weightChange": -1.42,
+          "currentLots": 65,
+          "currentWeight": 1.53
+        },
+        {
+          "code": "009150 KS",
+          "stock": "Samsung Electro-Mechanics co(009150 ks) (009150 KS)",
+          "action": "賣出／減碼",
+          "diffLots": -18,
+          "weightChange": -1.17,
+          "currentLots": 18,
+          "currentWeight": 1.13
+        },
+        {
+          "code": "APP US",
+          "stock": "APPLOVIN CORP-CLASS A (APP US)",
           "action": "買進／加碼",
-          "diffLots": 200,
-          "weightChange": 0.53,
-          "currentLots": 366,
-          "currentWeight": 0.943
+          "diffLots": 10,
+          "weightChange": 0.43,
+          "currentLots": 78,
+          "currentWeight": 3.5
+        }
+      ],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "SPCX US",
+          "name": "SPACE EXPLORATION TECHN-CL A (SPCX US)",
+          "weight": "9.30%｜665 張",
+          "weightPct": 9.3,
+          "sharesLots": 665
+        },
+        {
+          "code": "ANT US",
+          "name": "ANTHROPIC PBC-CL A (ANT US)",
+          "weight": "8.08%｜585 張",
+          "weightPct": 8.08,
+          "sharesLots": 585
+        },
+        {
+          "code": "PLTR US",
+          "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
+          "weight": "7.69%｜410 張",
+          "weightPct": 7.69,
+          "sharesLots": 410
+        },
+        {
+          "code": "PANW US",
+          "name": "PALO ALTO NETWORKS INC (PANW US)",
+          "weight": "7.17%｜160 張",
+          "weightPct": 7.17,
+          "sharesLots": 160
+        },
+        {
+          "code": "NTSK US",
+          "name": "NETSKOPE INC-CL A (NTSK US)",
+          "weight": "5.99%｜1,700 張",
+          "weightPct": 5.99,
+          "sharesLots": 1700
+        },
+        {
+          "code": "NET US",
+          "name": "CLOUDFLARE INC - CLASS A (NET US)",
+          "weight": "4.28%｜120 張",
+          "weightPct": 4.28,
+          "sharesLots": 120
+        },
+        {
+          "code": "BE US",
+          "name": "BLOOM ENERGY CORP- A (BE US)",
+          "weight": "4.12%｜210 張",
+          "weightPct": 4.12,
+          "sharesLots": 210
+        },
+        {
+          "code": "OKTA US",
+          "name": "OKTA INC (OKTA US)",
+          "weight": "3.96%｜190 張",
+          "weightPct": 3.96,
+          "sharesLots": 190
+        },
+        {
+          "code": "3443",
+          "name": "創意 (3443)",
+          "weight": "3.95%｜240 張",
+          "weightPct": 3.95,
+          "sharesLots": 240
+        },
+        {
+          "code": "APP US",
+          "name": "APPLOVIN CORP-CLASS A (APP US)",
+          "weight": "3.50%｜78 張",
+          "weightPct": 3.5,
+          "sharesLots": 78
+        }
+      ],
+      "logic": {
+        "universe": "上市 主動式 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "主動每日彈性調整",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00757",
+      "name": "統一FANG+",
+      "category": "海外股權型",
+      "market": "上市",
+      "price": 136.7,
+      "nav": 138.25,
+      "premiumPct": 0.43,
+      "volume": 694,
+      "aumBillion": 367.74,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "海外股權型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 海外股權型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00785B",
+      "name": "富邦金融投等債",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 34.49,
+      "nav": 34.2887,
+      "premiumPct": 0.59,
+      "volume": 51,
+      "aumBillion": 364.48,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00756B",
+      "name": "群益投等新興公債",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 29.6,
+      "nav": 29.52,
+      "premiumPct": 0.27,
+      "volume": 102,
+      "aumBillion": 363.33,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00992A",
+      "name": "主動群益科技創新",
+      "category": "主動式",
+      "market": "上市",
+      "price": 10.73,
+      "nav": 11.09,
+      "premiumPct": 0.09,
+      "volume": 78075,
+      "aumBillion": 359.09,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 42,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每日動態調整",
+      "transitionDays": "每日盤後 PCF 揭露",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 0 / 賣 1",
+      "predictedNext": null,
+      "added": [],
+      "removed": [
+        "貿聯-KY (3665)"
+      ],
+      "dailyMoves": [
+        {
+          "code": "3665",
+          "stock": "貿聯-KY (3665)",
+          "action": "賣出／減碼",
+          "diffLots": -385,
+          "weightChange": -1.33,
+          "currentLots": 769,
+          "currentWeight": 2.4597
         }
       ],
       "candidates": [],
@@ -4432,71 +4335,71 @@
         {
           "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "7.37%｜1,246 張",
-          "weightPct": 7.37,
+          "weight": "7.35%｜1,246 張",
+          "weightPct": 7.35,
           "sharesLots": 1246
         },
         {
           "code": "2345",
           "name": "智邦 (2345)",
-          "weight": "5.81%｜1,355 張",
-          "weightPct": 5.81,
+          "weight": "5.99%｜1,355 張",
+          "weightPct": 5.99,
           "sharesLots": 1355
-        },
-        {
-          "code": "8996",
-          "name": "高力 (8996)",
-          "weight": "5.67%｜1,743 張",
-          "weightPct": 5.67,
-          "sharesLots": 1743
         },
         {
           "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "5.58%｜921 張",
-          "weightPct": 5.58,
+          "weight": "5.96%｜921 張",
+          "weightPct": 5.96,
           "sharesLots": 921
+        },
+        {
+          "code": "8996",
+          "name": "高力 (8996)",
+          "weight": "5.89%｜1,743 張",
+          "weightPct": 5.89,
+          "sharesLots": 1743
         },
         {
           "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "5.46%｜617 張",
-          "weightPct": 5.46,
+          "weight": "5.58%｜617 張",
+          "weightPct": 5.58,
           "sharesLots": 617
         },
         {
           "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "4.74%｜471 張",
-          "weightPct": 4.74,
+          "weight": "4.60%｜471 張",
+          "weightPct": 4.6,
           "sharesLots": 471
+        },
+        {
+          "code": "3443",
+          "name": "創意 (3443)",
+          "weight": "4.52%｜252 張",
+          "weightPct": 4.52,
+          "sharesLots": 252
         },
         {
           "code": "3008",
           "name": "大立光 (3008)",
-          "weight": "4.56%｜414 張",
-          "weightPct": 4.56,
+          "weight": "4.46%｜414 張",
+          "weightPct": 4.46,
           "sharesLots": 414
         },
         {
           "code": "3661",
           "name": "世芯-KY (3661)",
-          "weight": "4.41%｜366 張",
-          "weightPct": 4.41,
+          "weight": "4.20%｜366 張",
+          "weightPct": 4.2,
           "sharesLots": 366
-        },
-        {
-          "code": "3443",
-          "name": "創意 (3443)",
-          "weight": "4.36%｜252 張",
-          "weightPct": 4.36,
-          "sharesLots": 252
         },
         {
           "code": "3037",
           "name": "欣興 (3037)",
-          "weight": "4.10%｜2,691 張",
-          "weightPct": 4.1,
+          "weight": "4.20%｜2,691 張",
+          "weightPct": 4.2,
           "sharesLots": 2691
         }
       ],
@@ -4513,11 +4416,11 @@
       "name": "凱基美債25+",
       "category": "債券型",
       "market": "上櫃",
-      "price": 27.49,
-      "nav": 27.43,
-      "premiumPct": 0.2,
-      "volume": 305,
-      "aumBillion": 333.18,
+      "price": 27.48,
+      "nav": 27.4,
+      "premiumPct": 0.3,
+      "volume": 300,
+      "aumBillion": 332.81,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -4579,14 +4482,14 @@
       "category": "債券型",
       "market": "上櫃",
       "price": 13.3,
-      "nav": 13.29,
-      "premiumPct": 0.0,
-      "volume": 1667,
-      "aumBillion": 321.54,
+      "nav": 13.28,
+      "premiumPct": 0.15,
+      "volume": 1989,
+      "aumBillion": 321.3,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+225,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -4625,7 +4528,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+225,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -4643,15 +4546,15 @@
       "name": "群益台ESG低碳50",
       "category": "市值型",
       "market": "上市",
-      "price": 32.71,
-      "nav": 31.24,
-      "premiumPct": 0.19,
-      "volume": 1910,
-      "aumBillion": 309.1,
+      "price": 31.3,
+      "nav": 31.95,
+      "premiumPct": 0.13,
+      "volume": 2547,
+      "aumBillion": 317.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+3,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -4680,7 +4583,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+1,000 張",
+          "weight": "+3,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -4694,80 +4597,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00942B",
-      "name": "台新美國20年期以上A級公司債券ETF基金",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 13.93,
-      "nav": 13.93,
-      "premiumPct": 0.02,
-      "volume": 235,
-      "aumBillion": 306.52,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+35,500 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+35,500 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00850",
       "name": "元大臺灣ESG永續",
       "category": "市值型",
       "market": "上市",
-      "price": 75.3,
-      "nav": 72.23,
-      "premiumPct": 0.24,
-      "volume": 379,
-      "aumBillion": 305.13,
+      "price": 72.4,
+      "nav": 73.73,
+      "premiumPct": -0.11,
+      "volume": 345,
+      "aumBillion": 311.47,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -4814,15 +4652,80 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00942B",
+      "name": "台新美國20年期以上A級公司債券ETF基金",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 13.94,
+      "nav": 13.92,
+      "premiumPct": 0.17,
+      "volume": 32,
+      "aumBillion": 306.03,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：-2,000 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "-2,000 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "00749B",
       "name": "凱基新興債10+",
       "category": "債券型",
       "market": "上櫃",
       "price": 30.49,
-      "nav": 30.43,
-      "premiumPct": 0.2,
+      "nav": 30.4,
+      "premiumPct": 0.29,
       "volume": 100,
-      "aumBillion": 291.52,
+      "aumBillion": 291.23,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -4883,11 +4786,11 @@
       "name": "中信投資級公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 30.47,
-      "nav": 30.4209,
-      "premiumPct": 0.16,
-      "volume": 316,
-      "aumBillion": 283.03,
+      "price": 30.48,
+      "nav": 30.4002,
+      "premiumPct": 0.26,
+      "volume": 102,
+      "aumBillion": 282.84,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -4948,15 +4851,15 @@
       "name": "中信中國高股息",
       "category": "高股息",
       "market": "上市",
-      "price": 15.51,
-      "nav": 15.72,
-      "premiumPct": -0.13,
-      "volume": 4595,
-      "aumBillion": 269.34,
+      "price": 15.7,
+      "nav": 15.77,
+      "premiumPct": -0.44,
+      "volume": 6736,
+      "aumBillion": 269.72,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -4985,7 +4888,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張",
+          "weight": "-3,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -4999,267 +4902,20 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00632R",
-      "name": "元大台灣50反1",
-      "category": "槓桿／反向型",
-      "market": "上市",
-      "price": 11.27,
-      "nav": 11.68,
-      "premiumPct": 0.17,
-      "volume": 263064,
-      "aumBillion": 264.87,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+114,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "槓桿／反向型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+114,000 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 槓桿／反向型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00990A",
       "name": "主動元大AI新經濟",
       "category": "主動式",
       "market": "上市",
-      "price": 13.48,
-      "nav": 13.42,
-      "premiumPct": -1.34,
-      "volume": 10357,
-      "aumBillion": 264.58,
+      "price": 13.24,
+      "nav": 13.65,
+      "premiumPct": -0.37,
+      "volume": 5451,
+      "aumBillion": 268.98,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：-6,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 33,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每日動態調整",
-      "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-22",
-      "holdingsDate": "2026-12-22",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 4 / 賣 3",
-      "predictedNext": null,
-      "added": [
-        "UNITY SOFTWARE INC (U US)",
-        "ROBLOX CORP -CLASS A (RBLX US)",
-        "HARMONIC DRIVE SYSTEMS INC (6324 JP)",
-        "APPLOVIN CORP-CLASS A (APP US)"
-      ],
-      "removed": [
-        "CELESTICA INC (CLS US)",
-        "ADVANCED MICRO DEVICES (AMD US)",
-        "MICRON TECHNOLOGY INC (MU US)"
-      ],
-      "dailyMoves": [
-        {
-          "code": "U US",
-          "stock": "UNITY SOFTWARE INC (U US)",
-          "action": "買進／加碼",
-          "diffLots": 151,
-          "weightChange": null,
-          "currentLots": 151,
-          "currentWeight": 0.97
-        },
-        {
-          "code": "RBLX US",
-          "stock": "ROBLOX CORP -CLASS A (RBLX US)",
-          "action": "買進／加碼",
-          "diffLots": 105,
-          "weightChange": 0.96,
-          "currentLots": 269,
-          "currentWeight": 2.52
-        },
-        {
-          "code": "CLS US",
-          "stock": "CELESTICA INC (CLS US)",
-          "action": "賣出／減碼",
-          "diffLots": -50,
-          "weightChange": null
-        },
-        {
-          "code": "6324 JP",
-          "stock": "HARMONIC DRIVE SYSTEMS INC (6324 JP)",
-          "action": "買進／加碼",
-          "diffLots": 31,
-          "weightChange": 0.14,
-          "currentLots": 164,
-          "currentWeight": 0.8
-        },
-        {
-          "code": "AMD US",
-          "stock": "ADVANCED MICRO DEVICES (AMD US)",
-          "action": "賣出／減碼",
-          "diffLots": -8,
-          "weightChange": -0.57,
-          "currentLots": 30,
-          "currentWeight": 1.78
-        },
-        {
-          "code": "MU US",
-          "stock": "MICRON TECHNOLOGY INC (MU US)",
-          "action": "賣出／減碼",
-          "diffLots": -5,
-          "weightChange": -0.51,
-          "currentLots": 5,
-          "currentWeight": 0.51
-        },
-        {
-          "code": "APP US",
-          "stock": "APPLOVIN CORP-CLASS A (APP US)",
-          "action": "買進／加碼",
-          "diffLots": 3,
-          "weightChange": 0.31,
-          "currentLots": 81,
-          "currentWeight": 5.03
-        }
-      ],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "META US",
-          "name": "META PLATFORMS INC-CLASS A (META US)",
-          "weight": "6.84%｜75 張",
-          "weightPct": 6.84,
-          "sharesLots": 75
-        },
-        {
-          "code": "ANT US",
-          "name": "ANTHROPIC PBC-CL A (ANT US)",
-          "weight": "6.66%｜388 張",
-          "weightPct": 6.66,
-          "sharesLots": 388
-        },
-        {
-          "code": "PLTR US",
-          "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
-          "weight": "5.91%｜231 張",
-          "weightPct": 5.91,
-          "sharesLots": 231
-        },
-        {
-          "code": "NET US",
-          "name": "CLOUDFLARE INC - CLASS A (NET US)",
-          "weight": "5.80%｜120 張",
-          "weightPct": 5.8,
-          "sharesLots": 120
-        },
-        {
-          "code": "PANW US",
-          "name": "PALO ALTO NETWORKS INC (PANW US)",
-          "weight": "5.80%｜94 張",
-          "weightPct": 5.8,
-          "sharesLots": 94
-        },
-        {
-          "code": "GOOGL US",
-          "name": "ALPHABET INC-CL A (GOOGL US)",
-          "weight": "5.76%｜159 張",
-          "weightPct": 5.76,
-          "sharesLots": 159
-        },
-        {
-          "code": "APP US",
-          "name": "APPLOVIN CORP-CLASS A (APP US)",
-          "weight": "5.03%｜81 張",
-          "weightPct": 5.03,
-          "sharesLots": 81
-        },
-        {
-          "code": "CRWD US",
-          "name": "CROWDSTRIKE HOLDINGS INC - A (CRWD US)",
-          "weight": "4.64%｜147 張",
-          "weightPct": 4.64,
-          "sharesLots": 147
-        },
-        {
-          "code": "BE US",
-          "name": "BLOOM ENERGY CORP- A (BE US)",
-          "weight": "4.57%｜177 張",
-          "weightPct": 4.57,
-          "sharesLots": 177
-        },
-        {
-          "code": "ANET US",
-          "name": "ARISTA NETWORKS INC (ANET US)",
-          "weight": "4.34%｜154 張",
-          "weightPct": 4.34,
-          "sharesLots": 154
-        }
-      ],
-      "logic": {
-        "universe": "上市 主動式 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "主動每日彈性調整",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00400A",
-      "name": "主動國泰動能高息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
-      "category": "主動式",
-      "market": "上市",
-      "price": 10.65,
-      "nav": 10.09,
-      "premiumPct": -0.79,
-      "volume": 29549,
-      "aumBillion": 252.11,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-7,500 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 56,
       "indexName": "依公開說明書",
       "reviewMonths": [
         1,
@@ -5280,114 +4936,153 @@
       "latestReviewDate": "自動同步：2026-12-23",
       "holdingsDate": "2026-12-23",
       "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 3 / 賣 0",
+      "rebalanceSummary": "買 4 / 賣 3",
       "predictedNext": null,
       "added": [
-        "中信金 (2891)",
-        "台達電 (2308)",
-        "聯發科 (2454)"
+        "UNITY SOFTWARE INC (U US)",
+        "ROBLOX CORP -CLASS A (RBLX US)",
+        "HARMONIC DRIVE SYSTEMS INC (6324 JP)",
+        "APPLOVIN CORP-CLASS A (APP US)"
       ],
-      "removed": [],
+      "removed": [
+        "CELESTICA INC (CLS US)",
+        "ADVANCED MICRO DEVICES (AMD US)",
+        "MICRON TECHNOLOGY INC (MU US)"
+      ],
       "dailyMoves": [
         {
-          "code": "2891",
-          "stock": "中信金 (2891)",
+          "code": "U US",
+          "stock": "UNITY SOFTWARE INC (U US)",
           "action": "買進／加碼",
-          "diffLots": 2362,
-          "weightChange": 0.05,
-          "currentLots": 4012,
-          "currentWeight": 0.88
-        },
-        {
-          "code": "2308",
-          "stock": "台達電 (2308)",
-          "action": "買進／加碼",
-          "diffLots": 355,
+          "diffLots": 151,
           "weightChange": -0.01,
-          "currentLots": 355,
-          "currentWeight": 1.4
+          "currentLots": 151,
+          "currentWeight": 0.96
         },
         {
-          "code": "2454",
-          "stock": "聯發科 (2454)",
+          "code": "RBLX US",
+          "stock": "ROBLOX CORP -CLASS A (RBLX US)",
+          "action": "買進／加碼",
+          "diffLots": 105,
+          "weightChange": 0.03,
+          "currentLots": 269,
+          "currentWeight": 2.55
+        },
+        {
+          "code": "CLS US",
+          "stock": "CELESTICA INC (CLS US)",
+          "action": "賣出／減碼",
+          "diffLots": -50,
+          "weightChange": null
+        },
+        {
+          "code": "6324 JP",
+          "stock": "HARMONIC DRIVE SYSTEMS INC (6324 JP)",
+          "action": "買進／加碼",
+          "diffLots": 31,
+          "weightChange": -0.01,
+          "currentLots": 164,
+          "currentWeight": 0.79
+        },
+        {
+          "code": "AMD US",
+          "stock": "ADVANCED MICRO DEVICES (AMD US)",
+          "action": "賣出／減碼",
+          "diffLots": -8,
+          "weightChange": 0.02,
+          "currentLots": 30,
+          "currentWeight": 1.8
+        },
+        {
+          "code": "MU US",
+          "stock": "MICRON TECHNOLOGY INC (MU US)",
+          "action": "賣出／減碼",
+          "diffLots": -5,
+          "weightChange": -0.01,
+          "currentLots": 5,
+          "currentWeight": 0.5
+        },
+        {
+          "code": "APP US",
+          "stock": "APPLOVIN CORP-CLASS A (APP US)",
           "action": "買進／加碼",
           "diffLots": 3,
-          "weightChange": 0.02,
-          "currentLots": 604,
-          "currentWeight": 8.43
+          "weightChange": -0.06,
+          "currentLots": 81,
+          "currentWeight": 4.97
         }
       ],
       "candidates": [],
       "topHoldings": [
         {
-          "code": "2330",
-          "name": "台積電 (2330)",
-          "weight": "11.31%｜1,378 張",
-          "weightPct": 11.31,
-          "sharesLots": 1378
+          "code": "ANT US",
+          "name": "ANTHROPIC PBC-CL A (ANT US)",
+          "weight": "7.32%｜388 張",
+          "weightPct": 7.32,
+          "sharesLots": 388
         },
         {
-          "code": "2454",
-          "name": "聯發科 (2454)",
-          "weight": "8.43%｜604 張",
-          "weightPct": 8.43,
-          "sharesLots": 604
+          "code": "META US",
+          "name": "META PLATFORMS INC-CLASS A (META US)",
+          "weight": "6.76%｜75 張",
+          "weightPct": 6.76,
+          "sharesLots": 75
         },
         {
-          "code": "2383",
-          "name": "台光電 (2383)",
-          "weight": "5.74%｜467 張",
-          "weightPct": 5.74,
-          "sharesLots": 467
+          "code": "PLTR US",
+          "name": "PALANTIR TECHNOLOGIES INC-A (PLTR US)",
+          "weight": "5.92%｜231 張",
+          "weightPct": 5.92,
+          "sharesLots": 231
         },
         {
-          "code": "3017",
-          "name": "奇鋐 (3017)",
-          "weight": "4.89%｜582 張",
-          "weightPct": 4.89,
-          "sharesLots": 582
+          "code": "NET US",
+          "name": "CLOUDFLARE INC - CLASS A (NET US)",
+          "weight": "5.85%｜120 張",
+          "weightPct": 5.85,
+          "sharesLots": 120
         },
         {
-          "code": "3044",
-          "name": "健鼎 (3044)",
-          "weight": "4.72%｜2,489 張",
-          "weightPct": 4.72,
-          "sharesLots": 2489
+          "code": "PANW US",
+          "name": "PALO ALTO NETWORKS INC (PANW US)",
+          "weight": "5.79%｜94 張",
+          "weightPct": 5.79,
+          "sharesLots": 94
         },
         {
-          "code": "3653",
-          "name": "健策 (3653)",
-          "weight": "4.60%｜258 張",
-          "weightPct": 4.6,
-          "sharesLots": 258
+          "code": "GOOGL US",
+          "name": "ALPHABET INC-CL A (GOOGL US)",
+          "weight": "5.70%｜159 張",
+          "weightPct": 5.7,
+          "sharesLots": 159
         },
         {
-          "code": "3661",
-          "name": "世芯-KY (3661)",
-          "weight": "4.54%｜272 張",
-          "weightPct": 4.54,
-          "sharesLots": 272
+          "code": "APP US",
+          "name": "APPLOVIN CORP-CLASS A (APP US)",
+          "weight": "4.97%｜81 張",
+          "weightPct": 4.97,
+          "sharesLots": 81
         },
         {
-          "code": "2059",
-          "name": "川湖 (2059)",
-          "weight": "3.82%｜184 張",
-          "weightPct": 3.82,
-          "sharesLots": 184
+          "code": "BE US",
+          "name": "BLOOM ENERGY CORP- A (BE US)",
+          "weight": "4.76%｜177 張",
+          "weightPct": 4.76,
+          "sharesLots": 177
         },
         {
-          "code": "5274",
-          "name": "信  驊 (5274)",
-          "weight": "3.23%｜76 張",
-          "weightPct": 3.23,
-          "sharesLots": 76
+          "code": "CRWD US",
+          "name": "CROWDSTRIKE HOLDINGS INC - A (CRWD US)",
+          "weight": "4.67%｜147 張",
+          "weightPct": 4.67,
+          "sharesLots": 147
         },
         {
-          "code": "3529",
-          "name": "力旺 (3529)",
-          "weight": "3.07%｜204 張",
-          "weightPct": 3.07,
-          "sharesLots": 204
+          "code": "ANET US",
+          "name": "ARISTA NETWORKS INC (ANET US)",
+          "weight": "4.41%｜154 張",
+          "weightPct": 4.41,
+          "sharesLots": 154
         }
       ],
       "logic": {
@@ -5403,15 +5098,15 @@
       "name": "富邦臺灣加權正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 202.75,
-      "nav": 187.41,
-      "premiumPct": -0.25,
-      "volume": 1823,
-      "aumBillion": 248.85,
+      "price": 186.95,
+      "nav": 196.66,
+      "premiumPct": -0.34,
+      "volume": 2884,
+      "aumBillion": 261.14,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+6,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -5440,7 +5135,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+6,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -5454,15 +5149,407 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00632R",
+      "name": "元大台灣50反1",
+      "category": "槓桿／反向型",
+      "market": "上市",
+      "price": 11.7,
+      "nav": 11.41,
+      "premiumPct": -0.18,
+      "volume": 458509,
+      "aumBillion": 258.75,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "槓桿／反向型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 槓桿／反向型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00400A",
+      "name": "主動國泰動能高息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
+      "category": "主動式",
+      "market": "上市",
+      "price": 10.01,
+      "nav": 10.32,
+      "premiumPct": -0.1,
+      "volume": 33934,
+      "aumBillion": 257.7,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：-1,500 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 56,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每日動態調整",
+      "transitionDays": "每日盤後 PCF 揭露",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 3 / 賣 0",
+      "predictedNext": null,
+      "added": [
+        "中信金 (2891)",
+        "台達電 (2308)",
+        "聯發科 (2454)"
+      ],
+      "removed": [],
+      "dailyMoves": [
+        {
+          "code": "2891",
+          "stock": "中信金 (2891)",
+          "action": "買進／加碼",
+          "diffLots": 2362,
+          "weightChange": 0.0,
+          "currentLots": 4012,
+          "currentWeight": 0.88
+        },
+        {
+          "code": "2308",
+          "stock": "台達電 (2308)",
+          "action": "買進／加碼",
+          "diffLots": 355,
+          "weightChange": 0.03,
+          "currentLots": 355,
+          "currentWeight": 1.43
+        },
+        {
+          "code": "2454",
+          "stock": "聯發科 (2454)",
+          "action": "買進／加碼",
+          "diffLots": 3,
+          "weightChange": -0.17,
+          "currentLots": 604,
+          "currentWeight": 8.26
+        }
+      ],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "2330",
+          "name": "台積電 (2330)",
+          "weight": "11.36%｜1,378 張",
+          "weightPct": 11.36,
+          "sharesLots": 1378
+        },
+        {
+          "code": "2454",
+          "name": "聯發科 (2454)",
+          "weight": "8.26%｜604 張",
+          "weightPct": 8.26,
+          "sharesLots": 604
+        },
+        {
+          "code": "2383",
+          "name": "台光電 (2383)",
+          "weight": "5.90%｜467 張",
+          "weightPct": 5.9,
+          "sharesLots": 467
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "5.26%｜582 張",
+          "weightPct": 5.26,
+          "sharesLots": 582
+        },
+        {
+          "code": "3653",
+          "name": "健策 (3653)",
+          "weight": "4.94%｜258 張",
+          "weightPct": 4.94,
+          "sharesLots": 258
+        },
+        {
+          "code": "3044",
+          "name": "健鼎 (3044)",
+          "weight": "4.67%｜2,489 張",
+          "weightPct": 4.67,
+          "sharesLots": 2489
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY (3661)",
+          "weight": "4.36%｜272 張",
+          "weightPct": 4.36,
+          "sharesLots": 272
+        },
+        {
+          "code": "2059",
+          "name": "川湖 (2059)",
+          "weight": "3.95%｜184 張",
+          "weightPct": 3.95,
+          "sharesLots": 184
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "3.08%｜498 張",
+          "weightPct": 3.08,
+          "sharesLots": 498
+        },
+        {
+          "code": "3529",
+          "name": "力旺 (3529)",
+          "weight": "2.91%｜204 張",
+          "weightPct": 2.91,
+          "sharesLots": 204
+        }
+      ],
+      "logic": {
+        "universe": "上市 主動式 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "主動每日彈性調整",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00985A",
+      "name": "主動野村台灣50",
+      "category": "主動式",
+      "market": "上市",
+      "price": 16.0,
+      "nav": 16.42,
+      "premiumPct": 0.0,
+      "volume": 11739,
+      "aumBillion": 239.37,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 50,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每日動態調整",
+      "transitionDays": "每日盤後 PCF 揭露",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 4 / 賣 2",
+      "predictedNext": null,
+      "added": [
+        "遠東新世紀 (1402)",
+        "景碩科技 (3189)",
+        "智邦科技 (2345)",
+        "世芯電子 (3661)"
+      ],
+      "removed": [
+        "文曄科技 (3036)",
+        "藥華醫藥 (6446)"
+      ],
+      "dailyMoves": [
+        {
+          "code": "1402",
+          "stock": "遠東新世紀 (1402)",
+          "action": "買進／加碼",
+          "diffLots": 2425,
+          "weightChange": -0.05,
+          "currentLots": 20602,
+          "currentWeight": 2.29
+        },
+        {
+          "code": "3036",
+          "stock": "文曄科技 (3036)",
+          "action": "賣出／減碼",
+          "diffLots": -957,
+          "weightChange": 0.18,
+          "currentLots": 3701,
+          "currentWeight": 3.32
+        },
+        {
+          "code": "3189",
+          "stock": "景碩科技 (3189)",
+          "action": "買進／加碼",
+          "diffLots": 398,
+          "weightChange": -0.04,
+          "currentLots": 1563,
+          "currentWeight": 2.33
+        },
+        {
+          "code": "6446",
+          "stock": "藥華醫藥 (6446)",
+          "action": "賣出／減碼",
+          "diffLots": -144,
+          "weightChange": -0.01,
+          "currentLots": 84,
+          "currentWeight": 0.51
+        },
+        {
+          "code": "2345",
+          "stock": "智邦科技 (2345)",
+          "action": "買進／加碼",
+          "diffLots": 114,
+          "weightChange": 0.09,
+          "currentLots": 367,
+          "currentWeight": 2.44
+        },
+        {
+          "code": "3661",
+          "stock": "世芯電子 (3661)",
+          "action": "買進／加碼",
+          "diffLots": 23,
+          "weightChange": -0.05,
+          "currentLots": 67,
+          "currentWeight": 1.15
+        }
+      ],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "2330",
+          "name": "台灣積體電路製造 (2330)",
+          "weight": "10.57%｜1,193 張",
+          "weightPct": 10.57,
+          "sharesLots": 1193
+        },
+        {
+          "code": "6531",
+          "name": "愛普科技 (6531)",
+          "weight": "4.28%｜2,427 張",
+          "weightPct": 4.28,
+          "sharesLots": 2427
+        },
+        {
+          "code": "3711",
+          "name": "日月光投資控股 (3711)",
+          "weight": "4.01%｜1,889 張",
+          "weightPct": 4.01,
+          "sharesLots": 1889
+        },
+        {
+          "code": "3036",
+          "name": "文曄科技 (3036)",
+          "weight": "3.32%｜3,701 張",
+          "weightPct": 3.32,
+          "sharesLots": 3701
+        },
+        {
+          "code": "2383",
+          "name": "台光電子材料 (2383)",
+          "weight": "3.20%｜236 張",
+          "weightPct": 3.2,
+          "sharesLots": 236
+        },
+        {
+          "code": "6285",
+          "name": "啟碁科技 (6285)",
+          "weight": "3.01%｜2,587 張",
+          "weightPct": 3.01,
+          "sharesLots": 2587
+        },
+        {
+          "code": "3037",
+          "name": "欣興電子 (3037)",
+          "weight": "3.01%｜1,285 張",
+          "weightPct": 3.01,
+          "sharesLots": 1285
+        },
+        {
+          "code": "2303",
+          "name": "聯華電子 (2303)",
+          "weight": "2.95%｜8,583 張",
+          "weightPct": 2.95,
+          "sharesLots": 8583
+        },
+        {
+          "code": "6669",
+          "name": "緯穎科技服務 (6669)",
+          "weight": "2.88%｜411 張",
+          "weightPct": 2.88,
+          "sharesLots": 411
+        },
+        {
+          "code": "2059",
+          "name": "川湖科技 (2059)",
+          "weight": "2.79%｜121 張",
+          "weightPct": 2.79,
+          "sharesLots": 121
+        }
+      ],
+      "logic": {
+        "universe": "上市 主動式 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "主動每日彈性調整",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "00939",
       "name": "統一台灣高息動能",
       "category": "高股息",
       "market": "上市",
-      "price": 20.58,
-      "nav": 20.32,
-      "premiumPct": -0.25,
-      "volume": 1674,
-      "aumBillion": 235.61,
+      "price": 20.27,
+      "nav": 20.44,
+      "premiumPct": 0.0,
+      "volume": 1825,
+      "aumBillion": 237.0,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -5509,185 +5596,56 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00985A",
-      "name": "主動野村台灣50",
-      "category": "主動式",
+      "id": "00900",
+      "name": "富邦特選高股息30",
+      "category": "高股息",
       "market": "上市",
-      "price": 16.88,
-      "nav": 16.04,
-      "premiumPct": -0.25,
-      "volume": 8910,
-      "aumBillion": 233.83,
+      "price": 16.44,
+      "nav": 16.78,
+      "premiumPct": -0.66,
+      "volume": 948,
+      "aumBillion": 234.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
       "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 50,
+      "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
         6,
-        7,
-        8,
-        9,
-        10,
-        11,
         12
       ],
-      "reviewSchedule": "每日動態調整",
-      "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 4 / 賣 2",
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "高股息",
       "predictedNext": null,
-      "added": [
-        "遠東新世紀 (1402)",
-        "景碩科技 (3189)",
-        "智邦科技 (2345)",
-        "世芯電子 (3661)"
-      ],
-      "removed": [
-        "文曄科技 (3036)",
-        "藥華醫藥 (6446)"
-      ],
-      "dailyMoves": [
-        {
-          "code": "1402",
-          "stock": "遠東新世紀 (1402)",
-          "action": "買進／加碼",
-          "diffLots": 2425,
-          "weightChange": 0.39,
-          "currentLots": 20602,
-          "currentWeight": 2.34
-        },
-        {
-          "code": "3036",
-          "stock": "文曄科技 (3036)",
-          "action": "賣出／減碼",
-          "diffLots": -957,
-          "weightChange": -0.48,
-          "currentLots": 3701,
-          "currentWeight": 3.14
-        },
-        {
-          "code": "3189",
-          "stock": "景碩科技 (3189)",
-          "action": "買進／加碼",
-          "diffLots": 398,
-          "weightChange": 0.51,
-          "currentLots": 1563,
-          "currentWeight": 2.37
-        },
-        {
-          "code": "6446",
-          "stock": "藥華醫藥 (6446)",
-          "action": "賣出／減碼",
-          "diffLots": -144,
-          "weightChange": -0.71,
-          "currentLots": 84,
-          "currentWeight": 0.52
-        },
-        {
-          "code": "2345",
-          "stock": "智邦科技 (2345)",
-          "action": "買進／加碼",
-          "diffLots": 114,
-          "weightChange": 0.64,
-          "currentLots": 367,
-          "currentWeight": 2.35
-        },
-        {
-          "code": "3661",
-          "stock": "世芯電子 (3661)",
-          "action": "買進／加碼",
-          "diffLots": 23,
-          "weightChange": 0.37,
-          "currentLots": 67,
-          "currentWeight": 1.2
-        }
-      ],
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
       "candidates": [],
       "topHoldings": [
         {
-          "code": "2330",
-          "name": "台灣積體電路製造 (2330)",
-          "weight": "10.54%｜1,193 張",
-          "weightPct": 10.54,
-          "sharesLots": 1193
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
         },
         {
-          "code": "6531",
-          "name": "愛普科技 (6531)",
-          "weight": "4.38%｜2,427 張",
-          "weightPct": 4.38,
-          "sharesLots": 2427
-        },
-        {
-          "code": "3711",
-          "name": "日月光投資控股 (3711)",
-          "weight": "4.01%｜1,889 張",
-          "weightPct": 4.01,
-          "sharesLots": 1889
-        },
-        {
-          "code": "3036",
-          "name": "文曄科技 (3036)",
-          "weight": "3.14%｜3,701 張",
-          "weightPct": 3.14,
-          "sharesLots": 3701
-        },
-        {
-          "code": "6285",
-          "name": "啟碁科技 (6285)",
-          "weight": "3.12%｜2,587 張",
-          "weightPct": 3.12,
-          "sharesLots": 2587
-        },
-        {
-          "code": "2383",
-          "name": "台光電子材料 (2383)",
-          "weight": "3.12%｜236 張",
-          "weightPct": 3.12,
-          "sharesLots": 236
-        },
-        {
-          "code": "2303",
-          "name": "聯華電子 (2303)",
-          "weight": "3.01%｜8,583 張",
-          "weightPct": 3.01,
-          "sharesLots": 8583
-        },
-        {
-          "code": "3037",
-          "name": "欣興電子 (3037)",
-          "weight": "2.92%｜1,285 張",
-          "weightPct": 2.92,
-          "sharesLots": 1285
-        },
-        {
-          "code": "6669",
-          "name": "緯穎科技服務 (6669)",
-          "weight": "2.72%｜411 張",
-          "weightPct": 2.72,
-          "sharesLots": 411
-        },
-        {
-          "code": "2059",
-          "name": "川湖科技 (2059)",
-          "weight": "2.70%｜121 張",
-          "weightPct": 2.7,
-          "sharesLots": 121
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
         }
       ],
       "logic": {
-        "universe": "上市 主動式 標的",
+        "universe": "上市 高股息 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "主動每日彈性調整",
+        "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
       "snapshotDate": "2026/12/24"
@@ -5697,11 +5655,11 @@
       "name": "復華公司債A3",
       "category": "債券型",
       "market": "上櫃",
-      "price": 46.83,
-      "nav": 46.8294,
-      "premiumPct": 0.0,
-      "volume": 105,
-      "aumBillion": 232.79,
+      "price": 46.84,
+      "nav": 46.7526,
+      "premiumPct": 0.19,
+      "volume": 100,
+      "aumBillion": 232.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -5758,70 +5716,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00900",
-      "name": "富邦特選高股息30",
-      "category": "高股息",
-      "market": "上市",
-      "price": 16.63,
-      "nav": 16.51,
-      "premiumPct": -0.42,
-      "volume": 1261,
-      "aumBillion": 230.32,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "高股息",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜高股息",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 高股息 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00760B",
       "name": "復華新興企業債",
       "category": "債券型",
       "market": "上櫃",
       "price": 51.2,
-      "nav": 51.21,
-      "premiumPct": -0.02,
-      "volume": 104,
-      "aumBillion": 222.77,
+      "nav": 51.13,
+      "premiumPct": 0.14,
+      "volume": 1,
+      "aumBillion": 222.43,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -5882,11 +5785,11 @@
       "name": "永豐台灣ESG",
       "category": "市值型",
       "market": "上櫃",
-      "price": 25.01,
-      "nav": 24.95,
-      "premiumPct": 0.24,
-      "volume": 2991,
-      "aumBillion": 194.36,
+      "price": 25.45,
+      "nav": 25.44,
+      "premiumPct": 0.04,
+      "volume": 1304,
+      "aumBillion": 198.17,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -5937,11 +5840,11 @@
       "name": "中信EM主權債0-5",
       "category": "債券型",
       "market": "上櫃",
-      "price": 38.71,
-      "nav": 38.6658,
-      "premiumPct": 0.11,
-      "volume": 483,
-      "aumBillion": 187.96,
+      "price": 38.7,
+      "nav": 38.6076,
+      "premiumPct": 0.24,
+      "volume": 104,
+      "aumBillion": 187.67,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6002,11 +5905,11 @@
       "name": "永豐10年A公司債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 27.9,
-      "nav": 27.89,
-      "premiumPct": 0.04,
-      "volume": 5,
-      "aumBillion": 185.62,
+      "price": 27.91,
+      "nav": 27.86,
+      "premiumPct": 0.18,
+      "volume": 1,
+      "aumBillion": 185.42,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6067,15 +5970,15 @@
       "name": "國泰US短期公債",
       "category": "債券型",
       "market": "上市",
-      "price": 51.3,
-      "nav": 51.2824,
-      "premiumPct": 0.23,
-      "volume": 1714,
-      "aumBillion": 177.31,
+      "price": 51.4,
+      "nav": 51.2088,
+      "premiumPct": 0.37,
+      "volume": 4137,
+      "aumBillion": 177.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -6114,7 +6017,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+500 張",
+          "weight": "+1,000 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -6128,15 +6031,229 @@
       "snapshotDate": "2026/12/24"
     },
     {
+      "id": "00407A",
+      "name": "主動凱基台灣",
+      "category": "主動式",
+      "market": "上市",
+      "price": 6.41,
+      "nav": 6.6,
+      "premiumPct": 0.3,
+      "volume": 55533,
+      "aumBillion": 173.36,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 50,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每日動態調整",
+      "transitionDays": "每日盤後 PCF 揭露",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "買 3 / 賣 6",
+      "predictedNext": null,
+      "added": [
+        "華通 (2313)",
+        "日月光投控 (3711)",
+        "智邦 (2345)"
+      ],
+      "removed": [
+        "欣興 (3037)",
+        "南電 (8046)",
+        "萬潤 (6187)",
+        "貿聯-KY (3665)",
+        "旺矽 (6223)",
+        "台光電 (2383)"
+      ],
+      "dailyMoves": [
+        {
+          "code": "2313",
+          "stock": "華通 (2313)",
+          "action": "買進／加碼",
+          "diffLots": 450,
+          "weightChange": 0.46,
+          "currentLots": 860,
+          "currentWeight": 0.88
+        },
+        {
+          "code": "3037",
+          "stock": "欣興 (3037)",
+          "action": "賣出／減碼",
+          "diffLots": -248,
+          "weightChange": -0.7,
+          "currentLots": 1170,
+          "currentWeight": 3.78
+        },
+        {
+          "code": "8046",
+          "stock": "南電 (8046)",
+          "action": "賣出／減碼",
+          "diffLots": -170,
+          "weightChange": -0.45,
+          "currentLots": 53,
+          "currentWeight": 0.14
+        },
+        {
+          "code": "3711",
+          "stock": "日月光投控 (3711)",
+          "action": "買進／加碼",
+          "diffLots": 153,
+          "weightChange": 0.42,
+          "currentLots": 1439,
+          "currentWeight": 4.21
+        },
+        {
+          "code": "6187",
+          "stock": "萬潤 (6187)",
+          "action": "賣出／減碼",
+          "diffLots": -152,
+          "weightChange": -0.57,
+          "currentLots": 109,
+          "currentWeight": 0.38
+        },
+        {
+          "code": "3665",
+          "stock": "貿聯-KY (3665)",
+          "action": "賣出／減碼",
+          "diffLots": -98,
+          "weightChange": -0.71,
+          "currentLots": 294,
+          "currentWeight": 1.95
+        },
+        {
+          "code": "2345",
+          "stock": "智邦 (2345)",
+          "action": "買進／加碼",
+          "diffLots": 51,
+          "weightChange": 0.61,
+          "currentLots": 554,
+          "currentWeight": 5.07
+        },
+        {
+          "code": "6223",
+          "stock": "旺矽 (6223)",
+          "action": "賣出／減碼",
+          "diffLots": -51,
+          "weightChange": -0.96,
+          "currentLots": 105,
+          "currentWeight": 1.79
+        },
+        {
+          "code": "2383",
+          "stock": "台光電 (2383)",
+          "action": "賣出／減碼",
+          "diffLots": -24,
+          "weightChange": -0.31,
+          "currentLots": 343,
+          "currentWeight": 6.42
+        }
+      ],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "2330",
+          "name": "台積電 (2330)",
+          "weight": "13.70%｜1,122 張",
+          "weightPct": 13.7,
+          "sharesLots": 1122
+        },
+        {
+          "code": "2454",
+          "name": "聯發科 (2454)",
+          "weight": "7.69%｜380 張",
+          "weightPct": 7.69,
+          "sharesLots": 380
+        },
+        {
+          "code": "2383",
+          "name": "台光電 (2383)",
+          "weight": "6.42%｜343 張",
+          "weightPct": 6.42,
+          "sharesLots": 343
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐 (3017)",
+          "weight": "6.24%｜466 張",
+          "weightPct": 6.24,
+          "sharesLots": 466
+        },
+        {
+          "code": "2345",
+          "name": "智邦 (2345)",
+          "weight": "5.07%｜554 張",
+          "weightPct": 5.07,
+          "sharesLots": 554
+        },
+        {
+          "code": "3443",
+          "name": "創意電子 (3443)",
+          "weight": "4.86%｜131 張",
+          "weightPct": 4.86,
+          "sharesLots": 131
+        },
+        {
+          "code": "3653",
+          "name": "健策 (3653)",
+          "weight": "4.51%｜159 張",
+          "weightPct": 4.51,
+          "sharesLots": 159
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控 (3711)",
+          "weight": "4.21%｜1,439 張",
+          "weightPct": 4.21,
+          "sharesLots": 1439
+        },
+        {
+          "code": "3037",
+          "name": "欣興 (3037)",
+          "weight": "3.78%｜1,170 張",
+          "weightPct": 3.78,
+          "sharesLots": 1170
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY (3661)",
+          "weight": "2.50%｜105 張",
+          "weightPct": 2.5,
+          "sharesLots": 105
+        }
+      ],
+      "logic": {
+        "universe": "上市 主動式 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "主動每日彈性調整",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
       "id": "00696B",
       "name": "富邦美債20年",
       "category": "債券型",
       "market": "上櫃",
-      "price": 28.6,
-      "nav": 28.5896,
-      "premiumPct": 0.04,
-      "volume": 817,
-      "aumBillion": 171.45,
+      "price": 28.61,
+      "nav": 28.5579,
+      "premiumPct": 0.18,
+      "volume": 837,
+      "aumBillion": 171.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6193,168 +6310,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00407A",
-      "name": "主動凱基台灣",
-      "category": "主動式",
-      "market": "上市",
-      "price": 6.9,
-      "nav": 6.42,
-      "premiumPct": -0.16,
-      "volume": 22021,
-      "aumBillion": 168.64,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 50,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每日動態調整",
-      "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "買 3 / 賣 0",
-      "predictedNext": null,
-      "added": [
-        "日月光投控 (3711)",
-        "台積電 (2330)",
-        "聯發科 (2454)"
-      ],
-      "removed": [],
-      "dailyMoves": [
-        {
-          "code": "3711",
-          "stock": "日月光投控 (3711)",
-          "action": "買進／加碼",
-          "diffLots": 100,
-          "weightChange": 0.02,
-          "currentLots": 1286,
-          "currentWeight": 3.79
-        },
-        {
-          "code": "2330",
-          "stock": "台積電 (2330)",
-          "action": "買進／加碼",
-          "diffLots": 20,
-          "weightChange": 0.43,
-          "currentLots": 1122,
-          "currentWeight": 13.74
-        },
-        {
-          "code": "2454",
-          "stock": "聯發科 (2454)",
-          "action": "買進／加碼",
-          "diffLots": 10,
-          "weightChange": 0.07,
-          "currentLots": 380,
-          "currentWeight": 7.91
-        }
-      ],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "2330",
-          "name": "台積電 (2330)",
-          "weight": "13.74%｜1,122 張",
-          "weightPct": 13.74,
-          "sharesLots": 1122
-        },
-        {
-          "code": "2454",
-          "name": "聯發科 (2454)",
-          "weight": "7.91%｜380 張",
-          "weightPct": 7.91,
-          "sharesLots": 380
-        },
-        {
-          "code": "2383",
-          "name": "台光電 (2383)",
-          "weight": "6.73%｜367 張",
-          "weightPct": 6.73,
-          "sharesLots": 367
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐 (3017)",
-          "weight": "5.85%｜466 張",
-          "weightPct": 5.85,
-          "sharesLots": 466
-        },
-        {
-          "code": "3443",
-          "name": "創意電子 (3443)",
-          "weight": "4.69%｜131 張",
-          "weightPct": 4.69,
-          "sharesLots": 131
-        },
-        {
-          "code": "3037",
-          "name": "欣興 (3037)",
-          "weight": "4.48%｜1,418 張",
-          "weightPct": 4.48,
-          "sharesLots": 1418
-        },
-        {
-          "code": "2345",
-          "name": "智邦 (2345)",
-          "weight": "4.46%｜503 張",
-          "weightPct": 4.46,
-          "sharesLots": 503
-        },
-        {
-          "code": "3653",
-          "name": "健策 (3653)",
-          "weight": "4.23%｜159 張",
-          "weightPct": 4.23,
-          "sharesLots": 159
-        },
-        {
-          "code": "3711",
-          "name": "日月光投控 (3711)",
-          "weight": "3.79%｜1,286 張",
-          "weightPct": 3.79,
-          "sharesLots": 1286
-        },
-        {
-          "code": "6223",
-          "name": "旺矽 (6223)",
-          "weight": "2.75%｜156 張",
-          "weightPct": 2.75,
-          "sharesLots": 156
-        }
-      ],
-      "logic": {
-        "universe": "上市 主動式 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "主動每日彈性調整",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
       "id": "00867B",
       "name": "台新15年期（以上）A-BBB美元電信債券ETF基金（原名稱：新光15年期（以上）A-BBB美元電信債券ETF基金）",
       "category": "債券型",
       "market": "上櫃",
-      "price": 29.51,
-      "nav": 29.68,
-      "premiumPct": -0.58,
+      "price": 29.56,
+      "nav": 29.66,
+      "premiumPct": -0.34,
       "volume": 400,
-      "aumBillion": 167.74,
+      "aumBillion": 167.62,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6415,15 +6379,15 @@
       "name": "主動富邦台灣龍耀",
       "category": "主動式",
       "market": "上市",
-      "price": 6.16,
-      "nav": 5.83,
-      "premiumPct": -0.69,
-      "volume": 27039,
-      "aumBillion": 164.1,
+      "price": 5.79,
+      "nav": 5.95,
+      "premiumPct": 0.0,
+      "volume": 52469,
+      "aumBillion": 167.48,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-2,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 35,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -6442,8 +6406,8 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
       "holdingsSource": "FinMind 主動式每日持股",
       "rebalanceSummary": "買 4 / 賣 1",
       "predictedNext": null,
@@ -6462,45 +6426,45 @@
           "stock": "欣興 (3037)",
           "action": "賣出／減碼",
           "diffLots": -250,
-          "weightChange": -0.09,
+          "weightChange": 0.09,
           "currentLots": 780,
-          "currentWeight": 2.529
+          "currentWeight": 2.616
         },
         {
           "code": "6446",
           "stock": "藥華藥 (6446)",
           "action": "買進／加碼",
           "diffLots": 100,
-          "weightChange": 0.33,
+          "weightChange": -0.05,
           "currentLots": 272,
-          "currentWeight": 2.3954
+          "currentWeight": 2.3416
         },
         {
           "code": "3533",
           "stock": "嘉澤 (3533)",
           "action": "買進／加碼",
           "diffLots": 50,
-          "weightChange": 0.03,
+          "weightChange": -0.02,
           "currentLots": 71,
-          "currentWeight": 0.768
+          "currentWeight": 0.7513
         },
         {
           "code": "3443",
           "stock": "創意 (3443)",
           "action": "買進／加碼",
           "diffLots": 35,
-          "weightChange": -0.23,
+          "weightChange": 0.25,
           "currentLots": 139,
-          "currentWeight": 5.1083
+          "currentWeight": 5.3557
         },
         {
           "code": "3661",
           "stock": "世芯-KY (3661)",
           "action": "買進／加碼",
           "diffLots": 35,
-          "weightChange": -0.21,
+          "weightChange": -0.17,
           "currentLots": 186,
-          "currentWeight": 4.7611
+          "currentWeight": 4.5869
         }
       ],
       "candidates": [],
@@ -6508,71 +6472,71 @@
         {
           "code": "2330",
           "name": "台積電 (2330)",
-          "weight": "9.68%｜769 張",
-          "weightPct": 9.68,
+          "weight": "9.75%｜769 張",
+          "weightPct": 9.75,
           "sharesLots": 769
         },
         {
           "code": "2454",
           "name": "聯發科 (2454)",
-          "weight": "8.00%｜374 張",
-          "weightPct": 8.0,
+          "weight": "7.86%｜374 張",
+          "weightPct": 7.86,
           "sharesLots": 374
         },
         {
           "code": "2345",
           "name": "智邦 (2345)",
-          "weight": "7.11%｜780 張",
-          "weightPct": 7.11,
+          "weight": "7.41%｜780 張",
+          "weightPct": 7.41,
           "sharesLots": 780
         },
         {
           "code": "5274",
           "name": "信驊 (5274)",
-          "weight": "6.69%｜103 張",
-          "weightPct": 6.69,
+          "weight": "5.96%｜103 張",
+          "weightPct": 5.96,
           "sharesLots": 103
         },
         {
           "code": "3443",
           "name": "創意 (3443)",
-          "weight": "5.11%｜139 張",
-          "weightPct": 5.11,
+          "weight": "5.36%｜139 張",
+          "weightPct": 5.36,
           "sharesLots": 139
-        },
-        {
-          "code": "3661",
-          "name": "世芯-KY (3661)",
-          "weight": "4.76%｜186 張",
-          "weightPct": 4.76,
-          "sharesLots": 186
         },
         {
           "code": "3017",
           "name": "奇鋐 (3017)",
-          "weight": "4.61%｜358 張",
-          "weightPct": 4.61,
+          "weight": "4.98%｜358 張",
+          "weightPct": 4.98,
           "sharesLots": 358
         },
         {
           "code": "3653",
           "name": "健策 (3653)",
-          "weight": "4.37%｜160 張",
-          "weightPct": 4.37,
+          "weight": "4.71%｜160 張",
+          "weightPct": 4.71,
           "sharesLots": 160
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY (3661)",
+          "weight": "4.59%｜186 張",
+          "weightPct": 4.59,
+          "sharesLots": 186
         },
         {
           "code": "2383",
           "name": "台光電 (2383)",
-          "weight": "3.99%｜212 張",
-          "weightPct": 3.99,
+          "weight": "4.12%｜212 張",
+          "weightPct": 4.12,
           "sharesLots": 212
         },
         {
           "code": "3711",
           "name": "日月光投控 (3711)",
-          "weight": "3.58%｜1,183 張",
-          "weightPct": 3.58,
+          "weight": "3.59%｜1,183 張",
+          "weightPct": 3.59,
           "sharesLots": 1183
         }
       ],
@@ -6589,11 +6553,11 @@
       "name": "復華信用債1-5",
       "category": "債券型",
       "market": "上櫃",
-      "price": 58.4,
-      "nav": 58.3054,
-      "premiumPct": 0.16,
-      "volume": 100,
-      "aumBillion": 163.9,
+      "price": 58.35,
+      "nav": 58.1708,
+      "premiumPct": 0.31,
+      "volume": 101,
+      "aumBillion": 163.52,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6654,76 +6618,11 @@
       "name": "中信全球電信債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 30.55,
-      "nav": 30.5722,
-      "premiumPct": -0.07,
-      "volume": 300,
-      "aumBillion": 156.52,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上櫃 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00870B",
-      "name": "元大15年EM主權債",
-      "category": "債券型",
-      "market": "上櫃",
-      "price": 27.02,
-      "nav": 27.1134,
-      "premiumPct": -0.34,
-      "volume": 0,
-      "aumBillion": 152.96,
+      "price": 30.64,
+      "nav": 30.5496,
+      "premiumPct": 0.3,
+      "volume": 101,
+      "aumBillion": 156.4,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -6784,15 +6683,15 @@
       "name": "富邦NASDAQ正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 168.0,
-      "nav": 165.45,
-      "premiumPct": -1.12,
-      "volume": 462,
-      "aumBillion": 152.45,
+      "price": 163.6,
+      "nav": 169.54,
+      "premiumPct": 0.21,
+      "volume": 547,
+      "aumBillion": 156.22,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -6821,7 +6720,7 @@
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
@@ -6835,476 +6734,15 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00934",
-      "name": "中信成長高股息",
-      "category": "高股息",
-      "market": "上市",
-      "price": 26.03,
-      "nav": 25.86,
-      "premiumPct": 0.12,
-      "volume": 1686,
-      "aumBillion": 144.05,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "高股息",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜高股息",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 高股息 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00924",
-      "name": "復華S&P500成長",
-      "category": "海外股權型",
-      "market": "上市",
-      "price": 31.84,
-      "nav": 31.69,
-      "premiumPct": -0.63,
-      "volume": 1704,
-      "aumBillion": 138.52,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "海外股權型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 海外股權型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00980A",
-      "name": "主動野村臺灣優選",
-      "category": "主動式",
-      "market": "上市",
-      "price": 16.79,
-      "nav": 15.84,
-      "premiumPct": -0.38,
-      "volume": 4472,
-      "aumBillion": 136.34,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": 47,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每日動態調整",
-      "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-23",
-      "holdingsDate": "2026-12-23",
-      "holdingsSource": "FinMind 主動式每日持股",
-      "rebalanceSummary": "每日主動進出",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "2330",
-          "name": "台灣積體電路製造 (2330)",
-          "weight": "11.41%｜753 張",
-          "weightPct": 11.41,
-          "sharesLots": 753
-        },
-        {
-          "code": "2454",
-          "name": "聯發科技 (2454)",
-          "weight": "6.82%｜265 張",
-          "weightPct": 6.82,
-          "sharesLots": 265
-        },
-        {
-          "code": "2383",
-          "name": "台光電子材料 (2383)",
-          "weight": "5.28%｜233 張",
-          "weightPct": 5.28,
-          "sharesLots": 233
-        },
-        {
-          "code": "1303",
-          "name": "南亞塑膠工業 (1303)",
-          "weight": "3.90%｜2,900 張",
-          "weightPct": 3.9,
-          "sharesLots": 2900
-        },
-        {
-          "code": "2317",
-          "name": "鴻海精密工業 (2317)",
-          "weight": "3.39%｜2,108 張",
-          "weightPct": 3.39,
-          "sharesLots": 2108
-        },
-        {
-          "code": "2059",
-          "name": "川湖科技 (2059)",
-          "weight": "3.22%｜84 張",
-          "weightPct": 3.22,
-          "sharesLots": 84
-        },
-        {
-          "code": "3653",
-          "name": "健策精密工業 (3653)",
-          "weight": "3.16%｜96 張",
-          "weightPct": 3.16,
-          "sharesLots": 96
-        },
-        {
-          "code": "2308",
-          "name": "台達電子工業 (2308)",
-          "weight": "2.93%｜404 張",
-          "weightPct": 2.93,
-          "sharesLots": 404
-        },
-        {
-          "code": "3037",
-          "name": "欣興電子 (3037)",
-          "weight": "2.83%｜725 張",
-          "weightPct": 2.83,
-          "sharesLots": 725
-        },
-        {
-          "code": "3711",
-          "name": "日月光投資控股 (3711)",
-          "weight": "2.81%｜771 張",
-          "weightPct": 2.81,
-          "sharesLots": 771
-        }
-      ],
-      "logic": {
-        "universe": "上市 主動式 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "主動每日彈性調整",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00893",
-      "name": "國泰智能電動車",
-      "category": "海外股權型",
-      "market": "上市",
-      "price": 39.43,
-      "nav": 38.86,
-      "premiumPct": -0.59,
-      "volume": 662,
-      "aumBillion": 135.58,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-1,000 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "海外股權型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜海外股權型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "-1,000 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 海外股權型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00915",
-      "name": "凱基優選高股息30",
-      "category": "高股息",
-      "market": "上市",
-      "price": 28.11,
-      "nav": 27.79,
-      "premiumPct": -0.47,
-      "volume": 3797,
-      "aumBillion": 133.39,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "高股息",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜高股息",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 高股息 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00711B",
-      "name": "復華彭博新興債",
-      "category": "債券型",
-      "market": "上市",
-      "price": 15.18,
-      "nav": 15.18,
-      "premiumPct": -0.07,
-      "volume": 108,
-      "aumBillion": 132.33,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "reviewSchedule": "每月月底債券指數再平衡",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "債券型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜債券型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+0 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 債券型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00637L",
-      "name": "元大滬深300正2",
-      "category": "槓桿／反向型",
-      "market": "上市",
-      "price": 16.06,
-      "nav": 16.27,
-      "premiumPct": -0.31,
-      "volume": 12339,
-      "aumBillion": 130.99,
-      "beneficiariesWan": null,
-      "ytdReturn": null,
-      "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+3,500 張（上市＋上櫃規模前 100 大）",
-      "constituentCount": null,
-      "indexName": "依公開說明書",
-      "reviewMonths": [
-        6,
-        12
-      ],
-      "reviewSchedule": "依公開說明書定期審核",
-      "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/24",
-      "holdingsDate": "2026/12/24",
-      "holdingsSource": "",
-      "rebalanceSummary": "槓桿／反向型",
-      "predictedNext": null,
-      "added": [],
-      "removed": [],
-      "dailyMoves": [],
-      "candidates": [],
-      "topHoldings": [
-        {
-          "code": "",
-          "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型",
-          "weightPct": null,
-          "sharesLots": null
-        },
-        {
-          "code": "",
-          "name": "前日淨申購／贖回",
-          "weight": "+3,500 張",
-          "weightPct": null,
-          "sharesLots": null
-        }
-      ],
-      "logic": {
-        "universe": "上市 槓桿／反向型 標的",
-        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
-        "buffer": "定期審核汰換",
-        "cap": "依投信每日 PCF 公告為主"
-      },
-      "snapshotDate": "2026/12/24"
-    },
-    {
-      "id": "00981B",
-      "name": "第一金優選非投債",
+      "id": "00870B",
+      "name": "元大15年EM主權債",
       "category": "債券型",
       "market": "上櫃",
-      "price": 8.94,
-      "nav": 8.9446,
-      "premiumPct": -0.05,
-      "volume": 8557,
-      "aumBillion": 130.82,
+      "price": 27.02,
+      "nav": 27.0819,
+      "premiumPct": -0.23,
+      "volume": 0,
+      "aumBillion": 152.78,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -7361,19 +6799,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00947",
-      "name": "台新臺灣IC設計動能ETF基金",
-      "category": "科技／主題型",
+      "id": "00934",
+      "name": "中信成長高股息",
+      "category": "高股息",
       "market": "上市",
-      "price": 28.96,
-      "nav": 27.25,
-      "premiumPct": -0.4,
-      "volume": 11279,
-      "aumBillion": 121.23,
+      "price": 25.89,
+      "nav": 26.1,
+      "premiumPct": -0.08,
+      "volume": 2551,
+      "aumBillion": 145.38,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+2,500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -7385,7 +6823,7 @@
       "latestReviewDate": "自動同步：2026/12/24",
       "holdingsDate": "2026/12/24",
       "holdingsSource": "",
-      "rebalanceSummary": "科技／主題型",
+      "rebalanceSummary": "高股息",
       "predictedNext": null,
       "added": [],
       "removed": [],
@@ -7395,20 +6833,20 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜科技／主題型",
+          "weight": "上市｜高股息",
           "weightPct": null,
           "sharesLots": null
         },
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+2,500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
       ],
       "logic": {
-        "universe": "上市 科技／主題型 標的",
+        "universe": "上市 高股息 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -7416,15 +6854,541 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00892",
-      "name": "富邦台灣半導體",
+      "id": "00980A",
+      "name": "主動野村臺灣優選",
+      "category": "主動式",
+      "market": "上市",
+      "price": 15.78,
+      "nav": 16.23,
+      "premiumPct": -0.06,
+      "volume": 6902,
+      "aumBillion": 139.7,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": 47,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每日動態調整",
+      "transitionDays": "每日盤後 PCF 揭露",
+      "latestReviewDate": "自動同步：2026-12-24",
+      "holdingsDate": "2026-12-24",
+      "holdingsSource": "FinMind 主動式每日持股",
+      "rebalanceSummary": "每日主動進出",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "2330",
+          "name": "台灣積體電路製造 (2330)",
+          "weight": "11.43%｜753 張",
+          "weightPct": 11.43,
+          "sharesLots": 753
+        },
+        {
+          "code": "2454",
+          "name": "聯發科技 (2454)",
+          "weight": "6.67%｜265 張",
+          "weightPct": 6.67,
+          "sharesLots": 265
+        },
+        {
+          "code": "2383",
+          "name": "台光電子材料 (2383)",
+          "weight": "5.42%｜233 張",
+          "weightPct": 5.42,
+          "sharesLots": 233
+        },
+        {
+          "code": "1303",
+          "name": "南亞塑膠工業 (1303)",
+          "weight": "3.81%｜2,900 張",
+          "weightPct": 3.81,
+          "sharesLots": 2900
+        },
+        {
+          "code": "2317",
+          "name": "鴻海精密工業 (2317)",
+          "weight": "3.40%｜2,108 張",
+          "weightPct": 3.4,
+          "sharesLots": 2108
+        },
+        {
+          "code": "3653",
+          "name": "健策精密工業 (3653)",
+          "weight": "3.38%｜96 張",
+          "weightPct": 3.38,
+          "sharesLots": 96
+        },
+        {
+          "code": "2059",
+          "name": "川湖科技 (2059)",
+          "weight": "3.32%｜84 張",
+          "weightPct": 3.32,
+          "sharesLots": 84
+        },
+        {
+          "code": "2308",
+          "name": "台達電子工業 (2308)",
+          "weight": "2.99%｜404 張",
+          "weightPct": 2.99,
+          "sharesLots": 404
+        },
+        {
+          "code": "3037",
+          "name": "欣興電子 (3037)",
+          "weight": "2.91%｜725 張",
+          "weightPct": 2.91,
+          "sharesLots": 725
+        },
+        {
+          "code": "6213",
+          "name": "聯茂電子 (6213)",
+          "weight": "2.83%｜969 張",
+          "weightPct": 2.83,
+          "sharesLots": 969
+        }
+      ],
+      "logic": {
+        "universe": "上市 主動式 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "主動每日彈性調整",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00924",
+      "name": "復華S&P500成長",
+      "category": "海外股權型",
+      "market": "上市",
+      "price": 31.49,
+      "nav": 31.96,
+      "premiumPct": -0.06,
+      "volume": 1089,
+      "aumBillion": 139.7,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "海外股權型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 海外股權型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00893",
+      "name": "國泰智能電動車",
+      "category": "海外股權型",
+      "market": "上市",
+      "price": 38.63,
+      "nav": 39.4,
+      "premiumPct": 0.05,
+      "volume": 275,
+      "aumBillion": 137.46,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "海外股權型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜海外股權型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 海外股權型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00915",
+      "name": "凱基優選高股息30",
+      "category": "高股息",
+      "market": "上市",
+      "price": 27.66,
+      "nav": 28.01,
+      "premiumPct": -0.39,
+      "volume": 2423,
+      "aumBillion": 134.44,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "高股息",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜高股息",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 高股息 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00711B",
+      "name": "復華彭博新興債",
+      "category": "債券型",
+      "market": "上市",
+      "price": 15.17,
+      "nav": 15.16,
+      "premiumPct": 0.33,
+      "volume": 100,
+      "aumBillion": 132.16,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00981B",
+      "name": "第一金優選非投債",
+      "category": "債券型",
+      "market": "上櫃",
+      "price": 8.95,
+      "nav": 8.9384,
+      "premiumPct": 0.13,
+      "volume": 6041,
+      "aumBillion": 130.47,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reviewSchedule": "每月月底債券指數再平衡",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "債券型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上櫃｜債券型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "-3,000 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上櫃 債券型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00637L",
+      "name": "元大滬深300正2",
+      "category": "槓桿／反向型",
+      "market": "上市",
+      "price": 16.22,
+      "nav": 16.11,
+      "premiumPct": -0.5,
+      "volume": 10500,
+      "aumBillion": 129.7,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "槓桿／反向型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+0 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 槓桿／反向型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00663L",
+      "name": "國泰臺灣加權正2",
+      "category": "槓桿／反向型",
+      "market": "上市",
+      "price": 62.25,
+      "nav": 65.54,
+      "premiumPct": -0.37,
+      "volume": 13496,
+      "aumBillion": 121.68,
+      "beneficiariesWan": null,
+      "ytdReturn": null,
+      "divFreq": "依投信公告",
+      "div2026": "前日淨申贖：+1,000 張（上市＋上櫃規模前 100 大）",
+      "constituentCount": null,
+      "indexName": "依公開說明書",
+      "reviewMonths": [
+        6,
+        12
+      ],
+      "reviewSchedule": "依公開說明書定期審核",
+      "transitionDays": "依指數公司公告",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
+      "holdingsSource": "",
+      "rebalanceSummary": "槓桿／反向型",
+      "predictedNext": null,
+      "added": [],
+      "removed": [],
+      "dailyMoves": [],
+      "candidates": [],
+      "topHoldings": [
+        {
+          "code": "",
+          "name": "市場別／基金類型",
+          "weight": "上市｜槓桿／反向型",
+          "weightPct": null,
+          "sharesLots": null
+        },
+        {
+          "code": "",
+          "name": "前日淨申購／贖回",
+          "weight": "+1,000 張",
+          "weightPct": null,
+          "sharesLots": null
+        }
+      ],
+      "logic": {
+        "universe": "上市 槓桿／反向型 標的",
+        "criteria": "依該檔 ETF 公開說明書與投資策略執行",
+        "buffer": "定期審核汰換",
+        "cap": "依投信每日 PCF 公告為主"
+      },
+      "snapshotDate": "2026/12/24"
+    },
+    {
+      "id": "00947",
+      "name": "台新臺灣IC設計動能ETF基金",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 29.53,
-      "nav": 27.93,
-      "premiumPct": -0.11,
-      "volume": 8780,
-      "aumBillion": 118.92,
+      "price": 27.13,
+      "nav": 27.21,
+      "premiumPct": 0.15,
+      "volume": 13550,
+      "aumBillion": 121.05,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -7471,19 +7435,19 @@
       "snapshotDate": "2026/12/24"
     },
     {
-      "id": "00663L",
-      "name": "國泰臺灣加權正2",
-      "category": "槓桿／反向型",
+      "id": "00892",
+      "name": "富邦台灣半導體",
+      "category": "科技／主題型",
       "market": "上市",
-      "price": 67.55,
-      "nav": 63.45,
-      "premiumPct": -1.89,
-      "volume": 9397,
-      "aumBillion": 117.17,
+      "price": 27.9,
+      "nav": 27.99,
+      "premiumPct": 0.11,
+      "volume": 8790,
+      "aumBillion": 119.18,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+500 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -7495,7 +7459,7 @@
       "latestReviewDate": "自動同步：2026/12/24",
       "holdingsDate": "2026/12/24",
       "holdingsSource": "",
-      "rebalanceSummary": "槓桿／反向型",
+      "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
       "added": [],
       "removed": [],
@@ -7505,20 +7469,20 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市｜槓桿／反向型",
+          "weight": "上市｜科技／主題型",
           "weightPct": null,
           "sharesLots": null
         },
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "+500 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
       ],
       "logic": {
-        "universe": "上市 槓桿／反向型 標的",
+        "universe": "上市 科技／主題型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -7531,14 +7495,14 @@
       "category": "主動式",
       "market": "上市",
       "price": 9.62,
-      "nav": 9.583,
-      "premiumPct": 0.39,
-      "volume": 4196,
-      "aumBillion": 113.08,
+      "nav": 9.5734,
+      "premiumPct": 0.7,
+      "volume": 6978,
+      "aumBillion": 112.97,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：+5,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": 383,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -7557,8 +7521,8 @@
       ],
       "reviewSchedule": "每日動態調整",
       "transitionDays": "每日盤後 PCF 揭露",
-      "latestReviewDate": "自動同步：2026-12-22",
-      "holdingsDate": "2026-12-22",
+      "latestReviewDate": "自動同步：2026-12-23",
+      "holdingsDate": "2026-12-23",
       "holdingsSource": "FinMind 主動式每日持股",
       "rebalanceSummary": "買 5 / 賣 0",
       "predictedNext": null,
@@ -7576,45 +7540,45 @@
           "stock": "DDC 01 PROPCO LLC SER 144A 8.875 % 30-SEP-2031 (US23317XAA54)",
           "action": "買進／加碼",
           "diffLots": 577,
-          "weightChange": 0.14,
+          "weightChange": 0.0,
           "currentLots": 1632,
-          "currentWeight": 0.4119
+          "currentWeight": 0.4124
         },
         {
           "code": "US380355AH08",
           "stock": "GOEASY LTD SER 144A 9.25% 01DEC2028 (US380355AH08)",
           "action": "買進／加碼",
           "diffLots": 427,
-          "weightChange": 0.12,
+          "weightChange": 0.0,
           "currentLots": 667,
-          "currentWeight": 0.1879
+          "currentWeight": 0.1888
         },
         {
           "code": "US69902PAA66",
           "stock": "PARADIGM PRNT/CO-ISSUER 8.750000 % 17APR2032 (US69902PAA66)",
           "action": "買進／加碼",
           "diffLots": 411,
-          "weightChange": 0.1,
+          "weightChange": 0.0,
           "currentLots": 1525,
-          "currentWeight": 0.3895
+          "currentWeight": 0.3916
         },
         {
           "code": "US38822TAA07",
           "stock": "GRANT THORNTON ADVISORS SER 144A 10.5% 01NOV2031 (US38822TAA07)",
           "action": "買進／加碼",
           "diffLots": 286,
-          "weightChange": 0.08,
+          "weightChange": 0.0,
           "currentLots": 2586,
-          "currentWeight": 0.78
+          "currentWeight": 0.7814
         },
         {
           "code": "US83003AAA88",
           "stock": "SIX FLAGS/CAN WON/MILLEN SER 144A 8.625% 15JAN2032 (US83003AAA88)",
           "action": "買進／加碼",
           "diffLots": 269,
-          "weightChange": 0.07,
+          "weightChange": -0.02,
           "currentLots": 2122,
-          "currentWeight": 0.5364
+          "currentWeight": 0.5173
         }
       ],
       "candidates": [],
@@ -7643,8 +7607,8 @@
         {
           "code": "US71677KAD00",
           "name": "PETSMART INC/PETSMART FI 10.000000 % 15SEP2033 (US71677KAD00)",
-          "weight": "0.98%｜3,696 張",
-          "weightPct": 0.98,
+          "weight": "0.99%｜3,696 張",
+          "weightPct": 0.99,
           "sharesLots": 3696
         },
         {
@@ -7685,8 +7649,8 @@
         {
           "code": "USU05375AX59",
           "name": "AVIS BUDGET CAR/FINANCE SER REGS 8.375000 % 15JUN2032 (USU05375AX59)",
-          "weight": "0.78%｜2,718 張",
-          "weightPct": 0.78,
+          "weight": "0.79%｜2,718 張",
+          "weightPct": 0.79,
           "sharesLots": 2718
         }
       ],
