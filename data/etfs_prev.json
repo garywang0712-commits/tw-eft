@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:55:25.464243+08:00",
+  "updatedAt": "2026-12-24T03:13:40.786218+08:00",
   "count": 100,
   "sortBy": "aumBillion",
   "source": "TWSE MIS all_etf.txt (AUM) + TWSE/TPEx + BWIBBU + FinMind Active ETF + PCF/MoneyDJ Holdings",
@@ -28,8 +28,8 @@
       ],
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -76,7 +76,7 @@
         "buffer": "設有市值排名資格篩選與候補名單機制",
         "cap": "市值加權，大型權值股比重高"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "0056",
@@ -100,8 +100,8 @@
       ],
       "reviewSchedule": "每年 6、12 月半年度定審（3、9 月權重檢視）",
       "transitionDays": "5 個交易日過渡期",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -144,7 +144,7 @@
         "buffer": "第 35 名納入、第 66 名剔除緩衝區",
         "cap": "審核生效日起 5 個交易日逐步再平衡"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00878",
@@ -168,8 +168,8 @@
       ],
       "reviewSchedule": "每年 5、11 月半年度定審",
       "transitionDays": "月底生效",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -212,7 +212,7 @@
         "buffer": "既有成分股爭議分數門檻較寬鬆以降低週轉率",
         "cap": "金融與大型電子股並重"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00919",
@@ -236,8 +236,8 @@
       ],
       "reviewSchedule": "每年 5、12 月定審",
       "transitionDays": "依公告生效日執行",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -280,7 +280,7 @@
         "buffer": "至少 20 檔屬前 150 大市值、7 檔屬前 50 大市值",
         "cap": "具收益平準金制度"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "006208",
@@ -306,8 +306,8 @@
       ],
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -354,7 +354,7 @@
         "buffer": "3 月同步檢驗年度流動性標準",
         "cap": "市值加權，級距式低經理費"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00631L",
@@ -378,8 +378,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -409,7 +409,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00937B",
@@ -443,8 +443,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -474,7 +474,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00981A",
@@ -645,7 +645,7 @@
         "buffer": "無固定換股週期，每日彈性加減碼",
         "cap": "每日盤後追蹤張數變化最具參考價值"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "009816",
@@ -669,8 +669,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -700,7 +700,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00406A",
@@ -930,7 +930,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00751B",
@@ -964,8 +964,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -995,7 +995,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00929",
@@ -1021,8 +1021,8 @@
       ],
       "reviewSchedule": "每年 6 月定審成分股；3、9、12 月權重定審",
       "transitionDays": "依公告生效日執行",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -1065,7 +1065,7 @@
         "buffer": "第 28 名以內納入、第 52 名以後剔除",
         "cap": "聚焦半導體與電子科技高息股"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00679B",
@@ -1099,8 +1099,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1130,7 +1130,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00918",
@@ -1154,8 +1154,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -1185,7 +1185,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "0052",
@@ -1209,8 +1209,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -1240,7 +1240,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00720B",
@@ -1274,8 +1274,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1305,7 +1305,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00725B",
@@ -1339,8 +1339,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1370,7 +1370,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00662",
@@ -1394,8 +1394,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -1425,7 +1425,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00881",
@@ -1449,8 +1449,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -1480,7 +1480,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00772B",
@@ -1514,8 +1514,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1545,7 +1545,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00933B",
@@ -1579,8 +1579,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1610,7 +1610,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00403A",
@@ -1850,7 +1850,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00687B",
@@ -1884,8 +1884,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1915,7 +1915,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00724B",
@@ -1949,8 +1949,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1980,7 +1980,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00713",
@@ -2004,8 +2004,8 @@
       ],
       "reviewSchedule": "每年 6、12 月第 7 個交易日審核",
       "transitionDays": "8 個交易日調整過渡期",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -2048,7 +2048,7 @@
         "buffer": "半年審核一次，逢高獲利了結高估值個股",
         "cap": "單一成分股權重上限 10%"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00746B",
@@ -2082,8 +2082,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2113,7 +2113,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00761B",
@@ -2147,8 +2147,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2178,7 +2178,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00773B",
@@ -2212,8 +2212,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2243,7 +2243,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00740B",
@@ -2277,8 +2277,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2308,7 +2308,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00685L",
@@ -2332,8 +2332,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -2363,7 +2363,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00792B",
@@ -2397,8 +2397,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2428,7 +2428,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00830",
@@ -2452,8 +2452,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -2483,7 +2483,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00922",
@@ -2507,8 +2507,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -2538,7 +2538,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00777B",
@@ -2572,8 +2572,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2603,7 +2603,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00927",
@@ -2627,8 +2627,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -2658,7 +2658,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00891",
@@ -2682,8 +2682,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -2713,7 +2713,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00950B",
@@ -2747,8 +2747,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2778,7 +2778,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00940",
@@ -2802,8 +2802,8 @@
       ],
       "reviewSchedule": "每年 5、11 月定期審核",
       "transitionDays": "5 個交易日分批調整",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -2846,7 +2846,7 @@
         "buffer": "每年兩次定期審核",
         "cap": "5 個交易日過渡期降低市場衝擊"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00778B",
@@ -2880,8 +2880,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2911,7 +2911,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00646",
@@ -2935,8 +2935,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -2966,7 +2966,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00722B",
@@ -3000,8 +3000,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3031,7 +3031,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00991A",
@@ -3175,7 +3175,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00692",
@@ -3199,8 +3199,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -3230,7 +3230,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00935",
@@ -3254,8 +3254,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -3285,7 +3285,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00723B",
@@ -3319,8 +3319,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3350,7 +3350,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00953B",
@@ -3384,8 +3384,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3415,7 +3415,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00764B",
@@ -3449,8 +3449,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3480,7 +3480,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00712",
@@ -3504,8 +3504,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -3535,7 +3535,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00754B",
@@ -3569,8 +3569,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3600,7 +3600,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00948B",
@@ -3634,8 +3634,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3665,7 +3665,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00726B",
@@ -3699,8 +3699,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3730,7 +3730,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00795B",
@@ -3764,8 +3764,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3795,7 +3795,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00768B",
@@ -3829,8 +3829,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3860,7 +3860,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00982A",
@@ -4004,7 +4004,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00785B",
@@ -4038,8 +4038,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4069,7 +4069,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00757",
@@ -4093,8 +4093,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -4124,7 +4124,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00756B",
@@ -4158,8 +4158,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4189,7 +4189,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00988A",
@@ -4353,7 +4353,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00992A",
@@ -4506,7 +4506,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00779B",
@@ -4540,8 +4540,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4571,7 +4571,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00931B",
@@ -4605,8 +4605,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4636,7 +4636,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00923",
@@ -4660,8 +4660,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -4691,7 +4691,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00942B",
@@ -4725,8 +4725,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4756,7 +4756,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00850",
@@ -4780,8 +4780,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -4811,7 +4811,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00749B",
@@ -4845,8 +4845,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4876,7 +4876,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00862B",
@@ -4910,8 +4910,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4941,7 +4941,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00882",
@@ -4965,8 +4965,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -4996,7 +4996,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00632R",
@@ -5020,8 +5020,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -5051,7 +5051,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00990A",
@@ -5243,7 +5243,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00400A",
@@ -5396,7 +5396,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00675L",
@@ -5420,8 +5420,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -5451,7 +5451,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00939",
@@ -5475,8 +5475,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -5506,7 +5506,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00985A",
@@ -5690,7 +5690,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00789B",
@@ -5724,8 +5724,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5755,7 +5755,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00900",
@@ -5779,8 +5779,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -5810,7 +5810,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00760B",
@@ -5844,8 +5844,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5875,7 +5875,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00888",
@@ -5899,8 +5899,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -5930,7 +5930,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00849B",
@@ -5964,8 +5964,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5995,7 +5995,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00836B",
@@ -6029,8 +6029,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6060,7 +6060,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00865B",
@@ -6094,8 +6094,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6125,7 +6125,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00696B",
@@ -6159,8 +6159,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6190,7 +6190,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00407A",
@@ -6343,7 +6343,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00867B",
@@ -6377,8 +6377,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6408,7 +6408,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00405A",
@@ -6582,7 +6582,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00791B",
@@ -6616,8 +6616,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6647,7 +6647,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00863B",
@@ -6681,8 +6681,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6712,7 +6712,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00870B",
@@ -6746,8 +6746,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6777,7 +6777,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00670L",
@@ -6801,8 +6801,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -6832,7 +6832,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00934",
@@ -6856,8 +6856,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -6887,7 +6887,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00924",
@@ -6911,8 +6911,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -6942,7 +6942,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00980A",
@@ -7063,7 +7063,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00893",
@@ -7087,8 +7087,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -7118,7 +7118,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00915",
@@ -7142,8 +7142,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -7173,7 +7173,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00711B",
@@ -7207,8 +7207,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -7238,7 +7238,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00637L",
@@ -7262,8 +7262,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -7293,7 +7293,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00981B",
@@ -7327,8 +7327,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -7358,7 +7358,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00947",
@@ -7382,8 +7382,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -7413,7 +7413,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00892",
@@ -7437,8 +7437,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -7468,7 +7468,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00663L",
@@ -7492,8 +7492,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/23",
-      "holdingsDate": "2026/12/23",
+      "latestReviewDate": "自動同步：2026/12/24",
+      "holdingsDate": "2026/12/24",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -7523,7 +7523,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     },
     {
       "id": "00984D",
@@ -7696,7 +7696,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/23"
+      "snapshotDate": "2026/12/24"
     }
   ]
 }
