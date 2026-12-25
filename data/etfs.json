@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:54:10.449122+08:00",
+  "updatedAt": "2026-12-26T02:55:23.301555+08:00",
   "count": 100,
   "sortBy": "aumBillion",
   "source": "TWSE MIS all_etf.txt (AUM) + TWSE/TPEx + BWIBBU + FinMind Active ETF + PCF/MoneyDJ Holdings",
@@ -28,8 +28,8 @@
       ],
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -76,7 +76,7 @@
         "buffer": "設有市值排名資格篩選與候補名單機制",
         "cap": "市值加權，大型權值股比重高"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "0056",
@@ -100,8 +100,8 @@
       ],
       "reviewSchedule": "每年 6、12 月半年度定審（3、9 月權重檢視）",
       "transitionDays": "5 個交易日過渡期",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -144,7 +144,7 @@
         "buffer": "第 35 名納入、第 66 名剔除緩衝區",
         "cap": "審核生效日起 5 個交易日逐步再平衡"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00878",
@@ -168,8 +168,8 @@
       ],
       "reviewSchedule": "每年 5、11 月半年度定審",
       "transitionDays": "月底生效",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -212,7 +212,7 @@
         "buffer": "既有成分股爭議分數門檻較寬鬆以降低週轉率",
         "cap": "金融與大型電子股並重"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00919",
@@ -236,8 +236,8 @@
       ],
       "reviewSchedule": "每年 5、12 月定審",
       "transitionDays": "依公告生效日執行",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -280,7 +280,7 @@
         "buffer": "至少 20 檔屬前 150 大市值、7 檔屬前 50 大市值",
         "cap": "具收益平準金制度"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "006208",
@@ -306,8 +306,8 @@
       ],
       "reviewSchedule": "每年 3、6、9、12 月定審，第 3 個星期五盤後生效",
       "transitionDays": "一般調整",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -354,7 +354,7 @@
         "buffer": "3 月同步檢驗年度流動性標準",
         "cap": "市值加權，級距式低經理費"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00631L",
@@ -378,8 +378,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -409,7 +409,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00981A",
@@ -588,17 +588,17 @@
         "buffer": "無固定換股週期，每日彈性加減碼",
         "cap": "每日盤後追蹤張數變化最具參考價值"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00937B",
       "name": "群益ESG投等債20+",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 14.27,
       "nav": 14.2579,
       "premiumPct": 0.08,
-      "volume": null,
+      "volume": 10809,
       "aumBillion": 2283.45,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -622,8 +622,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -635,7 +635,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -648,12 +648,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "009816",
@@ -677,8 +677,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -708,7 +708,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00406A",
@@ -882,17 +882,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00751B",
       "name": "元大AAA至A公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 30.47,
       "nav": 30.4161,
       "premiumPct": 0.18,
-      "volume": null,
+      "volume": 1222,
       "aumBillion": 1539.85,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -916,8 +916,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -929,7 +929,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -942,12 +942,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00929",
@@ -973,8 +973,8 @@
       ],
       "reviewSchedule": "每年 6 月定審成分股；3、9、12 月權重定審",
       "transitionDays": "依公告生效日執行",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -1017,7 +1017,7 @@
         "buffer": "第 28 名以內納入、第 52 名以後剔除",
         "cap": "聚焦半導體與電子科技高息股"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00918",
@@ -1041,8 +1041,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -1072,17 +1072,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00679B",
       "name": "元大美債20年",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 26.29,
       "nav": 26.2513,
       "premiumPct": 0.15,
-      "volume": null,
+      "volume": 4953,
       "aumBillion": 1477.6,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1106,8 +1106,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1119,7 +1119,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1132,12 +1132,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "0052",
@@ -1161,8 +1161,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -1192,17 +1192,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00720B",
       "name": "元大投資級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 32.23,
       "nav": 32.2007,
       "premiumPct": 0.09,
-      "volume": null,
+      "volume": 3281,
       "aumBillion": 1297.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1226,8 +1226,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1239,7 +1239,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1252,22 +1252,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00725B",
       "name": "國泰投資級公司債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 34.16,
       "nav": 34.0867,
       "premiumPct": 0.22,
-      "volume": null,
+      "volume": 1845,
       "aumBillion": 1265.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1291,8 +1291,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1304,7 +1304,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1317,12 +1317,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00662",
@@ -1346,8 +1346,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -1377,7 +1377,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00881",
@@ -1401,8 +1401,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -1432,17 +1432,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00772B",
       "name": "中信高評級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 32.94,
       "nav": 32.8937,
       "premiumPct": 0.14,
-      "volume": null,
+      "volume": 1610,
       "aumBillion": 1084.77,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1466,8 +1466,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1479,7 +1479,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1492,12 +1492,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00403A",
@@ -1689,17 +1689,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00933B",
       "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 15.68,
       "nav": 15.6179,
       "premiumPct": 0.4,
-      "volume": null,
+      "volume": 1738,
       "aumBillion": 1056.86,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1723,8 +1723,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1736,7 +1736,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1749,22 +1749,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00687B",
       "name": "國泰20年美債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 27.27,
       "nav": 27.2325,
       "premiumPct": 0.14,
-      "volume": null,
+      "volume": 3880,
       "aumBillion": 1023.36,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1788,8 +1788,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1801,7 +1801,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1814,22 +1814,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00724B",
       "name": "群益投資級金融債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 33.06,
       "nav": 33.0038,
       "premiumPct": 0.17,
-      "volume": null,
+      "volume": 3622,
       "aumBillion": 1016.28,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1853,8 +1853,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -1866,7 +1866,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1879,12 +1879,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00713",
@@ -1908,8 +1908,8 @@
       ],
       "reviewSchedule": "每年 6、12 月第 7 個交易日審核",
       "transitionDays": "8 個交易日調整過渡期",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -1952,7 +1952,7 @@
         "buffer": "半年審核一次，逢高獲利了結高估值個股",
         "cap": "單一成分股權重上限 10%"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00685L",
@@ -1976,8 +1976,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -2007,17 +2007,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00746B",
       "name": "富邦A級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 35.08,
       "nav": 34.9691,
       "premiumPct": 0.32,
-      "volume": null,
+      "volume": 52,
       "aumBillion": 907.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2041,8 +2041,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2054,7 +2054,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2067,22 +2067,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00761B",
       "name": "國泰A級公司債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 33.62,
       "nav": 33.4863,
       "premiumPct": 0.4,
-      "volume": null,
+      "volume": 205,
       "aumBillion": 897.13,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2106,8 +2106,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2119,7 +2119,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2132,22 +2132,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00773B",
       "name": "中信優先金融債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 35.09,
       "nav": 34.9945,
       "premiumPct": 0.27,
-      "volume": null,
+      "volume": 1215,
       "aumBillion": 883.89,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2171,8 +2171,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2184,7 +2184,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2197,22 +2197,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00740B",
       "name": "富邦全球投等債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 37.22,
       "nav": 37.1553,
       "premiumPct": 0.17,
-      "volume": null,
+      "volume": 2049,
       "aumBillion": 866.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2236,8 +2236,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2249,7 +2249,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2262,22 +2262,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00792B",
       "name": "群益A級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 30.85,
       "nav": 30.7876,
       "premiumPct": 0.2,
-      "volume": null,
+      "volume": 150,
       "aumBillion": 751.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2301,8 +2301,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2314,7 +2314,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2327,12 +2327,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00830",
@@ -2356,8 +2356,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -2387,7 +2387,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00922",
@@ -2411,8 +2411,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -2442,17 +2442,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00777B",
       "name": "凱基AAA至A公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 31.61,
       "nav": 31.58,
       "premiumPct": 0.1,
-      "volume": null,
+      "volume": 100,
       "aumBillion": 680.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2476,8 +2476,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2489,7 +2489,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2502,12 +2502,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00927",
@@ -2531,8 +2531,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -2562,7 +2562,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00891",
@@ -2586,8 +2586,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -2617,17 +2617,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00950B",
       "name": "凱基A級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 13.89,
       "nav": 13.85,
       "premiumPct": 0.3,
-      "volume": null,
+      "volume": 1345,
       "aumBillion": 576.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2651,8 +2651,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2664,7 +2664,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2677,12 +2677,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00940",
@@ -2706,8 +2706,8 @@
       ],
       "reviewSchedule": "每年 5、11 月定期審核",
       "transitionDays": "5 個交易日分批調整",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "含換股預測",
       "predictedNext": {
@@ -2750,17 +2750,17 @@
         "buffer": "每年兩次定期審核",
         "cap": "5 個交易日過渡期降低市場衝擊"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00778B",
       "name": "凱基金融債20+",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 33.31,
       "nav": 33.27,
       "premiumPct": 0.13,
-      "volume": null,
+      "volume": 100,
       "aumBillion": 506.59,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2784,8 +2784,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2797,7 +2797,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2810,12 +2810,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00646",
@@ -2839,8 +2839,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -2870,17 +2870,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00722B",
       "name": "群益投資級電信債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 34.19,
       "nav": 34.1639,
       "premiumPct": 0.08,
-      "volume": null,
+      "volume": 3312,
       "aumBillion": 493.92,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2904,8 +2904,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -2917,7 +2917,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2930,12 +2930,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00991A",
@@ -3078,7 +3078,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00692",
@@ -3102,8 +3102,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -3133,7 +3133,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00935",
@@ -3157,8 +3157,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -3188,17 +3188,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00723B",
       "name": "群益投資級科技債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 28.95,
       "nav": 28.8879,
       "premiumPct": 0.21,
-      "volume": null,
+      "volume": 172,
       "aumBillion": 444.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3222,8 +3222,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3235,7 +3235,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3248,12 +3248,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00953B",
@@ -3287,8 +3287,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3318,17 +3318,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00764B",
       "name": "群益25年美債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 27.22,
       "nav": 27.1606,
       "premiumPct": 0.22,
-      "volume": null,
+      "volume": 22475,
       "aumBillion": 420.99,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3352,8 +3352,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3365,7 +3365,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3378,22 +3378,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00754B",
       "name": "群益AAA-AA公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 31.76,
       "nav": 31.6839,
       "premiumPct": 0.24,
-      "volume": null,
+      "volume": 101,
       "aumBillion": 420.1,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3417,8 +3417,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3430,7 +3430,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3443,12 +3443,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00712",
@@ -3472,8 +3472,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -3503,17 +3503,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00948B",
       "name": "中信優息投資級債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 9.19,
       "nav": 9.1805,
       "premiumPct": 0.1,
-      "volume": null,
+      "volume": 2507,
       "aumBillion": 392.87,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3537,8 +3537,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3550,7 +3550,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3563,22 +3563,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00726B",
       "name": "國泰新興投等債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 32.06,
       "nav": 32.0481,
       "premiumPct": 0.04,
-      "volume": null,
+      "volume": 115,
       "aumBillion": 381.69,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3602,8 +3602,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3615,7 +3615,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3628,12 +3628,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00982A",
@@ -3777,17 +3777,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00795B",
       "name": "中信美國公債20年",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 26.37,
       "nav": 26.3456,
       "premiumPct": 0.09,
-      "volume": null,
+      "volume": 4757,
       "aumBillion": 378.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3811,8 +3811,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3824,7 +3824,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3837,22 +3837,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00768B",
       "name": "復華20年美債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 48.65,
       "nav": 48.4443,
       "premiumPct": 0.42,
-      "volume": null,
+      "volume": 7,
       "aumBillion": 373.8,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3876,8 +3876,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -3889,7 +3889,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3902,12 +3902,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00988A",
@@ -4091,7 +4091,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00757",
@@ -4115,8 +4115,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -4146,17 +4146,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00785B",
       "name": "富邦金融投等債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 34.49,
       "nav": 34.2887,
       "premiumPct": 0.59,
-      "volume": null,
+      "volume": 51,
       "aumBillion": 364.48,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4180,8 +4180,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4193,7 +4193,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4206,22 +4206,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00756B",
       "name": "群益投等新興公債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 29.6,
       "nav": 29.52,
       "premiumPct": 0.27,
-      "volume": null,
+      "volume": 102,
       "aumBillion": 363.33,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4245,8 +4245,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4258,7 +4258,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4271,12 +4271,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00992A",
@@ -4409,17 +4409,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00779B",
       "name": "凱基美債25+",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 27.48,
       "nav": 27.4,
       "premiumPct": 0.3,
-      "volume": null,
+      "volume": 300,
       "aumBillion": 332.81,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4443,8 +4443,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4456,7 +4456,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4469,22 +4469,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00931B",
       "name": "統一美債20年",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 13.3,
       "nav": 13.28,
       "premiumPct": 0.15,
-      "volume": null,
+      "volume": 1989,
       "aumBillion": 321.3,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4508,8 +4508,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4521,7 +4521,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4534,12 +4534,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00923",
@@ -4563,8 +4563,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -4594,7 +4594,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00850",
@@ -4618,8 +4618,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -4649,17 +4649,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00942B",
       "name": "台新美國20年期以上A級公司債券ETF基金",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 13.94,
       "nav": 13.92,
       "premiumPct": 0.17,
-      "volume": null,
+      "volume": 32,
       "aumBillion": 306.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4683,8 +4683,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4696,7 +4696,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4709,22 +4709,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00749B",
       "name": "凱基新興債10+",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 30.49,
       "nav": 30.4,
       "premiumPct": 0.29,
-      "volume": null,
+      "volume": 100,
       "aumBillion": 291.23,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4748,8 +4748,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4761,7 +4761,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4774,22 +4774,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00862B",
       "name": "中信投資級公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 30.48,
       "nav": 30.4002,
       "premiumPct": 0.26,
-      "volume": null,
+      "volume": 102,
       "aumBillion": 282.84,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4813,8 +4813,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -4826,7 +4826,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4839,12 +4839,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00882",
@@ -4868,8 +4868,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -4899,7 +4899,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00990A",
@@ -5091,7 +5091,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00675L",
@@ -5115,8 +5115,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -5146,7 +5146,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00632R",
@@ -5170,8 +5170,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -5201,7 +5201,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00400A",
@@ -5354,7 +5354,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00985A",
@@ -5538,7 +5538,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00939",
@@ -5562,8 +5562,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -5593,7 +5593,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00900",
@@ -5617,8 +5617,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -5648,17 +5648,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00789B",
       "name": "復華公司債A3",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 46.84,
       "nav": 46.7526,
       "premiumPct": 0.19,
-      "volume": null,
+      "volume": 100,
       "aumBillion": 232.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5682,8 +5682,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5695,7 +5695,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5708,22 +5708,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00760B",
       "name": "復華新興企業債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 51.2,
       "nav": 51.13,
       "premiumPct": 0.14,
-      "volume": null,
+      "volume": 1,
       "aumBillion": 222.43,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5747,8 +5747,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5760,7 +5760,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5773,22 +5773,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00888",
       "name": "永豐台灣ESG",
       "category": "市值型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 25.45,
       "nav": 25.44,
       "premiumPct": 0.04,
-      "volume": null,
+      "volume": 1304,
       "aumBillion": 198.17,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5802,8 +5802,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "市值型",
       "predictedNext": null,
@@ -5815,7 +5815,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜市值型",
+          "weight": "上櫃｜市值型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5828,22 +5828,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 市值型 標的",
+        "universe": "上櫃 市值型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00849B",
       "name": "中信EM主權債0-5",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 38.7,
       "nav": 38.6076,
       "premiumPct": 0.24,
-      "volume": null,
+      "volume": 104,
       "aumBillion": 187.67,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5867,8 +5867,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5880,7 +5880,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5893,22 +5893,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00836B",
       "name": "永豐10年A公司債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 27.91,
       "nav": 27.76,
       "premiumPct": 0.54,
-      "volume": null,
+      "volume": 1,
       "aumBillion": 184.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5932,8 +5932,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -5945,7 +5945,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5958,12 +5958,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00865B",
@@ -5997,8 +5997,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6028,7 +6028,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00407A",
@@ -6242,17 +6242,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00696B",
       "name": "富邦美債20年",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 28.61,
       "nav": 28.5579,
       "premiumPct": 0.18,
-      "volume": null,
+      "volume": 837,
       "aumBillion": 171.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6276,8 +6276,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6289,7 +6289,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6302,22 +6302,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00867B",
       "name": "台新15年期（以上）A-BBB美元電信債券ETF基金（原名稱：新光15年期（以上）A-BBB美元電信債券ETF基金）",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 29.56,
       "nav": 29.66,
       "premiumPct": -0.34,
-      "volume": null,
+      "volume": 400,
       "aumBillion": 167.62,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6341,8 +6341,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6354,7 +6354,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6367,12 +6367,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00405A",
@@ -6546,17 +6546,17 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00791B",
       "name": "復華信用債1-5",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 58.35,
       "nav": 58.1708,
       "premiumPct": 0.31,
-      "volume": null,
+      "volume": 101,
       "aumBillion": 163.52,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6580,8 +6580,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6593,7 +6593,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6606,22 +6606,22 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00863B",
       "name": "中信全球電信債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 30.64,
       "nav": 30.5496,
       "premiumPct": 0.3,
-      "volume": null,
+      "volume": 101,
       "aumBillion": 156.4,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6645,8 +6645,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6658,7 +6658,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6671,12 +6671,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00670L",
@@ -6700,8 +6700,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -6731,17 +6731,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00870B",
       "name": "元大15年EM主權債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 27.02,
       "nav": 27.0819,
       "premiumPct": -0.23,
-      "volume": null,
+      "volume": 0,
       "aumBillion": 152.78,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6765,8 +6765,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -6778,7 +6778,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6791,12 +6791,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00934",
@@ -6820,8 +6820,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -6851,7 +6851,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00980A",
@@ -6972,7 +6972,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00924",
@@ -6996,8 +6996,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -7027,7 +7027,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00893",
@@ -7051,8 +7051,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "海外股權型",
       "predictedNext": null,
@@ -7082,7 +7082,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00915",
@@ -7106,8 +7106,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "高股息",
       "predictedNext": null,
@@ -7137,7 +7137,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00711B",
@@ -7171,8 +7171,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -7202,17 +7202,17 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00981B",
       "name": "第一金優選非投債",
       "category": "債券型",
-      "market": "上市／上櫃",
+      "market": "上櫃",
       "price": 8.95,
       "nav": 8.9384,
       "premiumPct": 0.13,
-      "volume": null,
+      "volume": 6041,
       "aumBillion": 130.47,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7236,8 +7236,8 @@
       ],
       "reviewSchedule": "每月月底債券指數再平衡",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "債券型",
       "predictedNext": null,
@@ -7249,7 +7249,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上市／上櫃｜債券型",
+          "weight": "上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -7262,12 +7262,12 @@
         }
       ],
       "logic": {
-        "universe": "臺灣上市櫃 債券型 標的",
+        "universe": "上櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00637L",
@@ -7291,8 +7291,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -7322,7 +7322,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00663L",
@@ -7346,8 +7346,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "槓桿／反向型",
       "predictedNext": null,
@@ -7377,7 +7377,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00947",
@@ -7401,8 +7401,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -7432,7 +7432,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00892",
@@ -7456,8 +7456,8 @@
       ],
       "reviewSchedule": "依公開說明書定期審核",
       "transitionDays": "依指數公司公告",
-      "latestReviewDate": "自動同步：2026/12/25",
-      "holdingsDate": "2026/12/25",
+      "latestReviewDate": "自動同步：2026/12/26",
+      "holdingsDate": "2026/12/26",
       "holdingsSource": "",
       "rebalanceSummary": "科技／主題型",
       "predictedNext": null,
@@ -7487,7 +7487,7 @@
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     },
     {
       "id": "00984D",
@@ -7660,7 +7660,7 @@
         "buffer": "主動每日彈性調整",
         "cap": "依投信每日 PCF 公告為主"
       },
-      "snapshotDate": "2026/12/25"
+      "snapshotDate": "2026/12/26"
     }
   ]
 }
