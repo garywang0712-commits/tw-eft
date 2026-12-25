@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:05:08.557233+08:00",
+  "updatedAt": "2026-12-25T23:54:10.449122+08:00",
   "count": 100,
   "sortBy": "aumBillion",
   "source": "TWSE MIS all_etf.txt (AUM) + TWSE/TPEx + BWIBBU + FinMind Active ETF + PCF/MoneyDJ Holdings",
@@ -9,10 +9,10 @@
       "name": "元大台灣50",
       "category": "市值型",
       "market": "上市",
-      "price": 87.05,
+      "price": 89.25,
       "nav": 89.07,
       "premiumPct": 0.2,
-      "volume": 181738,
+      "volume": 75188,
       "aumBillion": 24189.19,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -83,10 +83,10 @@
       "name": "元大高股息",
       "category": "高股息",
       "market": "上市",
-      "price": 44.32,
+      "price": 44.76,
       "nav": 44.83,
       "premiumPct": -0.16,
-      "volume": 44230,
+      "volume": 21515,
       "aumBillion": 7177.97,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -107,14 +107,14 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "緯穎 (6669) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%"
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "緯穎 (6669) 9.8%",
+          "材料*-KY (4763) 8.7%"
         ],
         "predictedRemove": [
-          "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "威盛 (2388) 0.1%",
+          "訊芯-KY (6451) 0.1%"
         ],
         "impactNote": "依 0056 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -151,10 +151,10 @@
       "name": "國泰永續高股息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "高股息",
       "market": "上市",
-      "price": 27.45,
+      "price": 27.71,
       "nav": 27.72,
       "premiumPct": -0.04,
-      "volume": 46079,
+      "volume": 19916,
       "aumBillion": 5765.98,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -175,14 +175,14 @@
       "predictedNext": {
         "nextReview": "2027/05 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "緯穎 (6669) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%"
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "緯穎 (6669) 9.8%",
+          "材料*-KY (4763) 8.7%"
         ],
         "predictedRemove": [
-          "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "威盛 (2388) 0.1%",
+          "訊芯-KY (6451) 0.1%"
         ],
         "impactNote": "依 00878 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -219,10 +219,10 @@
       "name": "群益台灣精選高息",
       "category": "高股息",
       "market": "上市",
-      "price": 25.87,
+      "price": 26.16,
       "nav": 26.27,
       "premiumPct": -0.42,
-      "volume": 61868,
+      "volume": 36051,
       "aumBillion": 5697.87,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -243,14 +243,14 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "緯穎 (6669) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%"
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "緯穎 (6669) 9.8%",
+          "材料*-KY (4763) 8.7%"
         ],
         "predictedRemove": [
-          "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "威盛 (2388) 0.1%",
+          "訊芯-KY (6451) 0.1%"
         ],
         "impactNote": "依 00919 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -287,10 +287,10 @@
       "name": "富邦台50",
       "category": "市值型",
       "market": "上市",
-      "price": 196.15,
+      "price": 200.95,
       "nav": 200.41,
       "premiumPct": 0.27,
-      "volume": 5573,
+      "volume": 2761,
       "aumBillion": 3975.21,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -361,10 +361,10 @@
       "name": "元大台灣50正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 22.3,
+      "price": 23.46,
       "nav": 23.38,
       "premiumPct": 0.34,
-      "volume": 586903,
+      "volume": 328685,
       "aumBillion": 2667.15,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -416,10 +416,10 @@
       "name": "主動統一台股增長",
       "category": "主動式",
       "market": "上市",
-      "price": 18.65,
+      "price": 19.5,
       "nav": 19.49,
       "premiumPct": 0.05,
-      "volume": 306199,
+      "volume": 152583,
       "aumBillion": 2356.58,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -594,11 +594,11 @@
       "id": "00937B",
       "name": "群益ESG投等債20+",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 14.27,
       "nav": 14.2579,
       "premiumPct": 0.08,
-      "volume": 10809,
+      "volume": null,
       "aumBillion": 2283.45,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -635,7 +635,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -648,7 +648,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -660,10 +660,10 @@
       "name": "凱基台灣TOP50",
       "category": "市值型",
       "market": "上市",
-      "price": 12.75,
+      "price": 13.05,
       "nav": 13.03,
       "premiumPct": 0.15,
-      "volume": 168243,
+      "volume": 62791,
       "aumBillion": 2138.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -715,10 +715,10 @@
       "name": "主動中信台灣收益",
       "category": "主動式",
       "market": "上市",
-      "price": 5.86,
+      "price": 6.02,
       "nav": 6.0,
       "premiumPct": 0.33,
-      "volume": 1606978,
+      "volume": 570616,
       "aumBillion": 1900.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -888,11 +888,11 @@
       "id": "00751B",
       "name": "元大AAA至A公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 30.47,
       "nav": 30.4161,
       "premiumPct": 0.18,
-      "volume": 1222,
+      "volume": null,
       "aumBillion": 1539.85,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -929,7 +929,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -942,7 +942,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -954,10 +954,10 @@
       "name": "復華台灣科技優息",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 22.89,
+      "price": 23.08,
       "nav": 23.05,
       "premiumPct": 0.13,
-      "volume": 31835,
+      "volume": 13386,
       "aumBillion": 1499.78,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -980,14 +980,14 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "緯穎 (6669) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%"
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "緯穎 (6669) 9.8%",
+          "材料*-KY (4763) 8.7%"
         ],
         "predictedRemove": [
-          "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "威盛 (2388) 0.1%",
+          "訊芯-KY (6451) 0.1%"
         ],
         "impactNote": "依 00929 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -1024,10 +1024,10 @@
       "name": "大華優利高填息30(本基金並無保證收益及配息且配息來源可能為收益平準金)",
       "category": "高股息",
       "market": "上市",
-      "price": 27.43,
+      "price": 27.71,
       "nav": 27.76,
       "premiumPct": -0.18,
-      "volume": 28262,
+      "volume": 11990,
       "aumBillion": 1489.95,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1078,11 +1078,11 @@
       "id": "00679B",
       "name": "元大美債20年",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 26.29,
       "nav": 26.2513,
       "premiumPct": 0.15,
-      "volume": 4953,
+      "volume": null,
       "aumBillion": 1477.6,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1119,7 +1119,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1132,7 +1132,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1144,10 +1144,10 @@
       "name": "富邦科技",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 50.9,
+      "price": 52.2,
       "nav": 52.11,
       "premiumPct": 0.17,
-      "volume": 14067,
+      "volume": 8250,
       "aumBillion": 1394.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1198,11 +1198,11 @@
       "id": "00720B",
       "name": "元大投資級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 32.23,
       "nav": 32.2007,
       "premiumPct": 0.09,
-      "volume": 3281,
+      "volume": null,
       "aumBillion": 1297.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1239,7 +1239,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1252,7 +1252,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1263,11 +1263,11 @@
       "id": "00725B",
       "name": "國泰投資級公司債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 34.16,
       "nav": 34.0867,
       "premiumPct": 0.22,
-      "volume": 1845,
+      "volume": null,
       "aumBillion": 1265.2,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1304,7 +1304,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1317,7 +1317,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1329,10 +1329,10 @@
       "name": "富邦NASDAQ",
       "category": "海外股權型",
       "market": "上市",
-      "price": 23.29,
+      "price": 23.68,
       "nav": 23.64,
       "premiumPct": 0.17,
-      "volume": 10877,
+      "volume": 6416,
       "aumBillion": 1190.54,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1384,10 +1384,10 @@
       "name": "國泰台灣科技龍頭",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 36.29,
+      "price": 37.19,
       "nav": 37.09,
       "premiumPct": 0.27,
-      "volume": 14089,
+      "volume": 5986,
       "aumBillion": 1162.74,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1438,11 +1438,11 @@
       "id": "00772B",
       "name": "中信高評級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 32.94,
       "nav": 32.8937,
       "premiumPct": 0.14,
-      "volume": 1610,
+      "volume": null,
       "aumBillion": 1084.77,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1479,7 +1479,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1492,7 +1492,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1504,10 +1504,10 @@
       "name": "主動統一升級50",
       "category": "主動式",
       "market": "上市",
-      "price": 7.11,
+      "price": 7.36,
       "nav": 7.36,
       "premiumPct": 0.0,
-      "volume": 142159,
+      "volume": 94067,
       "aumBillion": 1059.58,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1695,11 +1695,11 @@
       "id": "00933B",
       "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 15.68,
       "nav": 15.6179,
       "premiumPct": 0.4,
-      "volume": 1738,
+      "volume": null,
       "aumBillion": 1056.86,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1736,7 +1736,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1749,7 +1749,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1760,11 +1760,11 @@
       "id": "00687B",
       "name": "國泰20年美債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 27.27,
       "nav": 27.2325,
       "premiumPct": 0.14,
-      "volume": 3880,
+      "volume": null,
       "aumBillion": 1023.36,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1801,7 +1801,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1814,7 +1814,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1825,11 +1825,11 @@
       "id": "00724B",
       "name": "群益投資級金融債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 33.06,
       "nav": 33.0038,
       "premiumPct": 0.17,
-      "volume": 3622,
+      "volume": null,
       "aumBillion": 1016.28,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1866,7 +1866,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -1879,7 +1879,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -1891,10 +1891,10 @@
       "name": "元大台灣高息低波",
       "category": "高股息",
       "market": "上市",
-      "price": 57.5,
+      "price": 57.8,
       "nav": 57.81,
       "premiumPct": -0.02,
-      "volume": 4560,
+      "volume": 1477,
       "aumBillion": 986.53,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -1915,14 +1915,14 @@
       "predictedNext": {
         "nextReview": "2026/12 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "緯穎 (6669) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%"
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "緯穎 (6669) 9.8%",
+          "材料*-KY (4763) 8.7%"
         ],
         "predictedRemove": [
           "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "藥華藥 (6446) 0.2%"
         ],
         "impactNote": "依 00713 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -1959,10 +1959,10 @@
       "name": "群益臺灣加權正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 7.19,
+      "price": 7.53,
       "nav": 7.55,
       "premiumPct": -0.26,
-      "volume": 610852,
+      "volume": 308695,
       "aumBillion": 908.89,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2013,11 +2013,11 @@
       "id": "00746B",
       "name": "富邦A級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 35.08,
       "nav": 34.9691,
       "premiumPct": 0.32,
-      "volume": 52,
+      "volume": null,
       "aumBillion": 907.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2054,7 +2054,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2067,7 +2067,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2078,11 +2078,11 @@
       "id": "00761B",
       "name": "國泰A級公司債(基金之配息來源可能為收益平準金)",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 33.62,
       "nav": 33.4863,
       "premiumPct": 0.4,
-      "volume": 205,
+      "volume": null,
       "aumBillion": 897.13,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2119,7 +2119,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2132,7 +2132,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2143,11 +2143,11 @@
       "id": "00773B",
       "name": "中信優先金融債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 35.09,
       "nav": 34.9945,
       "premiumPct": 0.27,
-      "volume": 1215,
+      "volume": null,
       "aumBillion": 883.89,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2184,7 +2184,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2197,7 +2197,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2208,11 +2208,11 @@
       "id": "00740B",
       "name": "富邦全球投等債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 37.22,
       "nav": 37.1553,
       "premiumPct": 0.17,
-      "volume": 2049,
+      "volume": null,
       "aumBillion": 866.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2249,7 +2249,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2262,7 +2262,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2273,11 +2273,11 @@
       "id": "00792B",
       "name": "群益A級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 30.85,
       "nav": 30.7876,
       "premiumPct": 0.2,
-      "volume": 150,
+      "volume": null,
       "aumBillion": 751.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2314,7 +2314,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2327,7 +2327,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2339,10 +2339,10 @@
       "name": "國泰費城半導體",
       "category": "海外股權型",
       "market": "上市",
-      "price": 69.75,
+      "price": 71.75,
       "nav": 71.82,
       "premiumPct": -0.1,
-      "volume": 7018,
+      "volume": 2639,
       "aumBillion": 744.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2394,10 +2394,10 @@
       "name": "國泰台灣領袖50(基金之配息來源可能為收益平準金)",
       "category": "高股息",
       "market": "上市",
-      "price": 31.63,
+      "price": 32.26,
       "nav": 32.34,
       "premiumPct": -0.25,
-      "volume": 7975,
+      "volume": 3424,
       "aumBillion": 705.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2448,11 +2448,11 @@
       "id": "00777B",
       "name": "凱基AAA至A公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 31.61,
       "nav": 31.58,
       "premiumPct": 0.1,
-      "volume": 100,
+      "volume": null,
       "aumBillion": 680.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2489,7 +2489,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2502,7 +2502,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2514,10 +2514,10 @@
       "name": "群益半導體收益",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 28.29,
+      "price": 28.5,
       "nav": 28.46,
       "premiumPct": 0.14,
-      "volume": 17552,
+      "volume": 10940,
       "aumBillion": 673.19,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2569,10 +2569,10 @@
       "name": "中信關鍵半導體",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 26.47,
+      "price": 26.95,
       "nav": 26.84,
       "premiumPct": 0.41,
-      "volume": 15424,
+      "volume": 5913,
       "aumBillion": 629.69,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2623,11 +2623,11 @@
       "id": "00950B",
       "name": "凱基A級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 13.89,
       "nav": 13.85,
       "premiumPct": 0.3,
-      "volume": 1345,
+      "volume": null,
       "aumBillion": 576.96,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2664,7 +2664,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2677,7 +2677,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2689,10 +2689,10 @@
       "name": "元大台灣價值高息",
       "category": "高股息",
       "market": "上市",
-      "price": 11.3,
+      "price": 11.4,
       "nav": 11.44,
       "premiumPct": -0.35,
-      "volume": 9767,
+      "volume": 4592,
       "aumBillion": 562.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2713,14 +2713,14 @@
       "predictedNext": {
         "nextReview": "2027/05 定審",
         "predictedAdd": [
-          "興富發 (2542) 10.6%",
-          "致伸 (4915) 10.0%",
-          "材料*-KY (4763) 9.1%",
+          "興富發 (2542) 10.5%",
+          "致伸 (4915) 10.1%",
+          "材料*-KY (4763) 8.7%",
           "長榮鋼 (2211) 8.3%"
         ],
         "predictedRemove": [
-          "訊芯-KY (6451) 0.1%",
-          "鼎元 (2426) 0.2%"
+          "威盛 (2388) 0.1%",
+          "訊芯-KY (6451) 0.1%"
         ],
         "impactNote": "依 00940 選股邏輯與證交所最新殖利率／本益比（BWIBBU）動態演算潛在候選名單"
       },
@@ -2756,11 +2756,11 @@
       "id": "00778B",
       "name": "凱基金融債20+",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 33.31,
       "nav": 33.27,
       "premiumPct": 0.13,
-      "volume": 100,
+      "volume": null,
       "aumBillion": 506.59,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2797,7 +2797,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2810,7 +2810,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2822,10 +2822,10 @@
       "name": "元大S&P500",
       "category": "海外股權型",
       "market": "上市",
-      "price": 76.25,
+      "price": 77.1,
       "nav": 76.93,
       "premiumPct": 0.22,
-      "volume": 1022,
+      "volume": 1211,
       "aumBillion": 506.57,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2876,11 +2876,11 @@
       "id": "00722B",
       "name": "群益投資級電信債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 34.19,
       "nav": 34.1639,
       "premiumPct": 0.08,
-      "volume": 3312,
+      "volume": null,
       "aumBillion": 493.92,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -2917,7 +2917,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -2930,7 +2930,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -2942,10 +2942,10 @@
       "name": "主動復華未來50",
       "category": "主動式",
       "market": "上市",
-      "price": 10.37,
+      "price": 10.78,
       "nav": 10.75,
       "premiumPct": 0.28,
-      "volume": 87011,
+      "volume": 39548,
       "aumBillion": 490.62,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3085,10 +3085,10 @@
       "name": "富邦公司治理",
       "category": "市值型",
       "market": "上市",
-      "price": 74.15,
+      "price": 75.8,
       "nav": 75.86,
       "premiumPct": -0.08,
-      "volume": 600,
+      "volume": 212,
       "aumBillion": 469.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3140,10 +3140,10 @@
       "name": "野村臺灣新科技50",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 42.11,
+      "price": 43.11,
       "nav": 42.93,
       "premiumPct": 0.42,
-      "volume": 10156,
+      "volume": 4609,
       "aumBillion": 456.35,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3194,11 +3194,11 @@
       "id": "00723B",
       "name": "群益投資級科技債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 28.95,
       "nav": 28.8879,
       "premiumPct": 0.21,
-      "volume": 172,
+      "volume": null,
       "aumBillion": 444.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3235,7 +3235,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3248,7 +3248,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3260,10 +3260,10 @@
       "name": "群益優選非投等債",
       "category": "債券型",
       "market": "上市",
-      "price": 9.6,
+      "price": 9.63,
       "nav": 9.5801,
       "premiumPct": 0.52,
-      "volume": 31233,
+      "volume": 16596,
       "aumBillion": 430.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3324,11 +3324,11 @@
       "id": "00764B",
       "name": "群益25年美債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 27.22,
       "nav": 27.1606,
       "premiumPct": 0.22,
-      "volume": 22475,
+      "volume": null,
       "aumBillion": 420.99,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3365,7 +3365,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3378,7 +3378,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3389,11 +3389,11 @@
       "id": "00754B",
       "name": "群益AAA-AA公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 31.76,
       "nav": 31.6839,
       "premiumPct": 0.24,
-      "volume": 101,
+      "volume": null,
       "aumBillion": 420.1,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3430,7 +3430,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3443,7 +3443,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3458,7 +3458,7 @@
       "price": 6.65,
       "nav": 6.68,
       "premiumPct": -0.45,
-      "volume": 27727,
+      "volume": 5709,
       "aumBillion": 415.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3509,11 +3509,11 @@
       "id": "00948B",
       "name": "中信優息投資級債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 9.19,
       "nav": 9.1805,
       "premiumPct": 0.1,
-      "volume": 2507,
+      "volume": null,
       "aumBillion": 392.87,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3550,7 +3550,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3563,7 +3563,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3574,11 +3574,11 @@
       "id": "00726B",
       "name": "國泰新興投等債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 32.06,
       "nav": 32.0481,
       "premiumPct": 0.04,
-      "volume": 115,
+      "volume": null,
       "aumBillion": 381.69,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3615,7 +3615,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3628,7 +3628,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3640,10 +3640,10 @@
       "name": "主動群益台灣強棒",
       "category": "主動式",
       "market": "上市",
-      "price": 14.97,
+      "price": 15.38,
       "nav": 15.34,
       "premiumPct": 0.26,
-      "volume": 20564,
+      "volume": 12003,
       "aumBillion": 379.12,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3783,11 +3783,11 @@
       "id": "00795B",
       "name": "中信美國公債20年",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 26.37,
       "nav": 26.3456,
       "premiumPct": 0.09,
-      "volume": 4757,
+      "volume": null,
       "aumBillion": 378.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3824,7 +3824,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3837,7 +3837,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3848,11 +3848,11 @@
       "id": "00768B",
       "name": "復華20年美債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 48.65,
       "nav": 48.4443,
       "premiumPct": 0.42,
-      "volume": 7,
+      "volume": null,
       "aumBillion": 373.8,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -3889,7 +3889,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -3902,7 +3902,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -3914,10 +3914,10 @@
       "name": "主動統一全球創新",
       "category": "主動式",
       "market": "上市",
-      "price": 13.02,
+      "price": 13.49,
       "nav": 13.47,
       "premiumPct": 0.15,
-      "volume": 7649,
+      "volume": 7112,
       "aumBillion": 369.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4098,10 +4098,10 @@
       "name": "統一FANG+",
       "category": "海外股權型",
       "market": "上市",
-      "price": 136.7,
+      "price": 138.85,
       "nav": 138.25,
       "premiumPct": 0.43,
-      "volume": 694,
+      "volume": 561,
       "aumBillion": 367.74,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4152,11 +4152,11 @@
       "id": "00785B",
       "name": "富邦金融投等債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 34.49,
       "nav": 34.2887,
       "premiumPct": 0.59,
-      "volume": 51,
+      "volume": null,
       "aumBillion": 364.48,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4193,7 +4193,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4206,7 +4206,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4217,11 +4217,11 @@
       "id": "00756B",
       "name": "群益投等新興公債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 29.6,
       "nav": 29.52,
       "premiumPct": 0.27,
-      "volume": 102,
+      "volume": null,
       "aumBillion": 363.33,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4258,7 +4258,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4271,7 +4271,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4283,10 +4283,10 @@
       "name": "主動群益科技創新",
       "category": "主動式",
       "market": "上市",
-      "price": 10.73,
+      "price": 11.1,
       "nav": 11.09,
       "premiumPct": 0.09,
-      "volume": 78075,
+      "volume": 37099,
       "aumBillion": 359.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4415,11 +4415,11 @@
       "id": "00779B",
       "name": "凱基美債25+",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 27.48,
       "nav": 27.4,
       "premiumPct": 0.3,
-      "volume": 300,
+      "volume": null,
       "aumBillion": 332.81,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4456,7 +4456,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4469,7 +4469,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4480,11 +4480,11 @@
       "id": "00931B",
       "name": "統一美債20年",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 13.3,
       "nav": 13.28,
       "premiumPct": 0.15,
-      "volume": 1989,
+      "volume": null,
       "aumBillion": 321.3,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4521,7 +4521,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4534,7 +4534,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4546,10 +4546,10 @@
       "name": "群益台ESG低碳50",
       "category": "市值型",
       "market": "上市",
-      "price": 31.3,
+      "price": 31.99,
       "nav": 31.95,
       "premiumPct": 0.13,
-      "volume": 2547,
+      "volume": 1479,
       "aumBillion": 317.08,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4601,10 +4601,10 @@
       "name": "元大臺灣ESG永續",
       "category": "市值型",
       "market": "上市",
-      "price": 72.4,
+      "price": 73.65,
       "nav": 73.73,
       "premiumPct": -0.11,
-      "volume": 345,
+      "volume": 174,
       "aumBillion": 311.47,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4655,11 +4655,11 @@
       "id": "00942B",
       "name": "台新美國20年期以上A級公司債券ETF基金",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 13.94,
       "nav": 13.92,
       "premiumPct": 0.17,
-      "volume": 32,
+      "volume": null,
       "aumBillion": 306.03,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4696,7 +4696,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4709,7 +4709,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4720,11 +4720,11 @@
       "id": "00749B",
       "name": "凱基新興債10+",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 30.49,
       "nav": 30.4,
       "premiumPct": 0.29,
-      "volume": 100,
+      "volume": null,
       "aumBillion": 291.23,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4761,7 +4761,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4774,7 +4774,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4785,11 +4785,11 @@
       "id": "00862B",
       "name": "中信投資級公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 30.48,
       "nav": 30.4002,
       "premiumPct": 0.26,
-      "volume": 102,
+      "volume": null,
       "aumBillion": 282.84,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4826,7 +4826,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -4839,7 +4839,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -4854,7 +4854,7 @@
       "price": 15.7,
       "nav": 15.77,
       "premiumPct": -0.44,
-      "volume": 6736,
+      "volume": 3151,
       "aumBillion": 269.72,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -4906,10 +4906,10 @@
       "name": "主動元大AI新經濟",
       "category": "主動式",
       "market": "上市",
-      "price": 13.24,
+      "price": 13.6,
       "nav": 13.65,
       "premiumPct": -0.37,
-      "volume": 5451,
+      "volume": 6587,
       "aumBillion": 268.98,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5098,10 +5098,10 @@
       "name": "富邦臺灣加權正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 186.95,
+      "price": 196.0,
       "nav": 196.66,
       "premiumPct": -0.34,
-      "volume": 2884,
+      "volume": 1222,
       "aumBillion": 261.14,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5153,10 +5153,10 @@
       "name": "元大台灣50反1",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 11.7,
+      "price": 11.39,
       "nav": 11.41,
       "premiumPct": -0.18,
-      "volume": 458509,
+      "volume": 330815,
       "aumBillion": 258.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5208,10 +5208,10 @@
       "name": "主動國泰動能高息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "category": "主動式",
       "market": "上市",
-      "price": 10.01,
+      "price": 10.31,
       "nav": 10.32,
       "premiumPct": -0.1,
-      "volume": 33934,
+      "volume": 19579,
       "aumBillion": 257.7,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5361,10 +5361,10 @@
       "name": "主動野村台灣50",
       "category": "主動式",
       "market": "上市",
-      "price": 16.0,
+      "price": 16.42,
       "nav": 16.42,
       "premiumPct": 0.0,
-      "volume": 11739,
+      "volume": 5257,
       "aumBillion": 239.37,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5545,10 +5545,10 @@
       "name": "統一台灣高息動能",
       "category": "高股息",
       "market": "上市",
-      "price": 20.27,
+      "price": 20.44,
       "nav": 20.44,
       "premiumPct": 0.0,
-      "volume": 1825,
+      "volume": 1391,
       "aumBillion": 237.0,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5600,10 +5600,10 @@
       "name": "富邦特選高股息30",
       "category": "高股息",
       "market": "上市",
-      "price": 16.44,
+      "price": 16.67,
       "nav": 16.78,
       "premiumPct": -0.66,
-      "volume": 948,
+      "volume": 2140,
       "aumBillion": 234.09,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5654,11 +5654,11 @@
       "id": "00789B",
       "name": "復華公司債A3",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 46.84,
       "nav": 46.7526,
       "premiumPct": 0.19,
-      "volume": 100,
+      "volume": null,
       "aumBillion": 232.41,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5695,7 +5695,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5708,7 +5708,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -5719,11 +5719,11 @@
       "id": "00760B",
       "name": "復華新興企業債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 51.2,
       "nav": 51.13,
       "premiumPct": 0.14,
-      "volume": 1,
+      "volume": null,
       "aumBillion": 222.43,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5760,7 +5760,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5773,7 +5773,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -5784,11 +5784,11 @@
       "id": "00888",
       "name": "永豐台灣ESG",
       "category": "市值型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 25.45,
       "nav": 25.44,
       "premiumPct": 0.04,
-      "volume": 1304,
+      "volume": null,
       "aumBillion": 198.17,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5815,7 +5815,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜市值型",
+          "weight": "上市／上櫃｜市值型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5828,7 +5828,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 市值型 標的",
+        "universe": "臺灣上市櫃 市值型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -5839,11 +5839,11 @@
       "id": "00849B",
       "name": "中信EM主權債0-5",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 38.7,
       "nav": 38.6076,
       "premiumPct": 0.24,
-      "volume": 104,
+      "volume": null,
       "aumBillion": 187.67,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -5880,7 +5880,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5893,7 +5893,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -5904,12 +5904,12 @@
       "id": "00836B",
       "name": "永豐10年A公司債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 27.91,
-      "nav": 27.86,
-      "premiumPct": 0.18,
-      "volume": 1,
-      "aumBillion": 185.42,
+      "nav": 27.76,
+      "premiumPct": 0.54,
+      "volume": null,
+      "aumBillion": 184.75,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
@@ -5945,7 +5945,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -5958,7 +5958,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -5973,7 +5973,7 @@
       "price": 51.4,
       "nav": 51.2088,
       "premiumPct": 0.37,
-      "volume": 4137,
+      "volume": 1697,
       "aumBillion": 177.56,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6035,10 +6035,10 @@
       "name": "主動凱基台灣",
       "category": "主動式",
       "market": "上市",
-      "price": 6.41,
+      "price": 6.62,
       "nav": 6.6,
       "premiumPct": 0.3,
-      "volume": 55533,
+      "volume": 14325,
       "aumBillion": 173.36,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6248,11 +6248,11 @@
       "id": "00696B",
       "name": "富邦美債20年",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 28.61,
       "nav": 28.5579,
       "premiumPct": 0.18,
-      "volume": 837,
+      "volume": null,
       "aumBillion": 171.26,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6289,7 +6289,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6302,7 +6302,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -6313,11 +6313,11 @@
       "id": "00867B",
       "name": "台新15年期（以上）A-BBB美元電信債券ETF基金（原名稱：新光15年期（以上）A-BBB美元電信債券ETF基金）",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 29.56,
       "nav": 29.66,
       "premiumPct": -0.34,
-      "volume": 400,
+      "volume": null,
       "aumBillion": 167.62,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6354,7 +6354,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6367,7 +6367,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -6379,10 +6379,10 @@
       "name": "主動富邦台灣龍耀",
       "category": "主動式",
       "market": "上市",
-      "price": 5.79,
+      "price": 5.95,
       "nav": 5.95,
       "premiumPct": 0.0,
-      "volume": 52469,
+      "volume": 25007,
       "aumBillion": 167.48,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6552,11 +6552,11 @@
       "id": "00791B",
       "name": "復華信用債1-5",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 58.35,
       "nav": 58.1708,
       "premiumPct": 0.31,
-      "volume": 101,
+      "volume": null,
       "aumBillion": 163.52,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6593,7 +6593,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6606,7 +6606,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -6617,11 +6617,11 @@
       "id": "00863B",
       "name": "中信全球電信債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 30.64,
       "nav": 30.5496,
       "premiumPct": 0.3,
-      "volume": 101,
+      "volume": null,
       "aumBillion": 156.4,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6658,7 +6658,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6671,7 +6671,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -6683,10 +6683,10 @@
       "name": "富邦NASDAQ正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 163.6,
+      "price": 169.9,
       "nav": 169.54,
       "premiumPct": 0.21,
-      "volume": 547,
+      "volume": 377,
       "aumBillion": 156.22,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6737,11 +6737,11 @@
       "id": "00870B",
       "name": "元大15年EM主權債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 27.02,
       "nav": 27.0819,
       "premiumPct": -0.23,
-      "volume": 0,
+      "volume": null,
       "aumBillion": 152.78,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6778,7 +6778,7 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
@@ -6791,7 +6791,7 @@
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -6803,10 +6803,10 @@
       "name": "中信成長高股息",
       "category": "高股息",
       "market": "上市",
-      "price": 25.89,
+      "price": 26.08,
       "nav": 26.1,
       "premiumPct": -0.08,
-      "volume": 2551,
+      "volume": 1812,
       "aumBillion": 145.38,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6858,10 +6858,10 @@
       "name": "主動野村臺灣優選",
       "category": "主動式",
       "market": "上市",
-      "price": 15.78,
+      "price": 16.22,
       "nav": 16.23,
       "premiumPct": -0.06,
-      "volume": 6902,
+      "volume": 3058,
       "aumBillion": 139.7,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -6979,10 +6979,10 @@
       "name": "復華S&P500成長",
       "category": "海外股權型",
       "market": "上市",
-      "price": 31.49,
+      "price": 31.94,
       "nav": 31.96,
       "premiumPct": -0.06,
-      "volume": 1089,
+      "volume": 1832,
       "aumBillion": 139.7,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7034,10 +7034,10 @@
       "name": "國泰智能電動車",
       "category": "海外股權型",
       "market": "上市",
-      "price": 38.63,
+      "price": 39.42,
       "nav": 39.4,
       "premiumPct": 0.05,
-      "volume": 275,
+      "volume": 602,
       "aumBillion": 137.46,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7089,10 +7089,10 @@
       "name": "凱基優選高股息30",
       "category": "高股息",
       "market": "上市",
-      "price": 27.66,
+      "price": 27.9,
       "nav": 28.01,
       "premiumPct": -0.39,
-      "volume": 2423,
+      "volume": 986,
       "aumBillion": 134.44,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7144,10 +7144,10 @@
       "name": "復華彭博新興債",
       "category": "債券型",
       "market": "上市",
-      "price": 15.17,
+      "price": 15.21,
       "nav": 15.16,
       "premiumPct": 0.33,
-      "volume": 100,
+      "volume": 102,
       "aumBillion": 132.16,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7208,16 +7208,16 @@
       "id": "00981B",
       "name": "第一金優選非投債",
       "category": "債券型",
-      "market": "上櫃",
+      "market": "上市／上櫃",
       "price": 8.95,
       "nav": 8.9384,
       "premiumPct": 0.13,
-      "volume": 6041,
+      "volume": null,
       "aumBillion": 130.47,
       "beneficiariesWan": null,
       "ytdReturn": null,
       "divFreq": "依投信公告",
-      "div2026": "前日淨申贖：-3,000 張（上市＋上櫃規模前 100 大）",
+      "div2026": "前日淨申贖：+0 張（上市＋上櫃規模前 100 大）",
       "constituentCount": null,
       "indexName": "依公開說明書",
       "reviewMonths": [
@@ -7249,20 +7249,20 @@
         {
           "code": "",
           "name": "市場別／基金類型",
-          "weight": "上櫃｜債券型",
+          "weight": "上市／上櫃｜債券型",
           "weightPct": null,
           "sharesLots": null
         },
         {
           "code": "",
           "name": "前日淨申購／贖回",
-          "weight": "-3,000 張",
+          "weight": "+0 張",
           "weightPct": null,
           "sharesLots": null
         }
       ],
       "logic": {
-        "universe": "上櫃 債券型 標的",
+        "universe": "臺灣上市櫃 債券型 標的",
         "criteria": "依該檔 ETF 公開說明書與投資策略執行",
         "buffer": "定期審核汰換",
         "cap": "依投信每日 PCF 公告為主"
@@ -7274,10 +7274,10 @@
       "name": "元大滬深300正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 16.22,
+      "price": 16.03,
       "nav": 16.11,
       "premiumPct": -0.5,
-      "volume": 10500,
+      "volume": 7552,
       "aumBillion": 129.7,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7329,10 +7329,10 @@
       "name": "國泰臺灣加權正2",
       "category": "槓桿／反向型",
       "market": "上市",
-      "price": 62.25,
+      "price": 65.3,
       "nav": 65.54,
       "premiumPct": -0.37,
-      "volume": 13496,
+      "volume": 9118,
       "aumBillion": 121.68,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7384,10 +7384,10 @@
       "name": "台新臺灣IC設計動能ETF基金",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 27.13,
+      "price": 27.25,
       "nav": 27.21,
       "premiumPct": 0.15,
-      "volume": 13550,
+      "volume": 7594,
       "aumBillion": 121.05,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7439,10 +7439,10 @@
       "name": "富邦台灣半導體",
       "category": "科技／主題型",
       "market": "上市",
-      "price": 27.9,
+      "price": 28.02,
       "nav": 27.99,
       "premiumPct": 0.11,
-      "volume": 8790,
+      "volume": 3823,
       "aumBillion": 119.18,
       "beneficiariesWan": null,
       "ytdReturn": null,
@@ -7494,10 +7494,10 @@
       "name": "主動聯博全球非投",
       "category": "主動式",
       "market": "上市",
-      "price": 9.62,
-      "nav": 9.5734,
-      "premiumPct": 0.7,
-      "volume": 6978,
+      "price": 9.64,
+      "nav": 9.5735,
+      "premiumPct": 0.69,
+      "volume": 4739,
       "aumBillion": 112.97,
       "beneficiariesWan": null,
       "ytdReturn": null,
